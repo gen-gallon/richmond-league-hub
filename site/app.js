@@ -125,16 +125,30 @@ function renderHistory() {
 function renderH2H() {
   const h = state.history;
   const ids = h.owners.map((o) => o.owner_id).sort((a, b) => ownerName(a).localeCompare(ownerName(b)));
+  // Shade each cell by net wins (W − L): white = even, greener = better record, redder = worse.
+  let maxNet = 1;
+  for (const a of ids) for (const b of ids) {
+    const r = a !== b && h.h2h[a]?.[b];
+    if (r) maxNet = Math.max(maxNet, Math.abs(r.w - r.l));
+  }
+  const GREEN = [76, 160, 96], RED = [205, 82, 72];
+  const shade = (t) => {                                    // t from -1 (red) to 1 (green)
+    const c = t >= 0 ? GREEN : RED, k = Math.abs(t);
+    return `rgb(${c.map((v) => Math.round(255 + (v - 255) * k)).join(",")})`;
+  };
+  const heat = (net) => `background:${shade(Math.max(-1, Math.min(1, net / maxNet)))}`;
   const head = `<th class="rowh">vs →</th>` + ids.map((id) => `<th>${esc(ownerName(id))}</th>`).join("");
   const rows = ids.map((a) => `<tr><th class="rowh">${esc(ownerName(a))}</th>` + ids.map((b) => {
     if (a === b) return `<td class="self"></td>`;
     const r = h.h2h[a]?.[b];
     if (!r) return `<td class="muted">–</td>`;
-    const cls = r.w > r.l ? "W" : r.l > r.w ? "L" : "";
-    return `<td class="${cls}">${rec(r.w, r.l, r.t)}</td>`;
+    const net = r.w - r.l;
+    const title = `${ownerName(a)} vs ${ownerName(b)}: net ${net > 0 ? "+" : ""}${net}`;
+    return `<td class="heat" style="${heat(net)}" title="${esc(title)}">${rec(r.w, r.l, r.t)}</td>`;
   }).join("") + "</tr>").join("");
   $("#tab-h2h").innerHTML = `<h2>All-Time Head-to-Head</h2>
-    <p class="muted">Read across: row owner's record against column owner. Includes playoffs, excludes consolation.</p>
+    <p class="muted">Read across: row owner's record against column owner. Includes playoffs, excludes consolation.
+      Shading follows net wins: <span class="heat-key"><i style="background:rgb(205,82,72)"></i>losing <i style="background:rgb(230,168,163)"></i> <i style="background:#fff"></i>even <i style="background:rgb(166,208,176)"></i> <i style="background:rgb(76,160,96)"></i>winning</span></p>
     <div class="card scroll"><table class="h2h"><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div>`;
 }
 

@@ -13,53 +13,65 @@ def _finished_matchup(m: dict, season_finished: bool) -> bool:
     return season_finished or m.get("status") == "postevent"
 
 
-def apply_owner_config(seasons: list[dict], config: dict) -> None:
-    """Work out each team's owner id, then apply merges and display names, in place.
+MAP_COLUMNS = ["season", "team", "yahoo_nickname", "shown_as", "matched_by", "person", "team_id"]
 
-    Base id: the account id (keyed hash of the manager's email) when Yahoo gave one,
-    else the same nickname's account id from another season, else a hash of the
-    nickname. Keys and values in config 'merge' and 'names' can be an owner id (from
-    config/owners_seen.json) or a nickname, e.g.
-    {"merge": {"Old Nickname": "New Nickname"}, "names": {"Hidden manager": "Mike"}}.
+
+def apply_owner_map(seasons: list[dict], person_for: dict[tuple[int, int], str]) -> list[dict]:
+    """Decide who owned each team, set owner_id/owner_name in place, and return mapping-table rows.
+
+    person_for maps (season, team_id) -> a person's name that someone confirmed by hand.
+    Order of evidence for each team, strongest first:
+      1. "you": a person typed into the mapping table for that season and team.
+      2. "account": the same Yahoo account (private email hash) as a row with a person,
+         or as other seasons (then shown under its most recent nickname).
+      3. "nickname": the same Yahoo nickname as a row with a person; otherwise just
+         the nickname, linked with other seasons that used exactly that nickname.
+      4. "unmatched": a hidden profile with nothing else to go on; shown as
+         "Hidden manager" for that season only.
     Idempotent: safe to run on season files that were already processed.
     """
-    rows = [t for s in sorted(seasons, key=lambda s: s["season"]) for t in s["standings"]]
-    for t in rows:
+    ordered = sorted(seasons, key=lambda s: s["season"])
+    rows = [(s["season"], t) for s in ordered for t in s["standings"]]
+    for _, t in rows:
         # Season files from before nicknames were stored separately: owner_name was raw.
         t["nickname"] = canonical_nickname(t.get("nickname") or t["owner_name"])
-    nick_account = {}  # nickname -> account id (most recent season wins)
-    for t in rows:
-        if t.get("account_id") and t["nickname"] != HIDDEN_NAME:
-            nick_account[t["nickname"]] = t["account_id"]
 
-    def base_id(t: dict) -> str:
-        return t.get("account_id") or nick_account.get(t["nickname"]) or owner_id_for(t["nickname"])
+    # Evidence from rows someone named by hand (most recent season wins).
+    account_person, nick_person, account_nick = {}, {}, {}
+    for season, t in rows:
+        person = (person_for.get((season, t.get("team_id"))) or "").strip()
+        acct = t.get("account_id")
+        if acct and t["nickname"] != HIDDEN_NAME:
+            account_nick[acct] = t["nickname"]
+        if person:
+            if acct:
+                account_person[acct] = person
+            if t["nickname"] != HIDDEN_NAME:
+                nick_person[t["nickname"]] = person
 
-    known_ids = {base_id(t) for t in rows}
-    nick_ids = {}
-    for t in rows:
-        nick_ids[t["nickname"]] = base_id(t)
-
-    def to_id(x: str) -> str:
-        return x if x in known_ids else nick_ids.get(canonical_nickname(x), owner_id_for(x))
-
-    merge = {to_id(k): to_id(v) for k, v in (config.get("merge") or {}).items()}
-    names = {to_id(k): v for k, v in (config.get("names") or {}).items()}
-    for t in rows:
-        oid = base_id(t)
-        seen = set()
-        while oid in merge and oid not in seen:  # allow chains A -> B -> C
-            seen.add(oid)
-            oid = merge[oid]
-        t["owner_id"] = oid
-    # A merged owner shows under their most recent nickname unless 'names' says otherwise.
-    latest = {}
-    for s in sorted(seasons, key=lambda s: s["season"]):
-        for t in s["standings"]:
-            latest[t["owner_id"]] = t["nickname"]
-    for s in seasons:
-        for t in s["standings"]:
-            t["owner_name"] = names.get(t["owner_id"], latest[t["owner_id"]])
+    out = []
+    for season, t in rows:
+        person = (person_for.get((season, t.get("team_id"))) or "").strip()
+        acct, nick = t.get("account_id"), t["nickname"]
+        if person:
+            how, oid, shown = "you", owner_id_for(f"person:{person}"), person
+        elif acct and acct in account_person:
+            shown = account_person[acct]
+            how, oid = "account", owner_id_for(f"person:{shown}")
+        elif acct:
+            how, oid, shown = "account", acct, account_nick.get(acct, nick)
+        elif nick != HIDDEN_NAME and nick in nick_person:
+            shown = nick_person[nick]
+            how, oid = "nickname", owner_id_for(f"person:{shown}")
+        elif nick != HIDDEN_NAME:
+            how, oid, shown = "nickname", owner_id_for(nick), nick
+        else:
+            how, oid, shown = "unmatched", owner_id_for(f"{HIDDEN_NAME} {season}"), f"{HIDDEN_NAME} ({season})"
+        t["owner_id"], t["owner_name"] = oid, shown
+        out.append({"season": season, "team": t.get("name") or "", "yahoo_nickname": nick,
+                    "shown_as": shown, "matched_by": how, "person": person, "team_id": t.get("team_id")})
+    out.sort(key=lambda r: (-r["season"], r["team_id"] or 0))
+    return out
 
 
 def build_history(seasons: list[dict], top_n: int = 10) -> dict[str, Any]:

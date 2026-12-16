@@ -3,7 +3,7 @@ from pathlib import Path
 
 from ingest import build, parse
 from ingest.client import parse_xml
-from ingest.history import apply_owner_config, build_history
+from ingest.history import apply_owner_map, build_history
 
 FX = Path(__file__).parent / "fixtures"
 
@@ -126,19 +126,38 @@ def test_masked_guids_do_not_merge_owners():
     assert "hidden" not in json.dumps(rows).replace(parse.HIDDEN_NAME, "").lower()
 
 
-def test_owner_config_by_nickname_and_legacy_files():
-    def season(year, names):
-        return {"season": year, "standings": [{"owner_name": n, "owner_id": "x"} for n in names]}
-    seasons = [season(2012, ["Chris", "-- hidden --"]), season(2016, ["Matt", "-- hidden --"])]
-    apply_owner_config(seasons, {"merge": {"Chris": "Matt"}, "names": {"Hidden manager": "Mike"}})
-    (c, h1), (m, h2) = (s["standings"] for s in seasons)
-    assert c["owner_id"] == m["owner_id"] == parse.owner_id_for("Matt")
-    assert h1["owner_id"] == h2["owner_id"] and h1["owner_name"] == "Mike"
-    assert c["owner_name"] == "Matt" and c["nickname"] == "Chris"
+def _row(team_id, nick, acct=None):
+    return {"team_id": team_id, "name": f"Team {team_id}", "owner_name": nick, "nickname": nick,
+            "account_id": acct, "owner_id": "x"}
+
+
+def test_owner_map_defaults_to_nickname_and_uses_confirmed_people():
+    seasons = [
+        {"season": 2012, "standings": [_row(1, "gtb"), _row(2, "-- hidden --"), _row(3, "Chris")]},
+        {"season": 2013, "standings": [_row(1, "gtb"), _row(2, "-- hidden --"), _row(3, "you have changed")]},
+        {"season": 2026, "standings": [_row(4, "gtb"), _row(5, "-- hidden --"), _row(6, "Michael")]},
+    ]
+    rows = apply_owner_map(seasons, {(2026, 4): "Grant", (2026, 5): "Mickey"})
+    s12, s13, s26 = (s["standings"] for s in seasons)
+    assert s12[0]["owner_name"] == "Grant" and s12[0]["owner_id"] == s26[0]["owner_id"]  # same nickname
+    assert s12[1]["owner_name"] == "Hidden manager (2012)" and s12[1]["owner_id"] != s13[1]["owner_id"]  # unknown
+    assert s26[1]["owner_name"] == "Mickey"
+    assert s13[2]["owner_name"] == "you have changed" and s13[2]["owner_id"] != s26[2]["owner_id"]
+    by = {(r["season"], r["team_id"]): r["matched_by"] for r in rows}
+    assert by[(2026, 4)] == "you" and by[(2012, 1)] == "nickname" and by[(2012, 2)] == "unmatched"
     # Running again (on already-processed files) gives the same result.
     before = json.dumps(seasons)
-    apply_owner_config(seasons, {"merge": {"Chris": "Matt"}, "names": {"Hidden manager": "Mike"}})
+    apply_owner_map(seasons, {(2026, 4): "Grant", (2026, 5): "Mickey"})
     assert json.dumps(seasons) == before
+
+
+def test_owner_map_csv_round_trip(tmp_path):
+    p = tmp_path / "map.csv"
+    build.write_owner_map([{"season": 2012, "team": "T", "yahoo_nickname": "gtb", "shown_as": "gtb",
+                            "matched_by": "nickname", "person": "", "team_id": 8},
+                           {"season": 2013, "team": "T, Jr.", "yahoo_nickname": "x", "shown_as": "x",
+                            "matched_by": "nickname", "person": " Grant ", "team_id": 1}], p)
+    assert build.read_owner_map(p) == {(2013, 1): "Grant"}
 
 
 def test_past_league_keys():
@@ -164,14 +183,13 @@ def test_email_becomes_private_account_id():
 
 
 def test_account_ids_link_seasons_and_split_hidden_managers():
-    def row(nick, acct=None):
-        return {"owner_name": nick, "nickname": nick, "account_id": acct, "owner_id": "x"}
     seasons = [
-        {"season": 2010, "standings": [row("Grant"), row("-- hidden --", "a1"), row("Hidden manager", "a2")]},
-        {"season": 2012, "standings": [row("gtb", "a3"), row("Grant", "a3")]},
+        {"season": 2010, "standings": [_row(1, "Grant"), _row(2, "-- hidden --", "a1"), _row(3, "-- hidden --", "a2")]},
+        {"season": 2012, "standings": [_row(1, "gtb", "a3"), _row(2, "x", "a1")]},
+        {"season": 2026, "standings": [_row(5, "Hidden manager", "a2")]},
     ]
-    apply_owner_config(seasons, {"names": {"Grant": "Grant G"}})
-    old, new = seasons[0]["standings"], seasons[1]["standings"]
-    assert old[0]["owner_id"] == "a3"  # name-only season linked via nickname
-    assert old[1]["owner_id"] != old[2]["owner_id"]  # two hidden managers kept apart
-    assert {t["owner_name"] for t in new} == {"Grant G"}
+    apply_owner_map(seasons, {(2026, 5): "Mickey"})
+    old, mid, new = (s["standings"] for s in seasons)
+    assert old[1]["owner_id"] == mid[1]["owner_id"] and old[1]["owner_name"] == "x"  # same account
+    assert old[2]["owner_name"] == "Mickey"  # account of a confirmed person
+    assert old[0]["owner_name"] == "Grant" and old[0]["owner_id"] != mid[0]["owner_id"]  # no proof they match

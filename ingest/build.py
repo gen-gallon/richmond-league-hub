@@ -12,6 +12,7 @@ Environment:
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import logging
 import os
@@ -21,7 +22,7 @@ from pathlib import Path
 
 from . import parse
 from .client import YahooClient
-from .history import apply_owner_config, build_history
+from .history import MAP_COLUMNS, apply_owner_map, build_history
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "site" / "data"
@@ -129,10 +130,35 @@ def pull_season(client: YahooClient, league_key: str, existing: dict | None) -> 
             "draft": draft, "transactions": transactions}
 
 
+OWNER_MAP = CONFIG / "owner_map.csv"
+
+
+def read_owner_map(path: Path = OWNER_MAP) -> dict[tuple[int, int], str]:
+    """(season, team_id) -> person, from the 'person' column people fill in by hand."""
+    if not path.exists():
+        return {}
+    out = {}
+    with path.open(newline="", encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f):
+            try:
+                key = (int(r["season"]), int(r["team_id"]))
+            except (KeyError, TypeError, ValueError):
+                continue
+            if (r.get("person") or "").strip():
+                out[key] = r["person"].strip()
+    return out
+
+
+def write_owner_map(rows: list[dict], path: Path = OWNER_MAP) -> None:
+    with path.open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=MAP_COLUMNS, lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+
+
 def write_outputs(seasons: list[dict], demo: bool = False) -> None:
     """Write index.json and history.json from season dicts (already saved individually)."""
-    config = load_json(CONFIG / "owners.json", {}) or {}
-    apply_owner_config(seasons, config)
+    map_rows = apply_owner_map(seasons, {} if demo else read_owner_map())
     for s in seasons:
         write_json(SEASONS / f"{s['season']}.json", s)
     seasons = sorted(seasons, key=lambda s: s["season"])
@@ -145,15 +171,8 @@ def write_outputs(seasons: list[dict], demo: bool = False) -> None:
         "updated_at": datetime.now(timezone.utc).isoformat(timespec="minutes"),
         "demo": demo,
     })
-    # Helper for filling in config/owners.json: every owner id and the names it has used.
-    seen: dict[str, dict] = {}
-    for s in seasons:
-        for t in s["standings"]:
-            e = seen.setdefault(t["owner_id"], {"names": [], "seasons": []})
-            if t["owner_name"] not in e["names"]:
-                e["names"].append(t["owner_name"])
-            e["seasons"].append(s["season"])
-    write_json(CONFIG / "owners_seen.json", seen)
+    if not demo:
+        write_owner_map(map_rows)
 
 
 def main() -> None:

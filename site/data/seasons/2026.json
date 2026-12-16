@@ -30,7 +30,7 @@
    "nickname": "hunter o",
    "account_id": null,
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
-   "moves": 10,
+   "moves": 11,
    "trades": 1,
    "rank": 1,
    "playoff_seed": 1,
@@ -50,7 +50,7 @@
    "nickname": "gtb",
    "account_id": null,
    "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/b38f46e3afc242d509f786f22e91adcc9b156947ebe544c2d99f849f1e010d70.jpg",
-   "moves": 27,
+   "moves": 29,
    "trades": 0,
    "rank": 2,
    "playoff_seed": 2,
@@ -70,7 +70,7 @@
    "nickname": "Hidden manager",
    "account_id": null,
    "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/9610c304d3c70b30f78fb162402cae061baaa6cdb512f0c2e5a143c3ceee56d4.jpg",
-   "moves": 41,
+   "moves": 42,
    "trades": 0,
    "rank": 3,
    "playoff_seed": 3,
@@ -110,7 +110,7 @@
    "nickname": "Dillon",
    "account_id": null,
    "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/25198320641_3b1f524a35.jpg",
-   "moves": 52,
+   "moves": 57,
    "trades": 0,
    "rank": 5,
    "playoff_seed": 5,
@@ -130,7 +130,7 @@
    "nickname": "Jason",
    "account_id": null,
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_9_j.png",
-   "moves": 34,
+   "moves": 36,
    "trades": 0,
    "rank": 6,
    "playoff_seed": 6,
@@ -1634,12 +1634,12 @@
     {
      "team_key": "470.l.8049.t.1",
      "points": 0.0,
-     "projected": 140.79
+     "projected": 141.69
     },
     {
      "team_key": "470.l.8049.t.3",
      "points": 0.0,
-     "projected": 132.52
+     "projected": 132.53
     }
    ]
   },
@@ -1659,7 +1659,7 @@
     {
      "team_key": "470.l.8049.t.9",
      "points": 0.0,
-     "projected": 129.6
+     "projected": 132.19
     }
    ]
   }
@@ -3167,6 +3167,327 @@
   }
  ],
  "transactions": [
+  {
+   "id": 330,
+   "type": "add",
+   "status": "successful",
+   "timestamp": 1797421025,
+   "faab_bid": null,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "Bengals",
+     "position": "DEF",
+     "nfl_team": "Cin",
+     "action": "add",
+     "source_type": "freeagents",
+     "source_team_key": null,
+     "destination_type": "team",
+     "destination_team_key": "470.l.8049.t.1"
+    }
+   ]
+  },
+  {
+   "id": 329,
+   "type": "add/drop",
+   "status": "successful",
+   "timestamp": 1797420887,
+   "faab_bid": null,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "Malik Willis",
+     "position": "QB",
+     "nfl_team": "Mia",
+     "action": "add",
+     "source_type": "freeagents",
+     "source_team_key": null,
+     "destination_type": "team",
+     "destination_team_key": "470.l.8049.t.1"
+    },
+    {
+     "name": "RJ Harvey",
+     "position": "RB",
+     "nfl_team": "Den",
+     "action": "drop",
+     "source_type": "team",
+     "source_team_key": "470.l.8049.t.1",
+     "destination_type": "waivers",
+     "destination_team_key": null
+    }
+   ]
+  },
+  {
+   "id": 325,
+   "type": "add",
+   "status": "successful",
+   "timestamp": 1797412294,
+   "faab_bid": 0,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "Bills",
+     "position": "DEF",
+     "nfl_team": "Buf",
+     "action": "add",
+     "source_type": "waivers",
+     "source_team_key": null,
+     "destination_type": "team",
+     "destination_team_key": "470.l.8049.t.6"
+    }
+   ]
+  },
+  {
+   "id": 324,
+   "type": "add/drop",
+   "status": "successful",
+   "timestamp": 1797412294,
+   "faab_bid": 0,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "Commanders",
+     "position": "DEF",
+     "nfl_team": "Was",
+     "action": "add",
+     "source_type": "waivers",
+     "source_team_key": null,
+     "destination_type": "team",
+     "destination_team_key": "470.l.8049.t.9"
+    },
+    {
+     "name": "Jaguars",
+     "position": "DEF",
+     "nfl_team": "Jax",
+     "action": "drop",
+     "source_type": "team",
+     "source_team_key": "470.l.8049.t.9",
+     "destination_type": "waivers",
+     "destination_team_key": null
+    }
+   ]
+  },
+  {
+   "id": 323,
+   "type": "add/drop",
+   "status": "successful",
+   "timestamp": 1797412294,
+   "faab_bid": 0,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "Jason Sanders",
+     "position": "K",
+     "nfl_team": "NYJ",
+     "action": "add",
+     "source_type": "waivers",
+     "source_team_key": null,
+     "destination_type": "team",
+     "destination_team_key": "470.l.8049.t.1"
+    },
+    {
+     "name": "Matt Gay",
+     "position": "K",
+     "nfl_team": "LV",
+     "action": "drop",
+     "source_type": "team",
+     "source_team_key": "470.l.8049.t.1",
+     "destination_type": "waivers",
+     "destination_team_key": null
+    }
+   ]
+  },
+  {
+   "id": 322,
+   "type": "add/drop",
+   "status": "successful",
+   "timestamp": 1797412294,
+   "faab_bid": 0,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "Jacoby Brissett",
+     "position": "QB",
+     "nfl_team": "Bal",
+     "action": "add",
+     "source_type": "waivers",
+     "source_team_key": null,
+     "destination_type": "team",
+     "destination_team_key": "470.l.8049.t.1"
+    },
+    {
+     "name": "AJ Barner",
+     "position": "TE",
+     "nfl_team": "Sea",
+     "action": "drop",
+     "source_type": "team",
+     "source_team_key": "470.l.8049.t.1",
+     "destination_type": "waivers",
+     "destination_team_key": null
+    }
+   ]
+  },
+  {
+   "id": 321,
+   "type": "add/drop",
+   "status": "successful",
+   "timestamp": 1797412294,
+   "faab_bid": 0,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "RJ Harvey",
+     "position": "RB",
+     "nfl_team": "Den",
+     "action": "add",
+     "source_type": "waivers",
+     "source_team_key": null,
+     "destination_type": "team",
+     "destination_team_key": "470.l.8049.t.1"
+    },
+    {
+     "name": "Packers",
+     "position": "DEF",
+     "nfl_team": "GB",
+     "action": "drop",
+     "source_type": "team",
+     "source_team_key": "470.l.8049.t.1",
+     "destination_type": "waivers",
+     "destination_team_key": null
+    }
+   ]
+  },
+  {
+   "id": 320,
+   "type": "add/drop",
+   "status": "successful",
+   "timestamp": 1797412294,
+   "faab_bid": 4,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "Saints",
+     "position": "DEF",
+     "nfl_team": "NO",
+     "action": "add",
+     "source_type": "waivers",
+     "source_team_key": null,
+     "destination_type": "team",
+     "destination_team_key": "470.l.8049.t.6"
+    },
+    {
+     "name": "Bears",
+     "position": "DEF",
+     "nfl_team": "Chi",
+     "action": "drop",
+     "source_type": "team",
+     "source_team_key": "470.l.8049.t.6",
+     "destination_type": "waivers",
+     "destination_team_key": null
+    }
+   ]
+  },
+  {
+   "id": 319,
+   "type": "add/drop",
+   "status": "successful",
+   "timestamp": 1797412294,
+   "faab_bid": 5,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "Ted Hurst III",
+     "position": "WR",
+     "nfl_team": "TB",
+     "action": "add",
+     "source_type": "waivers",
+     "source_team_key": null,
+     "destination_type": "team",
+     "destination_team_key": "470.l.8049.t.5"
+    },
+    {
+     "name": "Josh Cameron",
+     "position": "WR",
+     "nfl_team": "Jax",
+     "action": "drop",
+     "source_type": "team",
+     "source_team_key": "470.l.8049.t.5",
+     "destination_type": "waivers",
+     "destination_team_key": null
+    }
+   ]
+  },
+  {
+   "id": 318,
+   "type": "add/drop",
+   "status": "successful",
+   "timestamp": 1797412294,
+   "faab_bid": 6,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "Sean Tucker",
+     "position": "RB",
+     "nfl_team": "TB",
+     "action": "add",
+     "source_type": "waivers",
+     "source_team_key": null,
+     "destination_type": "team",
+     "destination_team_key": "470.l.8049.t.5"
+    },
+    {
+     "name": "Emmett Johnson",
+     "position": "RB",
+     "nfl_team": "KC",
+     "action": "drop",
+     "source_type": "team",
+     "source_team_key": "470.l.8049.t.5",
+     "destination_type": "waivers",
+     "destination_team_key": null
+    }
+   ]
+  },
+  {
+   "id": 317,
+   "type": "add/drop",
+   "status": "successful",
+   "timestamp": 1797412294,
+   "faab_bid": 13,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "Justin Herbert",
+     "position": "QB",
+     "nfl_team": "LAC",
+     "action": "add",
+     "source_type": "waivers",
+     "source_team_key": null,
+     "destination_type": "team",
+     "destination_team_key": "470.l.8049.t.4"
+    },
+    {
+     "name": "Tommy DeVito",
+     "position": "QB",
+     "nfl_team": "NE",
+     "action": "drop",
+     "source_type": "team",
+     "source_team_key": "470.l.8049.t.4",
+     "destination_type": "waivers",
+     "destination_team_key": null
+    }
+   ]
+  },
   {
    "id": 316,
    "type": "commish",

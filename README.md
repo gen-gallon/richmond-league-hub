@@ -17,7 +17,10 @@ GitHub Actions (every 4h) ──> ingest/ (Python) ──> Yahoo Fantasy API (re
 - Finished seasons are pulled once and cached in `site/data/seasons/`. Only the current season is refreshed.
 - **site/** is plain HTML/CSS/JS with no build step: This Season, All-Time, Head-to-Head, Records, and Past Seasons.
 - Privacy: only team names, manager nicknames and stats are stored. Manager emails and Yahoo GUIDs are never
-  written; owners are identified by a short hash. The page has `noindex` so search engines skip it.
+  written. Yahoo hides GUIDs, so owners are matched across seasons by a keyed hash of their email (keyed with
+  the `YAHOO_CLIENT_SECRET` secret, or `OWNER_ID_SALT` if set), falling back to their nickname; the email is
+  dropped as soon as it is hashed. Name fixes and same-person merges go in `config/owners.json`.
+  The page has `noindex` so search engines skip it.
 
 Until Yahoo credentials are added, the site shows clearly labelled **demo data** (`python -m ingest.demo`).
 

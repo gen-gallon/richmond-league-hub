@@ -153,3 +153,25 @@ def test_past_league_keys():
     keys = build.past_league_keys(c, {"past_leagues": {"2011": "555", "2012": "1", "2010": "242.l.9", "_x": "y"}}, {2012})
     assert keys == ["242.l.9", "461.l.555"]
     assert c.paths == ["games;game_codes=nfl;seasons=2011"]
+
+
+def test_email_becomes_private_account_id():
+    rows = parse.parse_standings(load("standings"))
+    alan, mike = rows[0], rows[1]
+    assert alan["account_id"] and alan["account_id"] != mike["account_id"]
+    assert alan["owner_id"] == alan["account_id"]
+    assert "@" not in json.dumps(rows)
+
+
+def test_account_ids_link_seasons_and_split_hidden_managers():
+    def row(nick, acct=None):
+        return {"owner_name": nick, "nickname": nick, "account_id": acct, "owner_id": "x"}
+    seasons = [
+        {"season": 2010, "standings": [row("Grant"), row("-- hidden --", "a1"), row("Hidden manager", "a2")]},
+        {"season": 2012, "standings": [row("gtb", "a3"), row("Grant", "a3")]},
+    ]
+    apply_owner_config(seasons, {"names": {"Grant": "Grant G"}})
+    old, new = seasons[0]["standings"], seasons[1]["standings"]
+    assert old[0]["owner_id"] == "a3"  # name-only season linked via nickname
+    assert old[1]["owner_id"] != old[2]["owner_id"]  # two hidden managers kept apart
+    assert {t["owner_name"] for t in new} == {"Grant G"}

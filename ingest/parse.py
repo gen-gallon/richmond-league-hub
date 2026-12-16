@@ -6,6 +6,8 @@ GUIDs are never written out: owners are identified by a short hash of the GUID.
 from __future__ import annotations
 
 import hashlib
+import hmac
+import os
 import xml.etree.ElementTree as ET
 from typing import Any
 
@@ -63,6 +65,20 @@ def owner_id_for(nickname: str | None) -> str:
     return hashlib.sha1(f"name:{canonical_nickname(nickname)}".encode()).hexdigest()[:10]
 
 
+def account_id_for(email: str | None) -> str | None:
+    """Private, stable owner id derived from a manager's email; the email itself is never kept.
+
+    Yahoo hides GUIDs but (for league members) still returns emails. The email is
+    turned into a keyed hash right away, so the public data can't be matched back
+    to an address without the repo's secret. Returns None if no usable email.
+    """
+    email = (email or "").strip().lower()
+    if "@" not in email:
+        return None
+    key = (os.environ.get("OWNER_ID_SALT") or os.environ.get("YAHOO_CLIENT_SECRET") or "").encode()
+    return "a" + hmac.new(key, email.encode(), hashlib.sha256).hexdigest()[:9]
+
+
 def renew_to_league_key(renew: str | None) -> str | None:
     """Yahoo 'renew'/'renewed' fields look like '380_169896' -> '380.l.169896'."""
     if not renew or "_" not in renew:
@@ -115,26 +131,28 @@ def parse_settings(root: ET.Element) -> dict[str, Any]:
 
 # ---------------------------------------------------------------- teams
 
-def _manager(team: ET.Element) -> tuple[str, str]:
-    """Return (owner_id, nickname) for a team's primary manager. The GUID is never read."""
+def _manager(team: ET.Element) -> tuple[str | None, str]:
+    """Return (account_id, nickname) for a team's primary manager.
+
+    The GUID is never read; the email is only used to derive account_id and is dropped.
+    """
     managers = team.findall("./managers/manager")
     if not managers:
-        nickname = _text(team, "name") or "Unknown"
-    else:
-        primary = next((m for m in managers if not _bool(m, "is_comanager")), managers[0])
-        nickname = canonical_nickname(_text(primary, "nickname"))
-    return owner_id_for(nickname), nickname
+        return None, _text(team, "name") or "Unknown"
+    primary = next((m for m in managers if not _bool(m, "is_comanager")), managers[0])
+    return account_id_for(_text(primary, "email")), canonical_nickname(_text(primary, "nickname"))
 
 
 def parse_team_basic(team: ET.Element) -> dict[str, Any]:
-    owner_id, owner_name = _manager(team)
+    account_id, owner_name = _manager(team)
     return {
         "team_key": _text(team, "team_key"),
         "team_id": _int(team, "team_id"),
         "name": _text(team, "name"),
-        "owner_id": owner_id,
+        "owner_id": account_id or owner_id_for(owner_name),
         "owner_name": owner_name,
         "nickname": owner_name,  # raw Yahoo nickname; owner_name may be overridden by config
+        "account_id": account_id,  # keyed hash of the email, or None
         "logo": _text(team, "team_logos/team_logo/url"),
         "moves": _int(team, "number_of_moves"),
         "trades": _int(team, "number_of_trades"),

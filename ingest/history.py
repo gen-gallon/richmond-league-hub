@@ -4,7 +4,7 @@ from __future__ import annotations
 from collections import defaultdict
 from typing import Any
 
-from .parse import canonical_nickname, owner_id_for
+from .parse import HIDDEN_NAME, canonical_nickname, owner_id_for
 
 
 def _finished_matchup(m: dict, season_finished: bool) -> bool:
@@ -14,31 +14,44 @@ def _finished_matchup(m: dict, season_finished: bool) -> bool:
 
 
 def apply_owner_config(seasons: list[dict], config: dict) -> None:
-    """Recompute owner ids from nicknames, then apply merges and display names, in place.
+    """Work out each team's owner id, then apply merges and display names, in place.
 
-    Keys and values in config 'merge' and 'names' can be either an owner id (from
-    config/owners_seen.json) or a Yahoo nickname as it appears there, e.g.
+    Base id: the account id (keyed hash of the manager's email) when Yahoo gave one,
+    else the same nickname's account id from another season, else a hash of the
+    nickname. Keys and values in config 'merge' and 'names' can be an owner id (from
+    config/owners_seen.json) or a nickname, e.g.
     {"merge": {"Old Nickname": "New Nickname"}, "names": {"Hidden manager": "Mike"}}.
     Idempotent: safe to run on season files that were already processed.
     """
-    def to_id(x: str) -> str:
-        return x if x in known_ids else owner_id_for(x)
+    rows = [t for s in sorted(seasons, key=lambda s: s["season"]) for t in s["standings"]]
+    for t in rows:
+        # Season files from before nicknames were stored separately: owner_name was raw.
+        t["nickname"] = canonical_nickname(t.get("nickname") or t["owner_name"])
+    nick_account = {}  # nickname -> account id (most recent season wins)
+    for t in rows:
+        if t.get("account_id") and t["nickname"] != HIDDEN_NAME:
+            nick_account[t["nickname"]] = t["account_id"]
 
-    for s in seasons:
-        for t in s["standings"]:
-            # Season files from before nicknames were stored separately: owner_name was raw.
-            t["nickname"] = canonical_nickname(t.get("nickname") or t["owner_name"])
-    known_ids = {owner_id_for(t["nickname"]) for s in seasons for t in s["standings"]}
+    def base_id(t: dict) -> str:
+        return t.get("account_id") or nick_account.get(t["nickname"]) or owner_id_for(t["nickname"])
+
+    known_ids = {base_id(t) for t in rows}
+    nick_ids = {}
+    for t in rows:
+        nick_ids[t["nickname"]] = base_id(t)
+
+    def to_id(x: str) -> str:
+        return x if x in known_ids else nick_ids.get(canonical_nickname(x), owner_id_for(x))
+
     merge = {to_id(k): to_id(v) for k, v in (config.get("merge") or {}).items()}
     names = {to_id(k): v for k, v in (config.get("names") or {}).items()}
-    for s in seasons:
-        for t in s["standings"]:
-            oid = owner_id_for(t["nickname"])
-            seen = set()
-            while oid in merge and oid not in seen:  # allow chains A -> B -> C
-                seen.add(oid)
-                oid = merge[oid]
-            t["owner_id"] = oid
+    for t in rows:
+        oid = base_id(t)
+        seen = set()
+        while oid in merge and oid not in seen:  # allow chains A -> B -> C
+            seen.add(oid)
+            oid = merge[oid]
+        t["owner_id"] = oid
     # A merged owner shows under their most recent nickname unless 'names' says otherwise.
     latest = {}
     for s in sorted(seasons, key=lambda s: s["season"]):

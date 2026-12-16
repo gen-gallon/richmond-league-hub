@@ -28,6 +28,8 @@ DATA = ROOT / "site" / "data"
 SEASONS = DATA / "seasons"
 CONFIG = ROOT / "config"
 log = logging.getLogger("ingest")
+# Bump when season files need re-pulling for a new field (2: owner account ids from email).
+DATA_VERSION = 2
 
 
 def load_json(path: Path, default=None):
@@ -121,7 +123,9 @@ def pull_season(client: YahooClient, league_key: str, existing: dict | None) -> 
         log.warning("Transactions failed for %s: %s", league_key, e)
         transactions = (existing or {}).get("transactions", [])
 
-    return {**meta, "settings": settings, "standings": standings, "matchups": matchups,
+    with_account = sum(1 for t in standings if t.get("account_id"))
+    log.info("Season %s: %d of %d managers matched by account", meta["season"], with_account, len(standings))
+    return {**meta, "data_version": DATA_VERSION, "settings": settings, "standings": standings, "matchups": matchups,
             "draft": draft, "transactions": transactions}
 
 
@@ -170,7 +174,8 @@ def main() -> None:
         while key and key not in seen_keys and len(seasons) < args.max_seasons:
             seen_keys.add(key)
             existing = cached_by_key.get(key)
-            if existing and existing.get("is_finished") and not args.full:
+            if (existing and existing.get("is_finished") and not args.full
+                    and existing.get("data_version", 1) >= DATA_VERSION):
                 log.info("Using cached season %s", existing["season"])
                 season = existing
             else:

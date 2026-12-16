@@ -2,7 +2,7 @@
 
 const $ = (sel) => document.querySelector(sel);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const fmt = (n, d = 2) => (n == null ? "–" : Number(n).toFixed(d));
+const fmt = (n, d = 2) => (n == null ? "–" : Number(n).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d }));
 const rec = (w, l, t) => `${w}-${l}${t ? "-" + t : ""}`;
 const cache = {};
 
@@ -113,7 +113,7 @@ function renderHistory() {
       `<span class="team">${esc(o.name)}</span>`, o.seasons,
       o.titles ? `<span class="pill gold">${o.titles}</span>` : "0",
       rec(o.wins, o.losses, o.ties), fmt(o.win_pct, 3).replace(/^0/, ""), o.playoffs,
-      rec(o.playoff_wins, o.playoff_losses), fmt(o.avg_finish, 1), Math.round(o.points_for).toLocaleString(), o.last_places,
+      rec(o.playoff_wins, o.playoff_losses), fmt(o.avg_finish, 1), fmt(o.points_for, 0), o.last_places,
     ])
   );
   $("#tab-history").innerHTML = `<h2>Champions</h2><div class="champs">${champs || "<p class='muted'>No completed seasons yet.</p>"}</div>

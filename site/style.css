@@ -58,6 +58,8 @@ select { font: inherit; padding: 6px 10px; border-radius: 8px; border: 1px solid
 .champ .yr { font-weight: 800; font-size: 18px; }
 .h2h td { text-align: center; font-size: 13px; }
 .h2h td.self { background: #eeeae3; }
+.h2h td.heat { color: var(--ink); font-weight: 600; }
+.heat-key i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin: 0 4px 0 8px; vertical-align: -1px; border: 1px solid var(--line); }
 .h2h th.rowh { text-align: left; position: sticky; left: 0; background: var(--head); }
 .footer { padding: 24px 16px 40px; font-size: 13px; }
 .footer p { margin: 4px 0; }

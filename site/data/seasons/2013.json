@@ -12,6 +12,7 @@
  "scoring_type": "head",
  "renew": "273.l.16897",
  "renewed": "331.l.30940",
+ "data_version": 2,
  "settings": {
   "num_playoff_teams": 6,
   "playoff_start_week": 14,
@@ -26,6 +27,8 @@
    "name": "J Bone",
    "owner_id": "0147f61d7e",
    "owner_name": "Jason",
+   "nickname": "Jason",
+   "account_id": null,
    "logo": "https://s.yimg.com/dh/ap/fantasy/img/profile_96.png",
    "moves": 33,
    "trades": 0,
@@ -36,8 +39,7 @@
    "ties": 0,
    "points_for": 1385.72,
    "points_against": 1185.44,
-   "streak": "W4",
-   "nickname": "Jason"
+   "streak": "W4"
   },
   {
    "team_key": "314.l.8772.t.1",
@@ -45,6 +47,8 @@
    "name": "London Was A Cop",
    "owner_id": "3eda73c725",
    "owner_name": "Dillon",
+   "nickname": "Dillon",
+   "account_id": null,
    "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/25198320641_3b1f524a35.jpg",
    "moves": 49,
    "trades": 0,
@@ -55,8 +59,7 @@
    "ties": 0,
    "points_for": 1367.72,
    "points_against": 1236.96,
-   "streak": "W1",
-   "nickname": "Dillon"
+   "streak": "W1"
   },
   {
    "team_key": "314.l.8772.t.4",
@@ -64,6 +67,8 @@
    "name": "Carlos Danger",
    "owner_id": "4be3421c20",
    "owner_name": "Alan",
+   "nickname": "Alan",
+   "account_id": null,
    "logo": "https://s.yimg.com/dh/ap/fantasy/img/profile_96.png",
    "moves": 31,
    "trades": 2,
@@ -74,8 +79,7 @@
    "ties": 0,
    "points_for": 1429.96,
    "points_against": 1267.32,
-   "streak": "W2",
-   "nickname": "Alan"
+   "streak": "W2"
   },
   {
    "team_key": "314.l.8772.t.9",
@@ -83,6 +87,8 @@
    "name": "C.R.E.A.M.",
    "owner_id": "5b9b11942b",
    "owner_name": "Hidden manager (2013)",
+   "nickname": "Hidden manager",
+   "account_id": null,
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_8.png",
    "moves": 10,
    "trades": 0,
@@ -93,8 +99,7 @@
    "ties": 0,
    "points_for": 1353.7,
    "points_against": 1327.82,
-   "streak": "L1",
-   "nickname": "Hidden manager"
+   "streak": "L1"
   },
   {
    "team_key": "314.l.8772.t.5",
@@ -102,6 +107,8 @@
    "name": "Not In Gay Porn Yet",
    "owner_id": "11884640a9",
    "owner_name": "Chris",
+   "nickname": "Chris",
+   "account_id": null,
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_10.png",
    "moves": 21,
    "trades": 0,
@@ -112,8 +119,7 @@
    "ties": 0,
    "points_for": 1360.76,
    "points_against": 1346.84,
-   "streak": "L2",
-   "nickname": "Chris"
+   "streak": "L2"
   },
   {
    "team_key": "314.l.8772.t.3",
@@ -121,6 +127,8 @@
    "name": "Foreskin for the win",
    "owner_id": "8129b66f61",
    "owner_name": "Hunter",
+   "nickname": "hunter o",
+   "account_id": null,
    "logo": "https://s.yimg.com/dh/ap/fantasy/img/profile_96.png",
    "moves": 19,
    "trades": 1,
@@ -131,8 +139,7 @@
    "ties": 0,
    "points_for": 1211.26,
    "points_against": 1252.28,
-   "streak": "W1",
-   "nickname": "hunter o"
+   "streak": "W1"
   },
   {
    "team_key": "314.l.8772.t.10",
@@ -140,6 +147,8 @@
    "name": "Someone else's turn",
    "owner_id": "0e197ef2d8",
    "owner_name": "Grant",
+   "nickname": "gtb",
+   "account_id": null,
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 32,
    "trades": 2,
@@ -150,8 +159,7 @@
    "ties": 0,
    "points_for": 1241.38,
    "points_against": 1337.24,
-   "streak": "L3",
-   "nickname": "gtb"
+   "streak": "L3"
   },
   {
    "team_key": "314.l.8772.t.6",
@@ -159,6 +167,8 @@
    "name": "I Was Wrong",
    "owner_id": "dd20efbe78",
    "owner_name": "Stephen",
+   "nickname": "Stephen",
+   "account_id": null,
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 15,
    "trades": 0,
@@ -169,8 +179,7 @@
    "ties": 0,
    "points_for": 1096.0,
    "points_against": 1302.78,
-   "streak": "W1",
-   "nickname": "Stephen"
+   "streak": "W1"
   },
   {
    "team_key": "314.l.8772.t.2",
@@ -178,6 +187,8 @@
    "name": "Bretty Boo",
    "owner_id": "be39370aac",
    "owner_name": "Brett",
+   "nickname": "Brett Wischow",
+   "account_id": null,
    "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/25172495022_86405cd1ea.jpg",
    "moves": 31,
    "trades": 1,
@@ -188,15 +199,16 @@
    "ties": 0,
    "points_for": 1117.52,
    "points_against": 1287.44,
-   "streak": "L1",
-   "nickname": "Brett Wischow"
+   "streak": "L1"
   },
   {
    "team_key": "314.l.8772.t.8",
    "team_id": 8,
    "name": "you have changed",
-   "owner_id": "f7f8ddc451",
-   "owner_name": "you have changed",
+   "owner_id": "5b9b11942b",
+   "owner_name": "Hidden manager (2013)",
+   "nickname": "Hidden manager",
+   "account_id": null,
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 22,
    "trades": 0,
@@ -207,8 +219,7 @@
    "ties": 0,
    "points_for": 1289.26,
    "points_against": 1309.16,
-   "streak": "L1",
-   "nickname": "you have changed"
+   "streak": "L1"
   }
  ],
  "matchups": [

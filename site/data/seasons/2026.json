@@ -12,6 +12,7 @@
  "scoring_type": "head",
  "renew": "461.l.19735",
  "renewed": null,
+ "data_version": 2,
  "settings": {
   "num_playoff_teams": 6,
   "playoff_start_week": 15,
@@ -26,6 +27,8 @@
    "name": "Clanker Banger",
    "owner_id": "8129b66f61",
    "owner_name": "Hunter",
+   "nickname": "hunter o",
+   "account_id": null,
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 10,
    "trades": 1,
@@ -36,8 +39,7 @@
    "ties": 0,
    "points_for": 1962.34,
    "points_against": 1795.42,
-   "streak": "W5",
-   "nickname": "hunter o"
+   "streak": "W5"
   },
   {
    "team_key": "470.l.8049.t.6",
@@ -45,6 +47,8 @@
    "name": "Jimmy Williams",
    "owner_id": "0e197ef2d8",
    "owner_name": "Grant",
+   "nickname": "gtb",
+   "account_id": null,
    "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/b38f46e3afc242d509f786f22e91adcc9b156947ebe544c2d99f849f1e010d70.jpg",
    "moves": 27,
    "trades": 0,
@@ -55,8 +59,7 @@
    "ties": 0,
    "points_for": 1974.7,
    "points_against": 1757.74,
-   "streak": "W3",
-   "nickname": "gtb"
+   "streak": "W3"
   },
   {
    "team_key": "470.l.8049.t.9",
@@ -64,6 +67,8 @@
    "name": "Love Tyrod",
    "owner_id": "15b853bff9",
    "owner_name": "Mickey",
+   "nickname": "Hidden manager",
+   "account_id": null,
    "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/9610c304d3c70b30f78fb162402cae061baaa6cdb512f0c2e5a143c3ceee56d4.jpg",
    "moves": 41,
    "trades": 0,
@@ -74,8 +79,7 @@
    "ties": 0,
    "points_for": 1867.26,
    "points_against": 1835.76,
-   "streak": "W2",
-   "nickname": "Hidden manager"
+   "streak": "W2"
   },
   {
    "team_key": "470.l.8049.t.3",
@@ -83,6 +87,8 @@
    "name": "This Year Is Over",
    "owner_id": "dd20efbe78",
    "owner_name": "Stephen",
+   "nickname": "Stephen",
+   "account_id": null,
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 17,
    "trades": 0,
@@ -93,8 +99,7 @@
    "ties": 0,
    "points_for": 1785.0,
    "points_against": 1809.3,
-   "streak": "W2",
-   "nickname": "Stephen"
+   "streak": "W2"
   },
   {
    "team_key": "470.l.8049.t.1",
@@ -102,6 +107,8 @@
    "name": "Hoos Your Daddy",
    "owner_id": "3eda73c725",
    "owner_name": "Dillon",
+   "nickname": "Dillon",
+   "account_id": null,
    "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/25198320641_3b1f524a35.jpg",
    "moves": 52,
    "trades": 0,
@@ -112,8 +119,7 @@
    "ties": 0,
    "points_for": 1991.7,
    "points_against": 1863.0,
-   "streak": "L1",
-   "nickname": "Dillon"
+   "streak": "L1"
   },
   {
    "team_key": "470.l.8049.t.5",
@@ -121,6 +127,8 @@
    "name": "Never Gonna Gibbs You Up",
    "owner_id": "0147f61d7e",
    "owner_name": "Jason",
+   "nickname": "Jason",
+   "account_id": null,
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_9_j.png",
    "moves": 34,
    "trades": 0,
@@ -131,8 +139,7 @@
    "ties": 0,
    "points_for": 1900.82,
    "points_against": 1863.02,
-   "streak": "L2",
-   "nickname": "Jason"
+   "streak": "L2"
   },
   {
    "team_key": "470.l.8049.t.7",
@@ -140,6 +147,8 @@
    "name": "Larry Culpepper",
    "owner_id": "4be3421c20",
    "owner_name": "Alan",
+   "nickname": "Alan",
+   "account_id": null,
    "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/36916181211_2aaa0e.jpg",
    "moves": 22,
    "trades": 0,
@@ -150,8 +159,7 @@
    "ties": 0,
    "points_for": 1889.44,
    "points_against": 1867.12,
-   "streak": "L3",
-   "nickname": "Alan"
+   "streak": "L3"
   },
   {
    "team_key": "470.l.8049.t.8",
@@ -159,6 +167,8 @@
    "name": "Matty Ice",
    "owner_id": "8a47937c1d",
    "owner_name": "Wellman",
+   "nickname": "Matt",
+   "account_id": null,
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_11.png",
    "moves": 2,
    "trades": 0,
@@ -169,8 +179,7 @@
    "ties": 0,
    "points_for": 1729.98,
    "points_against": 1724.32,
-   "streak": "W1",
-   "nickname": "Matt"
+   "streak": "W1"
   },
   {
    "team_key": "470.l.8049.t.10",
@@ -178,6 +187,8 @@
    "name": "you have changed",
    "owner_id": "7d6f0761db",
    "owner_name": "Cao",
+   "nickname": "Michael",
+   "account_id": null,
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 21,
    "trades": 1,
@@ -188,8 +199,7 @@
    "ties": 0,
    "points_for": 1579.32,
    "points_against": 1820.12,
-   "streak": "L7",
-   "nickname": "Michael"
+   "streak": "L7"
   },
   {
    "team_key": "470.l.8049.t.2",
@@ -197,6 +207,8 @@
    "name": "Bretty Boo",
    "owner_id": "be39370aac",
    "owner_name": "Brett",
+   "nickname": "Brett Wischow",
+   "account_id": null,
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 13,
    "trades": 0,
@@ -207,8 +219,7 @@
    "ties": 0,
    "points_for": 1652.84,
    "points_against": 1997.6,
-   "streak": "L9",
-   "nickname": "Brett Wischow"
+   "streak": "L9"
   }
  ],
  "matchups": [
@@ -1623,12 +1634,12 @@
     {
      "team_key": "470.l.8049.t.1",
      "points": 0.0,
-     "projected": 140.81
+     "projected": 140.76
     },
     {
      "team_key": "470.l.8049.t.3",
      "points": 0.0,
-     "projected": 132.43
+     "projected": 132.41
     }
    ]
   },
@@ -1643,12 +1654,12 @@
     {
      "team_key": "470.l.8049.t.5",
      "points": 0.0,
-     "projected": 128.93
+     "projected": 128.81
     },
     {
      "team_key": "470.l.8049.t.9",
      "points": 0.0,
-     "projected": 129.48
+     "projected": 129.46
     }
    ]
   }

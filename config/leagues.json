@@ -1,0 +1,4 @@
+{
+  "_help": "Old seasons Yahoo didn't link to the following year's league. Map each season to its Yahoo league id, e.g. \"2011\": \"123456\".",
+  "past_leagues": {}
+}

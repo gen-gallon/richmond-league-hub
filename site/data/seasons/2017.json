@@ -24,7 +24,7 @@
    "team_key": "371.l.32291.t.2",
    "team_id": 2,
    "name": "Bretty Boo",
-   "owner_id": "5a7e24a745",
+   "owner_id": "016f859b29",
    "owner_name": "Brett Wischow",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 35,
@@ -36,13 +36,14 @@
    "ties": 0,
    "points_for": 1214.58,
    "points_against": 1206.68,
-   "streak": "L1"
+   "streak": "L1",
+   "nickname": "Brett Wischow"
   },
   {
    "team_key": "371.l.32291.t.4",
    "team_id": 4,
    "name": "Team Suckass",
-   "owner_id": "5a7e24a745",
+   "owner_id": "9ee5e80e99",
    "owner_name": "Jason",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 32,
@@ -54,13 +55,14 @@
    "ties": 0,
    "points_for": 1398.14,
    "points_against": 1230.6,
-   "streak": "W4"
+   "streak": "W4",
+   "nickname": "Jason"
   },
   {
    "team_key": "371.l.32291.t.6",
    "team_id": 6,
    "name": "Jimmy Williams",
-   "owner_id": "5a7e24a745",
+   "owner_id": "efa6e3a2bc",
    "owner_name": "gtb",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 30,
@@ -72,13 +74,14 @@
    "ties": 0,
    "points_for": 1143.46,
    "points_against": 983.06,
-   "streak": "W3"
+   "streak": "W3",
+   "nickname": "gtb"
   },
   {
    "team_key": "371.l.32291.t.10",
    "team_id": 10,
    "name": "you have changed",
-   "owner_id": "5a7e24a745",
+   "owner_id": "f7f8ddc451",
    "owner_name": "you have changed",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 25,
@@ -90,13 +93,14 @@
    "ties": 0,
    "points_for": 1231.54,
    "points_against": 1175.36,
-   "streak": "W1"
+   "streak": "W1",
+   "nickname": "you have changed"
   },
   {
    "team_key": "371.l.32291.t.1",
    "team_id": 1,
    "name": "Hoos Your Daddy",
-   "owner_id": "5a7e24a745",
+   "owner_id": "cace411149",
    "owner_name": "Dillon",
    "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/25198320641_3b1f524a35.jpg",
    "moves": 33,
@@ -108,14 +112,15 @@
    "ties": 0,
    "points_for": 1288.26,
    "points_against": 1178.76,
-   "streak": "W1"
+   "streak": "W1",
+   "nickname": "Dillon"
   },
   {
    "team_key": "371.l.32291.t.7",
    "team_id": 7,
    "name": "God with the 'Rod",
-   "owner_id": "5a7e24a745",
-   "owner_name": "-- hidden --",
+   "owner_id": "0cf57d1462",
+   "owner_name": "Hidden manager",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_12.png",
    "moves": 28,
    "trades": 0,
@@ -126,13 +131,14 @@
    "ties": 0,
    "points_for": 1225.86,
    "points_against": 1173.68,
-   "streak": "W2"
+   "streak": "W2",
+   "nickname": "Hidden manager"
   },
   {
    "team_key": "371.l.32291.t.8",
    "team_id": 8,
    "name": "Larry Culpepper",
-   "owner_id": "5a7e24a745",
+   "owner_id": "ecd3d8b07f",
    "owner_name": "Alan",
    "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/36916181211_2aaa0e.jpg",
    "moves": 33,
@@ -144,13 +150,14 @@
    "ties": 0,
    "points_for": 1077.82,
    "points_against": 1221.92,
-   "streak": "L7"
+   "streak": "L7",
+   "nickname": "Alan"
   },
   {
    "team_key": "371.l.32291.t.3",
    "team_id": 3,
    "name": "Chris 2.0",
-   "owner_id": "5a7e24a745",
+   "owner_id": "447ed33952",
    "owner_name": "Matt",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_11.png",
    "moves": 4,
@@ -162,13 +169,14 @@
    "ties": 0,
    "points_for": 1109.56,
    "points_against": 1296.44,
-   "streak": "L4"
+   "streak": "L4",
+   "nickname": "Matt"
   },
   {
    "team_key": "371.l.32291.t.5",
    "team_id": 5,
    "name": "Foreskin for the win",
-   "owner_id": "5a7e24a745",
+   "owner_id": "c395a76428",
    "owner_name": "hunter o",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 12,
@@ -180,13 +188,14 @@
    "ties": 0,
    "points_for": 1147.8,
    "points_against": 1206.5,
-   "streak": "L2"
+   "streak": "L2",
+   "nickname": "hunter o"
   },
   {
    "team_key": "371.l.32291.t.9",
    "team_id": 9,
    "name": "The Muff-In Man",
-   "owner_id": "5a7e24a745",
+   "owner_id": "da6f0ba0ab",
    "owner_name": "Stephen",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 14,
@@ -198,7 +207,8 @@
    "ties": 0,
    "points_for": 955.78,
    "points_against": 1119.8,
-   "streak": "L1"
+   "streak": "L1",
+   "nickname": "Stephen"
   }
  ],
  "matchups": [

@@ -4,6 +4,8 @@ from __future__ import annotations
 from collections import defaultdict
 from typing import Any
 
+from .parse import canonical_nickname, owner_id_for
+
 
 def _finished_matchup(m: dict, season_finished: bool) -> bool:
     if len(m["teams"]) != 2 or any(t["points"] is None for t in m["teams"]):
@@ -12,14 +14,39 @@ def _finished_matchup(m: dict, season_finished: bool) -> bool:
 
 
 def apply_owner_config(seasons: list[dict], config: dict) -> None:
-    """Merge owner ids (someone switched Yahoo accounts) and apply display-name overrides in place."""
-    merge = config.get("merge", {})
-    names = config.get("names", {})
+    """Recompute owner ids from nicknames, then apply merges and display names, in place.
+
+    Keys and values in config 'merge' and 'names' can be either an owner id (from
+    config/owners_seen.json) or a Yahoo nickname as it appears there, e.g.
+    {"merge": {"Old Nickname": "New Nickname"}, "names": {"Hidden manager": "Mike"}}.
+    Idempotent: safe to run on season files that were already processed.
+    """
+    def to_id(x: str) -> str:
+        return x if x in known_ids else owner_id_for(x)
+
     for s in seasons:
         for t in s["standings"]:
-            t["owner_id"] = merge.get(t["owner_id"], t["owner_id"])
-            if t["owner_id"] in names:
-                t["owner_name"] = names[t["owner_id"]]
+            # Season files from before nicknames were stored separately: owner_name was raw.
+            t["nickname"] = canonical_nickname(t.get("nickname") or t["owner_name"])
+    known_ids = {owner_id_for(t["nickname"]) for s in seasons for t in s["standings"]}
+    merge = {to_id(k): to_id(v) for k, v in (config.get("merge") or {}).items()}
+    names = {to_id(k): v for k, v in (config.get("names") or {}).items()}
+    for s in seasons:
+        for t in s["standings"]:
+            oid = owner_id_for(t["nickname"])
+            seen = set()
+            while oid in merge and oid not in seen:  # allow chains A -> B -> C
+                seen.add(oid)
+                oid = merge[oid]
+            t["owner_id"] = oid
+    # A merged owner shows under their most recent nickname unless 'names' says otherwise.
+    latest = {}
+    for s in sorted(seasons, key=lambda s: s["season"]):
+        for t in s["standings"]:
+            latest[t["owner_id"]] = t["nickname"]
+    for s in seasons:
+        for t in s["standings"]:
+            t["owner_name"] = names.get(t["owner_id"], latest[t["owner_id"]])
 
 
 def build_history(seasons: list[dict], top_n: int = 10) -> dict[str, Any]:

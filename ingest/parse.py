@@ -39,9 +39,28 @@ def _bool(el, path) -> bool:
     return _text(el, path) == "1"
 
 
-def owner_id_for(guid: str | None, fallback: str | None) -> str:
-    basis = guid if guid and guid not in ("--", "") else f"name:{fallback or 'unknown'}"
-    return hashlib.sha1(basis.encode()).hexdigest()[:10]
+HIDDEN_NAME = "Hidden manager"
+
+
+def is_hidden(nickname: str | None) -> bool:
+    """Yahoo shows '-- hidden --' (spacing varies) for managers with private profiles."""
+    return (nickname or "").replace(" ", "").lower() == "--hidden--"
+
+
+def canonical_nickname(nickname: str | None) -> str:
+    if not nickname:
+        return "Unknown"
+    return HIDDEN_NAME if is_hidden(nickname) else nickname.strip()
+
+
+def owner_id_for(nickname: str | None) -> str:
+    """Stable short id for an owner, from their Yahoo nickname.
+
+    Yahoo masks every manager's GUID as '--hidden--' for third-party apps, so the
+    GUID can't tell owners apart. Nicknames are unique within a season and stable
+    across seasons; renames are folded together with 'merge' in config/owners.json.
+    """
+    return hashlib.sha1(f"name:{canonical_nickname(nickname)}".encode()).hexdigest()[:10]
 
 
 def renew_to_league_key(renew: str | None) -> str | None:
@@ -97,15 +116,14 @@ def parse_settings(root: ET.Element) -> dict[str, Any]:
 # ---------------------------------------------------------------- teams
 
 def _manager(team: ET.Element) -> tuple[str, str]:
-    """Return (owner_id, display_name) for a team's primary manager."""
+    """Return (owner_id, nickname) for a team's primary manager. The GUID is never read."""
     managers = team.findall("./managers/manager")
     if not managers:
-        return owner_id_for(None, _text(team, "name")), _text(team, "name") or "Unknown"
-    primary = next((m for m in managers if not _bool(m, "is_comanager")), managers[0])
-    nickname = _text(primary, "nickname") or "Unknown"
-    if nickname == "--hidden--":
         nickname = _text(team, "name") or "Unknown"
-    return owner_id_for(_text(primary, "guid"), nickname), nickname
+    else:
+        primary = next((m for m in managers if not _bool(m, "is_comanager")), managers[0])
+        nickname = canonical_nickname(_text(primary, "nickname"))
+    return owner_id_for(nickname), nickname
 
 
 def parse_team_basic(team: ET.Element) -> dict[str, Any]:
@@ -116,6 +134,7 @@ def parse_team_basic(team: ET.Element) -> dict[str, Any]:
         "name": _text(team, "name"),
         "owner_id": owner_id,
         "owner_name": owner_name,
+        "nickname": owner_name,  # raw Yahoo nickname; owner_name may be overridden by config
         "logo": _text(team, "team_logos/team_logo/url"),
         "moves": _int(team, "number_of_moves"),
         "trades": _int(team, "number_of_trades"),

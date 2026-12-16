@@ -21,7 +21,7 @@ def fake_season(year: int, rng: random.Random, finished: bool, current_week: int
     teams = []
     for i, owner in enumerate(OWNERS):
         teams.append({"team_key": f"{lk}.t.{i + 1}", "team_id": i + 1,
-                      "name": f"{owner}'s {rng.choice(TEAM_WORDS)}", "owner_id": owner_id_for(None, owner),
+                      "name": f"{owner}'s {rng.choice(TEAM_WORDS)}", "owner_id": owner_id_for(owner),
                       "owner_name": owner, "logo": None, "moves": rng.randint(5, 40), "trades": rng.randint(0, 4),
                       "wins": 0, "losses": 0, "ties": 0, "points_for": 0.0, "points_against": 0.0,
                       "rank": None, "playoff_seed": None, "streak": None})

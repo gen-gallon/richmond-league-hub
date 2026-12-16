@@ -3,7 +3,7 @@ from pathlib import Path
 
 from ingest import build, parse
 from ingest.client import parse_xml
-from ingest.history import build_history
+from ingest.history import apply_owner_config, build_history
 
 FX = Path(__file__).parent / "fixtures"
 
@@ -112,3 +112,44 @@ def test_history_aggregates():
     mike_id = next(o["owner_id"] for o in h["owners"] if o["name"] == "Mike")
     assert h["h2h"][alan["owner_id"]][mike_id]["w"] == 12  # fixture week repeated 12 times
     assert h["records"]["high_scores"][0]["points"] == 132.4
+
+
+def test_masked_guids_do_not_merge_owners():
+    """Yahoo returns '--hidden--' as every manager's GUID; owners must still be told apart."""
+    root = load("standings")
+    for g in root.iter("guid"):
+        g.text = "--hidden--"
+    root.find(".//team/managers/manager[2]/nickname").text = "-- hidden --"
+    rows = parse.parse_standings(root)
+    assert len({r["owner_id"] for r in rows}) == 2
+    assert rows[1]["owner_name"] == parse.HIDDEN_NAME
+    assert "hidden" not in json.dumps(rows).replace(parse.HIDDEN_NAME, "").lower()
+
+
+def test_owner_config_by_nickname_and_legacy_files():
+    def season(year, names):
+        return {"season": year, "standings": [{"owner_name": n, "owner_id": "x"} for n in names]}
+    seasons = [season(2012, ["Chris", "-- hidden --"]), season(2016, ["Matt", "-- hidden --"])]
+    apply_owner_config(seasons, {"merge": {"Chris": "Matt"}, "names": {"Hidden manager": "Mike"}})
+    (c, h1), (m, h2) = (s["standings"] for s in seasons)
+    assert c["owner_id"] == m["owner_id"] == parse.owner_id_for("Matt")
+    assert h1["owner_id"] == h2["owner_id"] and h1["owner_name"] == "Mike"
+    assert c["owner_name"] == "Matt" and c["nickname"] == "Chris"
+    # Running again (on already-processed files) gives the same result.
+    before = json.dumps(seasons)
+    apply_owner_config(seasons, {"merge": {"Chris": "Matt"}, "names": {"Hidden manager": "Mike"}})
+    assert json.dumps(seasons) == before
+
+
+def test_past_league_keys():
+    class C:
+        def __init__(self):
+            self.paths = []
+
+        def get(self, path):
+            self.paths.append(path)
+            return load("game")
+    c = C()
+    keys = build.past_league_keys(c, {"past_leagues": {"2011": "555", "2012": "1", "2010": "242.l.9", "_x": "y"}}, {2012})
+    assert keys == ["242.l.9", "461.l.555"]
+    assert c.paths == ["games;game_codes=nfl;seasons=2011"]

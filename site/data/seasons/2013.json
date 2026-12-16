@@ -24,7 +24,7 @@
    "team_key": "314.l.8772.t.7",
    "team_id": 7,
    "name": "J Bone",
-   "owner_id": "5a7e24a745",
+   "owner_id": "9ee5e80e99",
    "owner_name": "Jason",
    "logo": "https://s.yimg.com/dh/ap/fantasy/img/profile_96.png",
    "moves": 33,
@@ -36,13 +36,14 @@
    "ties": 0,
    "points_for": 1385.72,
    "points_against": 1185.44,
-   "streak": "W4"
+   "streak": "W4",
+   "nickname": "Jason"
   },
   {
    "team_key": "314.l.8772.t.1",
    "team_id": 1,
    "name": "London Was A Cop",
-   "owner_id": "5a7e24a745",
+   "owner_id": "cace411149",
    "owner_name": "Dillon",
    "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/25198320641_3b1f524a35.jpg",
    "moves": 49,
@@ -54,13 +55,14 @@
    "ties": 0,
    "points_for": 1367.72,
    "points_against": 1236.96,
-   "streak": "W1"
+   "streak": "W1",
+   "nickname": "Dillon"
   },
   {
    "team_key": "314.l.8772.t.4",
    "team_id": 4,
    "name": "Carlos Danger",
-   "owner_id": "5a7e24a745",
+   "owner_id": "ecd3d8b07f",
    "owner_name": "Alan",
    "logo": "https://s.yimg.com/dh/ap/fantasy/img/profile_96.png",
    "moves": 31,
@@ -72,14 +74,15 @@
    "ties": 0,
    "points_for": 1429.96,
    "points_against": 1267.32,
-   "streak": "W2"
+   "streak": "W2",
+   "nickname": "Alan"
   },
   {
    "team_key": "314.l.8772.t.9",
    "team_id": 9,
    "name": "C.R.E.A.M.",
-   "owner_id": "5a7e24a745",
-   "owner_name": "-- hidden --",
+   "owner_id": "0cf57d1462",
+   "owner_name": "Hidden manager",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_8.png",
    "moves": 10,
    "trades": 0,
@@ -90,13 +93,14 @@
    "ties": 0,
    "points_for": 1353.7,
    "points_against": 1327.82,
-   "streak": "L1"
+   "streak": "L1",
+   "nickname": "Hidden manager"
   },
   {
    "team_key": "314.l.8772.t.5",
    "team_id": 5,
    "name": "Not In Gay Porn Yet",
-   "owner_id": "5a7e24a745",
+   "owner_id": "11884640a9",
    "owner_name": "Chris",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_10.png",
    "moves": 21,
@@ -108,13 +112,14 @@
    "ties": 0,
    "points_for": 1360.76,
    "points_against": 1346.84,
-   "streak": "L2"
+   "streak": "L2",
+   "nickname": "Chris"
   },
   {
    "team_key": "314.l.8772.t.3",
    "team_id": 3,
    "name": "Foreskin for the win",
-   "owner_id": "5a7e24a745",
+   "owner_id": "c395a76428",
    "owner_name": "hunter o",
    "logo": "https://s.yimg.com/dh/ap/fantasy/img/profile_96.png",
    "moves": 19,
@@ -126,13 +131,14 @@
    "ties": 0,
    "points_for": 1211.26,
    "points_against": 1252.28,
-   "streak": "W1"
+   "streak": "W1",
+   "nickname": "hunter o"
   },
   {
    "team_key": "314.l.8772.t.10",
    "team_id": 10,
    "name": "Someone else's turn",
-   "owner_id": "5a7e24a745",
+   "owner_id": "efa6e3a2bc",
    "owner_name": "gtb",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 32,
@@ -144,13 +150,14 @@
    "ties": 0,
    "points_for": 1241.38,
    "points_against": 1337.24,
-   "streak": "L3"
+   "streak": "L3",
+   "nickname": "gtb"
   },
   {
    "team_key": "314.l.8772.t.6",
    "team_id": 6,
    "name": "I Was Wrong",
-   "owner_id": "5a7e24a745",
+   "owner_id": "da6f0ba0ab",
    "owner_name": "Stephen",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 15,
@@ -162,13 +169,14 @@
    "ties": 0,
    "points_for": 1096.0,
    "points_against": 1302.78,
-   "streak": "W1"
+   "streak": "W1",
+   "nickname": "Stephen"
   },
   {
    "team_key": "314.l.8772.t.2",
    "team_id": 2,
    "name": "Bretty Boo",
-   "owner_id": "5a7e24a745",
+   "owner_id": "016f859b29",
    "owner_name": "Brett Wischow",
    "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/25172495022_86405cd1ea.jpg",
    "moves": 31,
@@ -180,13 +188,14 @@
    "ties": 0,
    "points_for": 1117.52,
    "points_against": 1287.44,
-   "streak": "L1"
+   "streak": "L1",
+   "nickname": "Brett Wischow"
   },
   {
    "team_key": "314.l.8772.t.8",
    "team_id": 8,
    "name": "you have changed",
-   "owner_id": "5a7e24a745",
+   "owner_id": "f7f8ddc451",
    "owner_name": "you have changed",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 22,
@@ -198,7 +207,8 @@
    "ties": 0,
    "points_for": 1289.26,
    "points_against": 1309.16,
-   "streak": "L1"
+   "streak": "L1",
+   "nickname": "you have changed"
   }
  ],
  "matchups": [

@@ -49,6 +49,29 @@ def current_league_key(client: YahooClient) -> str:
     return f"{game_key}.l.{league_id}"
 
 
+def past_league_keys(client: YahooClient, config: dict, have_seasons: set[int]) -> list[str]:
+    """League keys for old seasons Yahoo never linked with 'renew' (config/leagues.json).
+
+    Config maps season -> league id (e.g. {"2011": "123456"}) or a full key ("257.l.123456").
+    Seasons already in the history walk are skipped, so this costs nothing once pulled.
+    """
+    keys = []
+    for season, league in sorted((config.get("past_leagues") or {}).items()):
+        if not str(season).isdigit() or int(season) in have_seasons or not league:
+            continue
+        league = str(league).strip()
+        if ".l." in league:
+            keys.append(league)
+            continue
+        try:
+            game_key = parse.parse_game_key(client.get(f"games;game_codes=nfl;seasons={int(season)}"))
+        except (RuntimeError, ValueError) as e:
+            log.warning("Could not find Yahoo's NFL game for %s: %s", season, e)
+            continue
+        keys.append(f"{game_key}.l.{league}")
+    return keys
+
+
 def fetch_player_names(client: YahooClient, league_key: str, player_keys: list[str]) -> dict:
     names = {}
     for i in range(0, len(player_keys), 25):
@@ -142,21 +165,29 @@ def main() -> None:
     cached_by_key = {s["league_key"]: s for s in cached.values() if s and not s.get("demo")}
 
     seasons, seen_keys = [], set()
-    while key and key not in seen_keys and len(seasons) < args.max_seasons:
-        seen_keys.add(key)
-        existing = cached_by_key.get(key)
-        if existing and existing.get("is_finished") and not args.full:
-            log.info("Using cached season %s", existing["season"])
-            season = existing
-        else:
-            try:
-                season = pull_season(client, key, existing)
-            except RuntimeError as e:
-                # Very old seasons can be unavailable; stop walking back rather than fail the run.
-                log.warning("Stopping history walk at %s: %s", key, e)
-                break
-        seasons.append(season)
-        key = season.get("renew")
+
+    def walk(key: str | None) -> None:
+        while key and key not in seen_keys and len(seasons) < args.max_seasons:
+            seen_keys.add(key)
+            existing = cached_by_key.get(key)
+            if existing and existing.get("is_finished") and not args.full:
+                log.info("Using cached season %s", existing["season"])
+                season = existing
+            else:
+                try:
+                    season = pull_season(client, key, existing)
+                except RuntimeError as e:
+                    # Very old seasons can be unavailable; stop walking back rather than fail the run.
+                    log.warning("Stopping history walk at %s: %s", key, e)
+                    return
+            seasons.append(season)
+            key = season.get("renew")
+
+    walk(key)
+    # Older seasons that Yahoo didn't link to the next year's league.
+    leagues_config = load_json(CONFIG / "leagues.json", {}) or {}
+    for past_key in past_league_keys(client, leagues_config, {s["season"] for s in seasons}):
+        walk(past_key)
 
     if not seasons:
         sys.exit("No seasons pulled.")

@@ -55,7 +55,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/data config/owners_seen.json
+          git add site/data config/owner_map.csv
           # Skip commits where only the "updated at" timestamp changed.
           if git diff --cached --quiet -- . ':!site/data/index.json'; then
             echo "No data changes to commit"

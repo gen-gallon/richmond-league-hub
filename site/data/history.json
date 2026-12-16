@@ -1,160 +1,2685 @@
 {
  "owners": [
   {
-   "owner_id": "5a7e24a745",
-   "name": "Brett Wischow",
-   "seasons": 150,
-   "wins": 1005,
-   "losses": 1005,
+   "owner_id": "0147f61d7e",
+   "name": "Jason",
+   "seasons": 15,
+   "wins": 118,
+   "losses": 83,
    "ties": 0,
-   "points_for": 217520.44,
-   "points_against": 217520.44,
-   "titles": 14,
-   "runner_ups": 14,
-   "playoffs": 84,
-   "last_places": 14,
-   "playoff_wins": 98,
-   "playoff_losses": 98,
+   "points_for": 21981.96,
+   "points_against": 21449.44,
+   "titles": 2,
+   "runner_ups": 4,
+   "playoffs": 12,
+   "last_places": 0,
+   "playoff_wins": 16,
+   "playoff_losses": 14,
+   "title_years": [
+    2013,
+    2016
+   ],
+   "win_pct": 0.587,
+   "avg_finish": 3.57,
+   "best_finish": 1
+  },
+  {
+   "owner_id": "8a47937c1d",
+   "name": "Wellman",
+   "seasons": 11,
+   "wins": 81,
+   "losses": 68,
+   "ties": 0,
+   "points_for": 16699.14,
+   "points_against": 16364.42,
+   "titles": 2,
+   "runner_ups": 0,
+   "playoffs": 7,
+   "last_places": 0,
+   "playoff_wins": 7,
+   "playoff_losses": 7,
+   "title_years": [
+    2021,
+    2022
+   ],
+   "win_pct": 0.544,
+   "avg_finish": 5.4,
+   "best_finish": 1
+  },
+  {
+   "owner_id": "0e197ef2d8",
+   "name": "Grant",
+   "seasons": 15,
+   "wins": 99,
+   "losses": 102,
+   "ties": 0,
+   "points_for": 21835.64,
+   "points_against": 21588.58,
+   "titles": 2,
+   "runner_ups": 3,
+   "playoffs": 8,
+   "last_places": 3,
+   "playoff_wins": 12,
+   "playoff_losses": 7,
    "title_years": [
     2012,
-    2013,
-    2014,
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
+    2015
+   ],
+   "win_pct": 0.493,
+   "avg_finish": 5.07,
+   "best_finish": 1
+  },
+  {
+   "owner_id": "4be3421c20",
+   "name": "Alan",
+   "seasons": 15,
+   "wins": 97,
+   "losses": 104,
+   "ties": 0,
+   "points_for": 22007.38,
+   "points_against": 21761.18,
+   "titles": 2,
+   "runner_ups": 1,
+   "playoffs": 9,
+   "last_places": 0,
+   "playoff_wins": 13,
+   "playoff_losses": 8,
+   "title_years": [
     2024,
     2025
    ],
-   "win_pct": 0.5,
-   "avg_finish": 5.5,
+   "win_pct": 0.483,
+   "avg_finish": 4.93,
    "best_finish": 1
+  },
+  {
+   "owner_id": "8129b66f61",
+   "name": "Hunter",
+   "seasons": 15,
+   "wins": 92,
+   "losses": 109,
+   "ties": 0,
+   "points_for": 21375.32,
+   "points_against": 21587.66,
+   "titles": 2,
+   "runner_ups": 0,
+   "playoffs": 7,
+   "last_places": 3,
+   "playoff_wins": 8,
+   "playoff_losses": 9,
+   "title_years": [
+    2020,
+    2023
+   ],
+   "win_pct": 0.458,
+   "avg_finish": 6.57,
+   "best_finish": 1
+  },
+  {
+   "owner_id": "f7f8ddc451",
+   "name": "you have changed",
+   "seasons": 9,
+   "wins": 58,
+   "losses": 60,
+   "ties": 0,
+   "points_for": 12014.84,
+   "points_against": 12182.4,
+   "titles": 1,
+   "runner_ups": 0,
+   "playoffs": 5,
+   "last_places": 2,
+   "playoff_wins": 6,
+   "playoff_losses": 8,
+   "title_years": [
+    2019
+   ],
+   "win_pct": 0.492,
+   "avg_finish": 6.22,
+   "best_finish": 1
+  },
+  {
+   "owner_id": "be39370aac",
+   "name": "Brett",
+   "seasons": 15,
+   "wins": 93,
+   "losses": 108,
+   "ties": 0,
+   "points_for": 21448.56,
+   "points_against": 22400.3,
+   "titles": 1,
+   "runner_ups": 2,
+   "playoffs": 6,
+   "last_places": 1,
+   "playoff_wins": 8,
+   "playoff_losses": 6,
+   "title_years": [
+    2017
+   ],
+   "win_pct": 0.463,
+   "avg_finish": 5.86,
+   "best_finish": 1
+  },
+  {
+   "owner_id": "fa81af7605",
+   "name": "Hidden manager (2014)",
+   "seasons": 1,
+   "wins": 6,
+   "losses": 7,
+   "ties": 0,
+   "points_for": 1270.08,
+   "points_against": 1362.26,
+   "titles": 1,
+   "runner_ups": 0,
+   "playoffs": 1,
+   "last_places": 0,
+   "playoff_wins": 3,
+   "playoff_losses": 0,
+   "title_years": [
+    2014
+   ],
+   "win_pct": 0.462,
+   "avg_finish": 1.0,
+   "best_finish": 1
+  },
+  {
+   "owner_id": "fd49c437b2",
+   "name": "Hidden manager (2018)",
+   "seasons": 1,
+   "wins": 6,
+   "losses": 7,
+   "ties": 0,
+   "points_for": 1357.76,
+   "points_against": 1368.94,
+   "titles": 1,
+   "runner_ups": 0,
+   "playoffs": 1,
+   "last_places": 0,
+   "playoff_wins": 3,
+   "playoff_losses": 0,
+   "title_years": [
+    2018
+   ],
+   "win_pct": 0.462,
+   "avg_finish": 1.0,
+   "best_finish": 1
+  },
+  {
+   "owner_id": "29be0d5cd8",
+   "name": "Hidden manager (2024)",
+   "seasons": 1,
+   "wins": 12,
+   "losses": 2,
+   "ties": 0,
+   "points_for": 1786.98,
+   "points_against": 1605.74,
+   "titles": 0,
+   "runner_ups": 0,
+   "playoffs": 1,
+   "last_places": 0,
+   "playoff_wins": 0,
+   "playoff_losses": 2,
+   "title_years": [],
+   "win_pct": 0.857,
+   "avg_finish": 4.0,
+   "best_finish": 4
+  },
+  {
+   "owner_id": "719a9df80b",
+   "name": "Hidden manager (2016)",
+   "seasons": 1,
+   "wins": 10,
+   "losses": 3,
+   "ties": 0,
+   "points_for": 1321.28,
+   "points_against": 1106.74,
+   "titles": 0,
+   "runner_ups": 0,
+   "playoffs": 1,
+   "last_places": 0,
+   "playoff_wins": 0,
+   "playoff_losses": 2,
+   "title_years": [],
+   "win_pct": 0.769,
+   "avg_finish": 4.0,
+   "best_finish": 4
+  },
+  {
+   "owner_id": "70b50d6ca8",
+   "name": "Hidden manager (2022)",
+   "seasons": 1,
+   "wins": 9,
+   "losses": 5,
+   "ties": 0,
+   "points_for": 1657.38,
+   "points_against": 1453.56,
+   "titles": 0,
+   "runner_ups": 0,
+   "playoffs": 1,
+   "last_places": 0,
+   "playoff_wins": 0,
+   "playoff_losses": 2,
+   "title_years": [],
+   "win_pct": 0.643,
+   "avg_finish": 4.0,
+   "best_finish": 4
+  },
+  {
+   "owner_id": "5b9b11942b",
+   "name": "Hidden manager (2013)",
+   "seasons": 1,
+   "wins": 8,
+   "losses": 5,
+   "ties": 0,
+   "points_for": 1353.7,
+   "points_against": 1327.82,
+   "titles": 0,
+   "runner_ups": 0,
+   "playoffs": 1,
+   "last_places": 0,
+   "playoff_wins": 1,
+   "playoff_losses": 2,
+   "title_years": [],
+   "win_pct": 0.615,
+   "avg_finish": 4.0,
+   "best_finish": 4
+  },
+  {
+   "owner_id": "3eda73c725",
+   "name": "Dillon",
+   "seasons": 15,
+   "wins": 119,
+   "losses": 82,
+   "ties": 0,
+   "points_for": 23329.88,
+   "points_against": 21634.26,
+   "titles": 0,
+   "runner_ups": 3,
+   "playoffs": 12,
+   "last_places": 0,
+   "playoff_wins": 13,
+   "playoff_losses": 14,
+   "title_years": [],
+   "win_pct": 0.592,
+   "avg_finish": 4.0,
+   "best_finish": 2
+  },
+  {
+   "owner_id": "11884640a9",
+   "name": "Chris",
+   "seasons": 4,
+   "wins": 30,
+   "losses": 22,
+   "ties": 0,
+   "points_for": 5163.24,
+   "points_against": 4793.56,
+   "titles": 0,
+   "runner_ups": 0,
+   "playoffs": 3,
+   "last_places": 0,
+   "playoff_wins": 3,
+   "playoff_losses": 3,
+   "title_years": [],
+   "win_pct": 0.577,
+   "avg_finish": 5.5,
+   "best_finish": 3
+  },
+  {
+   "owner_id": "15b853bff9",
+   "name": "Mickey",
+   "seasons": 1,
+   "wins": 8,
+   "losses": 6,
+   "ties": 0,
+   "points_for": 1867.26,
+   "points_against": 1835.76,
+   "titles": 0,
+   "runner_ups": 0,
+   "playoffs": 0,
+   "last_places": 0,
+   "playoff_wins": 0,
+   "playoff_losses": 0,
+   "title_years": [],
+   "win_pct": 0.571,
+   "avg_finish": null,
+   "best_finish": null
+  },
+  {
+   "owner_id": "b2751f17c6",
+   "name": "Hidden manager (2015)",
+   "seasons": 1,
+   "wins": 7,
+   "losses": 6,
+   "ties": 0,
+   "points_for": 1143.44,
+   "points_against": 1299.44,
+   "titles": 0,
+   "runner_ups": 0,
+   "playoffs": 1,
+   "last_places": 0,
+   "playoff_wins": 0,
+   "playoff_losses": 2,
+   "title_years": [],
+   "win_pct": 0.538,
+   "avg_finish": 6.0,
+   "best_finish": 6
+  },
+  {
+   "owner_id": "6c12285abd",
+   "name": "Hidden manager (2017)",
+   "seasons": 1,
+   "wins": 7,
+   "losses": 6,
+   "ties": 0,
+   "points_for": 1225.86,
+   "points_against": 1173.68,
+   "titles": 0,
+   "runner_ups": 0,
+   "playoffs": 1,
+   "last_places": 0,
+   "playoff_wins": 0,
+   "playoff_losses": 2,
+   "title_years": [],
+   "win_pct": 0.538,
+   "avg_finish": 6.0,
+   "best_finish": 6
+  },
+  {
+   "owner_id": "7d6f0761db",
+   "name": "Cao",
+   "seasons": 5,
+   "wins": 33,
+   "losses": 37,
+   "ties": 0,
+   "points_for": 8341.28,
+   "points_against": 8618.28,
+   "titles": 0,
+   "runner_ups": 0,
+   "playoffs": 4,
+   "last_places": 0,
+   "playoff_wins": 3,
+   "playoff_losses": 6,
+   "title_years": [],
+   "win_pct": 0.471,
+   "avg_finish": 5.0,
+   "best_finish": 3
+  },
+  {
+   "owner_id": "d4aa0235e6",
+   "name": "Hidden manager (2019)",
+   "seasons": 1,
+   "wins": 6,
+   "losses": 7,
+   "ties": 0,
+   "points_for": 1276.66,
+   "points_against": 1262.58,
+   "titles": 0,
+   "runner_ups": 0,
+   "playoffs": 1,
+   "last_places": 0,
+   "playoff_wins": 1,
+   "playoff_losses": 1,
+   "title_years": [],
+   "win_pct": 0.462,
+   "avg_finish": 5.0,
+   "best_finish": 5
+  },
+  {
+   "owner_id": "ba90a4bbeb",
+   "name": "Hidden manager (2021)",
+   "seasons": 1,
+   "wins": 6,
+   "losses": 8,
+   "ties": 0,
+   "points_for": 1553.34,
+   "points_against": 1626.98,
+   "titles": 0,
+   "runner_ups": 0,
+   "playoffs": 0,
+   "last_places": 0,
+   "playoff_wins": 0,
+   "playoff_losses": 0,
+   "title_years": [],
+   "win_pct": 0.429,
+   "avg_finish": 8.0,
+   "best_finish": 8
+  },
+  {
+   "owner_id": "dd20efbe78",
+   "name": "Stephen",
+   "seasons": 15,
+   "wins": 78,
+   "losses": 123,
+   "ties": 0,
+   "points_for": 20753.3,
+   "points_against": 22083.56,
+   "titles": 0,
+   "runner_ups": 1,
+   "playoffs": 2,
+   "last_places": 5,
+   "playoff_wins": 1,
+   "playoff_losses": 3,
+   "title_years": [],
+   "win_pct": 0.388,
+   "avg_finish": 8.29,
+   "best_finish": 2
+  },
+  {
+   "owner_id": "2d421230a0",
+   "name": "Team Squirteen",
+   "seasons": 1,
+   "wins": 5,
+   "losses": 8,
+   "ties": 0,
+   "points_for": 1222.98,
+   "points_against": 1296.3,
+   "titles": 0,
+   "runner_ups": 0,
+   "playoffs": 0,
+   "last_places": 0,
+   "playoff_wins": 0,
+   "playoff_losses": 0,
+   "title_years": [],
+   "win_pct": 0.385,
+   "avg_finish": 8.0,
+   "best_finish": 8
+  },
+  {
+   "owner_id": "ba93cd0496",
+   "name": "Hidden manager (2023)",
+   "seasons": 1,
+   "wins": 5,
+   "losses": 9,
+   "ties": 0,
+   "points_for": 1481.86,
+   "points_against": 1584.08,
+   "titles": 0,
+   "runner_ups": 0,
+   "playoffs": 0,
+   "last_places": 0,
+   "playoff_wins": 0,
+   "playoff_losses": 0,
+   "title_years": [],
+   "win_pct": 0.357,
+   "avg_finish": 7.0,
+   "best_finish": 7
+  },
+  {
+   "owner_id": "18d3676778",
+   "name": "Hidden manager (2025)",
+   "seasons": 1,
+   "wins": 5,
+   "losses": 9,
+   "ties": 0,
+   "points_for": 1719.32,
+   "points_against": 1957.96,
+   "titles": 0,
+   "runner_ups": 0,
+   "playoffs": 0,
+   "last_places": 0,
+   "playoff_wins": 0,
+   "playoff_losses": 0,
+   "title_years": [],
+   "win_pct": 0.357,
+   "avg_finish": 7.0,
+   "best_finish": 7
+  },
+  {
+   "owner_id": "ed9ece253c",
+   "name": "Hidden manager (2012)",
+   "seasons": 1,
+   "wins": 4,
+   "losses": 9,
+   "ties": 0,
+   "points_for": 1078.48,
+   "points_against": 1285.16,
+   "titles": 0,
+   "runner_ups": 0,
+   "playoffs": 0,
+   "last_places": 0,
+   "playoff_wins": 0,
+   "playoff_losses": 0,
+   "title_years": [],
+   "win_pct": 0.308,
+   "avg_finish": 9.0,
+   "best_finish": 9
+  },
+  {
+   "owner_id": "ac6c16b047",
+   "name": "Hidden manager (2020)",
+   "seasons": 1,
+   "wins": 3,
+   "losses": 10,
+   "ties": 0,
+   "points_for": 1253.52,
+   "points_against": 1509.8,
+   "titles": 0,
+   "runner_ups": 0,
+   "playoffs": 0,
+   "last_places": 0,
+   "playoff_wins": 0,
+   "playoff_losses": 0,
+   "title_years": [],
+   "win_pct": 0.231,
+   "avg_finish": 8.0,
+   "best_finish": 8
   }
  ],
  "champions": [
   {
    "season": 2025,
-   "owner_id": "5a7e24a745",
+   "owner_id": "4be3421c20",
    "team": "Larry Culpepper",
    "record": "9-5",
-   "runner_up_owner_id": "5a7e24a745",
+   "runner_up_owner_id": "0e197ef2d8",
    "runner_up_team": "Jimmy Williams"
   },
   {
    "season": 2024,
-   "owner_id": "5a7e24a745",
+   "owner_id": "4be3421c20",
    "team": "Larry Culpepper",
    "record": "9-5",
-   "runner_up_owner_id": "5a7e24a745",
+   "runner_up_owner_id": "0147f61d7e",
    "runner_up_team": "Team Suckass"
   },
   {
    "season": 2023,
-   "owner_id": "5a7e24a745",
+   "owner_id": "8129b66f61",
    "team": "Huntman",
    "record": "8-6",
-   "runner_up_owner_id": "5a7e24a745",
+   "runner_up_owner_id": "0147f61d7e",
    "runner_up_team": "I Choose You Pukachu"
   },
   {
    "season": 2022,
-   "owner_id": "5a7e24a745",
+   "owner_id": "8a47937c1d",
    "team": "Matty Ice",
    "record": "11-3",
-   "runner_up_owner_id": "5a7e24a745",
+   "runner_up_owner_id": "0e197ef2d8",
    "runner_up_team": "Jimmy Williams"
   },
   {
    "season": 2021,
-   "owner_id": "5a7e24a745",
+   "owner_id": "8a47937c1d",
    "team": "Matty Ice",
    "record": "10-4",
-   "runner_up_owner_id": "5a7e24a745",
+   "runner_up_owner_id": "4be3421c20",
    "runner_up_team": "Larry Culpepper"
   },
   {
    "season": 2020,
-   "owner_id": "5a7e24a745",
+   "owner_id": "8129b66f61",
    "team": "Huntman",
    "record": "9-4",
-   "runner_up_owner_id": "5a7e24a745",
+   "runner_up_owner_id": "be39370aac",
    "runner_up_team": "Bretty Boo"
   },
   {
    "season": 2019,
-   "owner_id": "5a7e24a745",
+   "owner_id": "f7f8ddc451",
    "team": "you have changed",
    "record": "8-5",
-   "runner_up_owner_id": "5a7e24a745",
+   "runner_up_owner_id": "0147f61d7e",
    "runner_up_team": "Lost my Juju"
   },
   {
    "season": 2018,
-   "owner_id": "5a7e24a745",
+   "owner_id": "fd49c437b2",
    "team": "God with the Rodg",
    "record": "6-7",
-   "runner_up_owner_id": "5a7e24a745",
+   "runner_up_owner_id": "3eda73c725",
    "runner_up_team": "Hoos Your Daddy"
   },
   {
    "season": 2017,
-   "owner_id": "5a7e24a745",
+   "owner_id": "be39370aac",
    "team": "Bretty Boo",
    "record": "6-7",
-   "runner_up_owner_id": "5a7e24a745",
+   "runner_up_owner_id": "0147f61d7e",
    "runner_up_team": "Team Suckass"
   },
   {
    "season": 2016,
-   "owner_id": "5a7e24a745",
+   "owner_id": "0147f61d7e",
    "team": "Dr. Bipolar",
    "record": "8-5",
-   "runner_up_owner_id": "5a7e24a745",
+   "runner_up_owner_id": "0e197ef2d8",
    "runner_up_team": "Jimmy Williams"
   },
   {
    "season": 2015,
-   "owner_id": "5a7e24a745",
+   "owner_id": "0e197ef2d8",
    "team": "Jimmy Williams",
    "record": "8-5",
-   "runner_up_owner_id": "5a7e24a745",
+   "runner_up_owner_id": "be39370aac",
    "runner_up_team": "Bretty Boo"
   },
   {
    "season": 2014,
-   "owner_id": "5a7e24a745",
+   "owner_id": "fa81af7605",
    "team": "C.R.E.A.M.",
    "record": "6-7",
-   "runner_up_owner_id": "5a7e24a745",
+   "runner_up_owner_id": "dd20efbe78",
    "runner_up_team": "Liquid Hot Smegma"
   },
   {
    "season": 2013,
-   "owner_id": "5a7e24a745",
+   "owner_id": "0147f61d7e",
    "team": "J Bone",
    "record": "9-4",
-   "runner_up_owner_id": "5a7e24a745",
+   "runner_up_owner_id": "3eda73c725",
    "runner_up_team": "London Was A Cop"
   },
   {
    "season": 2012,
-   "owner_id": "5a7e24a745",
+   "owner_id": "0e197ef2d8",
    "team": "Jimmy Williams",
    "record": "8-5",
-   "runner_up_owner_id": "5a7e24a745",
+   "runner_up_owner_id": "3eda73c725",
    "runner_up_team": "Make It Next Season"
   }
  ],
  "h2h": {
-  "5a7e24a745": {
-   "5a7e24a745": {
-    "w": 1103,
-    "l": 1103,
+  "3eda73c725": {
+   "dd20efbe78": {
+    "w": 15,
+    "l": 8,
+    "t": 0
+   },
+   "8129b66f61": {
+    "w": 15,
+    "l": 11,
+    "t": 0
+   },
+   "11884640a9": {
+    "w": 4,
+    "l": 5,
+    "t": 0
+   },
+   "4be3421c20": {
+    "w": 22,
+    "l": 9,
+    "t": 0
+   },
+   "2d421230a0": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "ed9ece253c": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "0e197ef2d8": {
+    "w": 13,
+    "l": 7,
+    "t": 0
+   },
+   "be39370aac": {
+    "w": 14,
+    "l": 15,
+    "t": 0
+   },
+   "0147f61d7e": {
+    "w": 11,
+    "l": 15,
+    "t": 0
+   },
+   "f7f8ddc451": {
+    "w": 7,
+    "l": 5,
+    "t": 0
+   },
+   "5b9b11942b": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "fa81af7605": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "b2751f17c6": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "8a47937c1d": {
+    "w": 10,
+    "l": 8,
+    "t": 0
+   },
+   "719a9df80b": {
+    "w": 2,
+    "l": 1,
+    "t": 0
+   },
+   "6c12285abd": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "fd49c437b2": {
+    "w": 1,
+    "l": 2,
+    "t": 0
+   },
+   "d4aa0235e6": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "ac6c16b047": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "ba90a4bbeb": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "7d6f0761db": {
+    "w": 4,
+    "l": 5,
+    "t": 0
+   },
+   "70b50d6ca8": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "ba93cd0496": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "29be0d5cd8": {
+    "w": 2,
+    "l": 1,
+    "t": 0
+   },
+   "18d3676778": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "15b853bff9": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   }
+  },
+  "dd20efbe78": {
+   "3eda73c725": {
+    "w": 8,
+    "l": 15,
+    "t": 0
+   },
+   "0147f61d7e": {
+    "w": 7,
+    "l": 16,
+    "t": 0
+   },
+   "8129b66f61": {
+    "w": 12,
+    "l": 12,
+    "t": 0
+   },
+   "11884640a9": {
+    "w": 2,
+    "l": 5,
+    "t": 0
+   },
+   "4be3421c20": {
+    "w": 5,
+    "l": 16,
+    "t": 0
+   },
+   "2d421230a0": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "ed9ece253c": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "0e197ef2d8": {
+    "w": 8,
+    "l": 13,
+    "t": 0
+   },
+   "be39370aac": {
+    "w": 9,
+    "l": 11,
+    "t": 0
+   },
+   "f7f8ddc451": {
+    "w": 5,
+    "l": 8,
+    "t": 0
+   },
+   "5b9b11942b": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "fa81af7605": {
+    "w": 1,
+    "l": 2,
+    "t": 0
+   },
+   "b2751f17c6": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "8a47937c1d": {
+    "w": 8,
+    "l": 10,
+    "t": 0
+   },
+   "719a9df80b": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "6c12285abd": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "fd49c437b2": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "d4aa0235e6": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "ac6c16b047": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "ba90a4bbeb": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "7d6f0761db": {
+    "w": 4,
+    "l": 5,
+    "t": 0
+   },
+   "70b50d6ca8": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "ba93cd0496": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "29be0d5cd8": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "18d3676778": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "15b853bff9": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   }
+  },
+  "8129b66f61": {
+   "be39370aac": {
+    "w": 18,
+    "l": 10,
+    "t": 0
+   },
+   "3eda73c725": {
+    "w": 11,
+    "l": 15,
+    "t": 0
+   },
+   "dd20efbe78": {
+    "w": 12,
+    "l": 12,
+    "t": 0
+   },
+   "0147f61d7e": {
+    "w": 10,
+    "l": 16,
+    "t": 0
+   },
+   "11884640a9": {
+    "w": 3,
+    "l": 3,
+    "t": 0
+   },
+   "4be3421c20": {
+    "w": 11,
+    "l": 14,
+    "t": 0
+   },
+   "2d421230a0": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "ed9ece253c": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "0e197ef2d8": {
+    "w": 9,
+    "l": 15,
+    "t": 0
+   },
+   "5b9b11942b": {
+    "w": 1,
+    "l": 2,
+    "t": 0
+   },
+   "f7f8ddc451": {
+    "w": 4,
+    "l": 6,
+    "t": 0
+   },
+   "fa81af7605": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "b2751f17c6": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "8a47937c1d": {
+    "w": 7,
+    "l": 9,
+    "t": 0
+   },
+   "719a9df80b": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "6c12285abd": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "fd49c437b2": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "d4aa0235e6": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "ac6c16b047": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "ba90a4bbeb": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "70b50d6ca8": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "7d6f0761db": {
+    "w": 5,
+    "l": 4,
+    "t": 0
+   },
+   "ba93cd0496": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "29be0d5cd8": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "18d3676778": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "15b853bff9": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   }
+  },
+  "be39370aac": {
+   "8129b66f61": {
+    "w": 10,
+    "l": 18,
+    "t": 0
+   },
+   "11884640a9": {
+    "w": 1,
+    "l": 5,
+    "t": 0
+   },
+   "4be3421c20": {
+    "w": 10,
+    "l": 12,
+    "t": 0
+   },
+   "2d421230a0": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "ed9ece253c": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "0e197ef2d8": {
+    "w": 11,
+    "l": 11,
+    "t": 0
+   },
+   "0147f61d7e": {
+    "w": 12,
+    "l": 12,
+    "t": 0
+   },
+   "3eda73c725": {
+    "w": 15,
+    "l": 14,
+    "t": 0
+   },
+   "dd20efbe78": {
+    "w": 11,
+    "l": 9,
+    "t": 0
+   },
+   "f7f8ddc451": {
+    "w": 8,
+    "l": 9,
+    "t": 0
+   },
+   "5b9b11942b": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "fa81af7605": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "b2751f17c6": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "8a47937c1d": {
+    "w": 9,
+    "l": 9,
+    "t": 0
+   },
+   "719a9df80b": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "6c12285abd": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "fd49c437b2": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "d4aa0235e6": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "ac6c16b047": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "ba90a4bbeb": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "7d6f0761db": {
+    "w": 5,
+    "l": 1,
+    "t": 0
+   },
+   "70b50d6ca8": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "ba93cd0496": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "29be0d5cd8": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "18d3676778": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "15b853bff9": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   }
+  },
+  "11884640a9": {
+   "0e197ef2d8": {
+    "w": 3,
+    "l": 2,
+    "t": 0
+   },
+   "be39370aac": {
+    "w": 5,
+    "l": 1,
+    "t": 0
+   },
+   "3eda73c725": {
+    "w": 5,
+    "l": 4,
+    "t": 0
+   },
+   "dd20efbe78": {
+    "w": 5,
+    "l": 2,
+    "t": 0
+   },
+   "8129b66f61": {
+    "w": 3,
+    "l": 3,
+    "t": 0
+   },
+   "0147f61d7e": {
+    "w": 5,
+    "l": 3,
+    "t": 0
+   },
+   "4be3421c20": {
+    "w": 2,
+    "l": 2,
+    "t": 0
+   },
+   "2d421230a0": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "ed9ece253c": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "f7f8ddc451": {
+    "w": 3,
+    "l": 2,
+    "t": 0
+   },
+   "5b9b11942b": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "fa81af7605": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "b2751f17c6": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   }
+  },
+  "0e197ef2d8": {
+   "11884640a9": {
+    "w": 2,
+    "l": 3,
+    "t": 0
+   },
+   "4be3421c20": {
+    "w": 13,
+    "l": 12,
+    "t": 0
+   },
+   "2d421230a0": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "ed9ece253c": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "0147f61d7e": {
+    "w": 13,
+    "l": 14,
+    "t": 0
+   },
+   "be39370aac": {
+    "w": 11,
+    "l": 11,
+    "t": 0
+   },
+   "3eda73c725": {
+    "w": 7,
+    "l": 13,
+    "t": 0
+   },
+   "dd20efbe78": {
+    "w": 13,
+    "l": 8,
+    "t": 0
+   },
+   "8129b66f61": {
+    "w": 15,
+    "l": 9,
+    "t": 0
+   },
+   "f7f8ddc451": {
+    "w": 8,
+    "l": 9,
+    "t": 0
+   },
+   "5b9b11942b": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "fa81af7605": {
+    "w": 1,
+    "l": 2,
+    "t": 0
+   },
+   "b2751f17c6": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "719a9df80b": {
+    "w": 2,
+    "l": 1,
+    "t": 0
+   },
+   "8a47937c1d": {
+    "w": 9,
+    "l": 10,
+    "t": 0
+   },
+   "6c12285abd": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "fd49c437b2": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "d4aa0235e6": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "ac6c16b047": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "ba90a4bbeb": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "7d6f0761db": {
+    "w": 1,
+    "l": 8,
+    "t": 0
+   },
+   "70b50d6ca8": {
+    "w": 2,
+    "l": 1,
+    "t": 0
+   },
+   "ba93cd0496": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "29be0d5cd8": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "18d3676778": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "15b853bff9": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   }
+  },
+  "4be3421c20": {
+   "ed9ece253c": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "0e197ef2d8": {
+    "w": 12,
+    "l": 13,
+    "t": 0
+   },
+   "be39370aac": {
+    "w": 12,
+    "l": 10,
+    "t": 0
+   },
+   "3eda73c725": {
+    "w": 9,
+    "l": 22,
+    "t": 0
+   },
+   "dd20efbe78": {
+    "w": 16,
+    "l": 5,
+    "t": 0
+   },
+   "8129b66f61": {
+    "w": 14,
+    "l": 11,
+    "t": 0
+   },
+   "11884640a9": {
+    "w": 2,
+    "l": 2,
+    "t": 0
+   },
+   "0147f61d7e": {
+    "w": 10,
+    "l": 15,
+    "t": 0
+   },
+   "2d421230a0": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "f7f8ddc451": {
+    "w": 4,
+    "l": 12,
+    "t": 0
+   },
+   "5b9b11942b": {
+    "w": 1,
+    "l": 2,
+    "t": 0
+   },
+   "fa81af7605": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "b2751f17c6": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "719a9df80b": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "8a47937c1d": {
+    "w": 7,
+    "l": 8,
+    "t": 0
+   },
+   "6c12285abd": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "fd49c437b2": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "d4aa0235e6": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "ac6c16b047": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "ba90a4bbeb": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "7d6f0761db": {
+    "w": 9,
+    "l": 4,
+    "t": 0
+   },
+   "70b50d6ca8": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "ba93cd0496": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "29be0d5cd8": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "18d3676778": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "15b853bff9": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   }
+  },
+  "ed9ece253c": {
+   "4be3421c20": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "2d421230a0": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "0147f61d7e": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "0e197ef2d8": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "be39370aac": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "3eda73c725": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "dd20efbe78": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "8129b66f61": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "11884640a9": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   }
+  },
+  "2d421230a0": {
+   "0147f61d7e": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "ed9ece253c": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "0e197ef2d8": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "be39370aac": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "3eda73c725": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "dd20efbe78": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "8129b66f61": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "11884640a9": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "4be3421c20": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   }
+  },
+  "0147f61d7e": {
+   "2d421230a0": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "dd20efbe78": {
+    "w": 16,
+    "l": 7,
+    "t": 0
+   },
+   "ed9ece253c": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "8129b66f61": {
+    "w": 16,
+    "l": 10,
+    "t": 0
+   },
+   "0e197ef2d8": {
+    "w": 14,
+    "l": 13,
+    "t": 0
+   },
+   "11884640a9": {
+    "w": 3,
+    "l": 5,
+    "t": 0
+   },
+   "be39370aac": {
+    "w": 12,
+    "l": 12,
+    "t": 0
+   },
+   "4be3421c20": {
+    "w": 15,
+    "l": 10,
+    "t": 0
+   },
+   "3eda73c725": {
+    "w": 15,
+    "l": 11,
+    "t": 0
+   },
+   "f7f8ddc451": {
+    "w": 12,
+    "l": 3,
+    "t": 0
+   },
+   "5b9b11942b": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "fa81af7605": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "b2751f17c6": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "8a47937c1d": {
+    "w": 10,
+    "l": 10,
+    "t": 0
+   },
+   "719a9df80b": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "6c12285abd": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "fd49c437b2": {
+    "w": 1,
+    "l": 2,
+    "t": 0
+   },
+   "d4aa0235e6": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "ac6c16b047": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "ba90a4bbeb": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "7d6f0761db": {
+    "w": 5,
+    "l": 2,
+    "t": 0
+   },
+   "70b50d6ca8": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "ba93cd0496": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "29be0d5cd8": {
+    "w": 2,
+    "l": 1,
+    "t": 0
+   },
+   "18d3676778": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "15b853bff9": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   }
+  },
+  "5b9b11942b": {
+   "8129b66f61": {
+    "w": 2,
+    "l": 1,
+    "t": 0
+   },
+   "4be3421c20": {
+    "w": 2,
+    "l": 1,
+    "t": 0
+   },
+   "11884640a9": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "dd20efbe78": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "0147f61d7e": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "f7f8ddc451": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "0e197ef2d8": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "3eda73c725": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "be39370aac": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   }
+  },
+  "f7f8ddc451": {
+   "4be3421c20": {
+    "w": 12,
+    "l": 4,
+    "t": 0
+   },
+   "11884640a9": {
+    "w": 2,
+    "l": 3,
+    "t": 0
+   },
+   "dd20efbe78": {
+    "w": 8,
+    "l": 5,
+    "t": 0
+   },
+   "0147f61d7e": {
+    "w": 3,
+    "l": 12,
+    "t": 0
+   },
+   "0e197ef2d8": {
+    "w": 9,
+    "l": 8,
+    "t": 0
+   },
+   "5b9b11942b": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "3eda73c725": {
+    "w": 5,
+    "l": 7,
+    "t": 0
+   },
+   "be39370aac": {
+    "w": 9,
+    "l": 8,
+    "t": 0
+   },
+   "8129b66f61": {
+    "w": 6,
+    "l": 4,
+    "t": 0
+   },
+   "fa81af7605": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "b2751f17c6": {
+    "w": 2,
+    "l": 1,
+    "t": 0
+   },
+   "8a47937c1d": {
+    "w": 2,
+    "l": 10,
+    "t": 0
+   },
+   "719a9df80b": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "6c12285abd": {
+    "w": 1,
+    "l": 2,
+    "t": 0
+   },
+   "fd49c437b2": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "d4aa0235e6": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "ac6c16b047": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "ba90a4bbeb": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   }
+  },
+  "fa81af7605": {
+   "0e197ef2d8": {
+    "w": 2,
+    "l": 1,
+    "t": 0
+   },
+   "0147f61d7e": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "dd20efbe78": {
+    "w": 2,
+    "l": 1,
+    "t": 0
+   },
+   "be39370aac": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "3eda73c725": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "4be3421c20": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "f7f8ddc451": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "8129b66f61": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "11884640a9": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   }
+  },
+  "b2751f17c6": {
+   "11884640a9": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "f7f8ddc451": {
+    "w": 1,
+    "l": 2,
+    "t": 0
+   },
+   "0e197ef2d8": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "0147f61d7e": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "dd20efbe78": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "3eda73c725": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "4be3421c20": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "8129b66f61": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "be39370aac": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   }
+  },
+  "8a47937c1d": {
+   "dd20efbe78": {
+    "w": 10,
+    "l": 8,
+    "t": 0
+   },
+   "3eda73c725": {
+    "w": 8,
+    "l": 10,
+    "t": 0
+   },
+   "be39370aac": {
+    "w": 9,
+    "l": 9,
+    "t": 0
+   },
+   "f7f8ddc451": {
+    "w": 10,
+    "l": 2,
+    "t": 0
+   },
+   "8129b66f61": {
+    "w": 9,
+    "l": 7,
+    "t": 0
+   },
+   "719a9df80b": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "0147f61d7e": {
+    "w": 10,
+    "l": 10,
+    "t": 0
+   },
+   "0e197ef2d8": {
+    "w": 10,
+    "l": 9,
+    "t": 0
+   },
+   "4be3421c20": {
+    "w": 8,
+    "l": 7,
+    "t": 0
+   },
+   "6c12285abd": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "fd49c437b2": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "d4aa0235e6": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "ac6c16b047": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "ba90a4bbeb": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "7d6f0761db": {
+    "w": 6,
+    "l": 4,
+    "t": 0
+   },
+   "70b50d6ca8": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "ba93cd0496": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "29be0d5cd8": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "18d3676778": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "15b853bff9": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   }
+  },
+  "719a9df80b": {
+   "0e197ef2d8": {
+    "w": 1,
+    "l": 2,
+    "t": 0
+   },
+   "4be3421c20": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "dd20efbe78": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "3eda73c725": {
+    "w": 1,
+    "l": 2,
+    "t": 0
+   },
+   "be39370aac": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "8a47937c1d": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "8129b66f61": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "f7f8ddc451": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "0147f61d7e": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   }
+  },
+  "6c12285abd": {
+   "8129b66f61": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "0e197ef2d8": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "f7f8ddc451": {
+    "w": 2,
+    "l": 1,
+    "t": 0
+   },
+   "4be3421c20": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "dd20efbe78": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "3eda73c725": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "be39370aac": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "8a47937c1d": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "0147f61d7e": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   }
+  },
+  "fd49c437b2": {
+   "4be3421c20": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "0147f61d7e": {
+    "w": 2,
+    "l": 1,
+    "t": 0
+   },
+   "dd20efbe78": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "3eda73c725": {
+    "w": 2,
+    "l": 1,
+    "t": 0
+   },
+   "be39370aac": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "8a47937c1d": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "8129b66f61": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "f7f8ddc451": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "0e197ef2d8": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   }
+  },
+  "d4aa0235e6": {
+   "0147f61d7e": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "dd20efbe78": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "3eda73c725": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "be39370aac": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "8a47937c1d": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "f7f8ddc451": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "8129b66f61": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "0e197ef2d8": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "4be3421c20": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   }
+  },
+  "ac6c16b047": {
+   "f7f8ddc451": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "8129b66f61": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "0e197ef2d8": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "0147f61d7e": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "3eda73c725": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "4be3421c20": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "be39370aac": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "dd20efbe78": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "8a47937c1d": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   }
+  },
+  "ba90a4bbeb": {
+   "dd20efbe78": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "8129b66f61": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "0e197ef2d8": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "4be3421c20": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "8a47937c1d": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "0147f61d7e": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "f7f8ddc451": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "3eda73c725": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "be39370aac": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   }
+  },
+  "70b50d6ca8": {
+   "8129b66f61": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "0e197ef2d8": {
+    "w": 1,
+    "l": 2,
+    "t": 0
+   },
+   "8a47937c1d": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "3eda73c725": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "dd20efbe78": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "7d6f0761db": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "4be3421c20": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "0147f61d7e": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "be39370aac": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   }
+  },
+  "7d6f0761db": {
+   "0e197ef2d8": {
+    "w": 8,
+    "l": 1,
+    "t": 0
+   },
+   "8a47937c1d": {
+    "w": 4,
+    "l": 6,
+    "t": 0
+   },
+   "3eda73c725": {
+    "w": 5,
+    "l": 4,
+    "t": 0
+   },
+   "dd20efbe78": {
+    "w": 5,
+    "l": 4,
+    "t": 0
+   },
+   "4be3421c20": {
+    "w": 4,
+    "l": 9,
+    "t": 0
+   },
+   "70b50d6ca8": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "0147f61d7e": {
+    "w": 2,
+    "l": 5,
+    "t": 0
+   },
+   "be39370aac": {
+    "w": 1,
+    "l": 5,
+    "t": 0
+   },
+   "8129b66f61": {
+    "w": 4,
+    "l": 5,
+    "t": 0
+   },
+   "ba93cd0496": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "29be0d5cd8": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "18d3676778": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "15b853bff9": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   }
+  },
+  "ba93cd0496": {
+   "dd20efbe78": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "8a47937c1d": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "0147f61d7e": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "8129b66f61": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "0e197ef2d8": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "7d6f0761db": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "be39370aac": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "3eda73c725": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "4be3421c20": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   }
+  },
+  "29be0d5cd8": {
+   "0e197ef2d8": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "8129b66f61": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "0147f61d7e": {
+    "w": 1,
+    "l": 2,
+    "t": 0
+   },
+   "3eda73c725": {
+    "w": 1,
+    "l": 2,
+    "t": 0
+   },
+   "be39370aac": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "8a47937c1d": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "7d6f0761db": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "dd20efbe78": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "4be3421c20": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   }
+  },
+  "18d3676778": {
+   "be39370aac": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "8a47937c1d": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "7d6f0761db": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "dd20efbe78": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "4be3421c20": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "0147f61d7e": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "0e197ef2d8": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "3eda73c725": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "8129b66f61": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   }
+  },
+  "15b853bff9": {
+   "7d6f0761db": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "8a47937c1d": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "0e197ef2d8": {
+    "w": 0,
+    "l": 2,
+    "t": 0
+   },
+   "be39370aac": {
+    "w": 1,
+    "l": 1,
+    "t": 0
+   },
+   "0147f61d7e": {
+    "w": 2,
+    "l": 0,
+    "t": 0
+   },
+   "4be3421c20": {
+    "w": 0,
+    "l": 1,
+    "t": 0
+   },
+   "3eda73c725": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "dd20efbe78": {
+    "w": 1,
+    "l": 0,
+    "t": 0
+   },
+   "8129b66f61": {
+    "w": 1,
+    "l": 0,
     "t": 0
    }
   }
@@ -164,7 +2689,7 @@
    {
     "season": 2024,
     "week": 14,
-    "owner_id": "5a7e24a745",
+    "owner_id": "3eda73c725",
     "team": "Hoos Your Daddy",
     "points": 228.84,
     "playoffs": false
@@ -172,7 +2697,7 @@
    {
     "season": 2026,
     "week": 12,
-    "owner_id": "5a7e24a745",
+    "owner_id": "3eda73c725",
     "team": "Hoos Your Daddy",
     "points": 198.68,
     "playoffs": false
@@ -180,7 +2705,7 @@
    {
     "season": 2026,
     "week": 9,
-    "owner_id": "5a7e24a745",
+    "owner_id": "15b853bff9",
     "team": "Love Tyrod",
     "points": 194.44,
     "playoffs": false
@@ -188,7 +2713,7 @@
    {
     "season": 2025,
     "week": 15,
-    "owner_id": "5a7e24a745",
+    "owner_id": "0e197ef2d8",
     "team": "Jimmy Williams",
     "points": 192.92,
     "playoffs": true
@@ -196,7 +2721,7 @@
    {
     "season": 2026,
     "week": 10,
-    "owner_id": "5a7e24a745",
+    "owner_id": "0147f61d7e",
     "team": "Never Gonna Gibbs You Up",
     "points": 190.1,
     "playoffs": false
@@ -204,7 +2729,7 @@
    {
     "season": 2026,
     "week": 11,
-    "owner_id": "5a7e24a745",
+    "owner_id": "0147f61d7e",
     "team": "Never Gonna Gibbs You Up",
     "points": 189.44,
     "playoffs": false
@@ -212,7 +2737,7 @@
    {
     "season": 2024,
     "week": 5,
-    "owner_id": "5a7e24a745",
+    "owner_id": "3eda73c725",
     "team": "Hoos Your Daddy",
     "points": 186.46,
     "playoffs": false
@@ -220,7 +2745,7 @@
    {
     "season": 2025,
     "week": 10,
-    "owner_id": "5a7e24a745",
+    "owner_id": "be39370aac",
     "team": "Bretty Boo",
     "points": 186.36,
     "playoffs": false
@@ -228,7 +2753,7 @@
    {
     "season": 2026,
     "week": 4,
-    "owner_id": "5a7e24a745",
+    "owner_id": "8129b66f61",
     "team": "Clanker Banger",
     "points": 185.74,
     "playoffs": false
@@ -236,7 +2761,7 @@
    {
     "season": 2024,
     "week": 16,
-    "owner_id": "5a7e24a745",
+    "owner_id": "7d6f0761db",
     "team": "you have changed",
     "points": 184.02,
     "playoffs": true
@@ -246,7 +2771,7 @@
    {
     "season": 2019,
     "week": 12,
-    "owner_id": "5a7e24a745",
+    "owner_id": "8129b66f61",
     "team": "Huntman",
     "points": 29.58,
     "playoffs": false
@@ -254,7 +2779,7 @@
    {
     "season": 2022,
     "week": 6,
-    "owner_id": "5a7e24a745",
+    "owner_id": "dd20efbe78",
     "team": "Captain Suck Bucket",
     "points": 32.78,
     "playoffs": false
@@ -262,7 +2787,7 @@
    {
     "season": 2017,
     "week": 5,
-    "owner_id": "5a7e24a745",
+    "owner_id": "dd20efbe78",
     "team": "The Muff-In Man",
     "points": 34.7,
     "playoffs": false
@@ -270,7 +2795,7 @@
    {
     "season": 2012,
     "week": 15,
-    "owner_id": "5a7e24a745",
+    "owner_id": "4be3421c20",
     "team": "Scholarly Seahorses",
     "points": 40.44,
     "playoffs": true
@@ -278,7 +2803,7 @@
    {
     "season": 2017,
     "week": 4,
-    "owner_id": "5a7e24a745",
+    "owner_id": "dd20efbe78",
     "team": "The Muff-In Man",
     "points": 41.98,
     "playoffs": false
@@ -286,7 +2811,7 @@
    {
     "season": 2013,
     "week": 10,
-    "owner_id": "5a7e24a745",
+    "owner_id": "dd20efbe78",
     "team": "I Was Wrong",
     "points": 43.7,
     "playoffs": false
@@ -294,7 +2819,7 @@
    {
     "season": 2014,
     "week": 9,
-    "owner_id": "5a7e24a745",
+    "owner_id": "fa81af7605",
     "team": "C.R.E.A.M.",
     "points": 44.42,
     "playoffs": false
@@ -302,7 +2827,7 @@
    {
     "season": 2016,
     "week": 15,
-    "owner_id": "5a7e24a745",
+    "owner_id": "8129b66f61",
     "team": "Foreskin for the win",
     "points": 44.62,
     "playoffs": true
@@ -310,7 +2835,7 @@
    {
     "season": 2017,
     "week": 13,
-    "owner_id": "5a7e24a745",
+    "owner_id": "dd20efbe78",
     "team": "The Muff-In Man",
     "points": 44.72,
     "playoffs": false
@@ -318,7 +2843,7 @@
    {
     "season": 2012,
     "week": 3,
-    "owner_id": "5a7e24a745",
+    "owner_id": "dd20efbe78",
     "team": "Dopplesmeven",
     "points": 45.02,
     "playoffs": false
@@ -329,9 +2854,9 @@
     "season": 2022,
     "week": 5,
     "playoffs": false,
-    "winner_owner_id": "5a7e24a745",
+    "winner_owner_id": "70b50d6ca8",
     "winner_team": "Doing it for the T.Hill",
-    "loser_owner_id": "5a7e24a745",
+    "loser_owner_id": "dd20efbe78",
     "loser_team": "Captain Suck Bucket",
     "winner_points": 161.38,
     "loser_points": 58.26,
@@ -341,9 +2866,9 @@
     "season": 2024,
     "week": 14,
     "playoffs": false,
-    "winner_owner_id": "5a7e24a745",
+    "winner_owner_id": "3eda73c725",
     "winner_team": "Hoos Your Daddy",
-    "loser_owner_id": "5a7e24a745",
+    "loser_owner_id": "0147f61d7e",
     "loser_team": "Team Suckass",
     "winner_points": 228.84,
     "loser_points": 130.08,
@@ -353,9 +2878,9 @@
     "season": 2015,
     "week": 3,
     "playoffs": false,
-    "winner_owner_id": "5a7e24a745",
+    "winner_owner_id": "0e197ef2d8",
     "winner_team": "Jimmy Williams",
-    "loser_owner_id": "5a7e24a745",
+    "loser_owner_id": "b2751f17c6",
     "loser_team": "Grown Man Tyrod",
     "winner_points": 145.94,
     "loser_points": 53.3,
@@ -365,9 +2890,9 @@
     "season": 2014,
     "week": 8,
     "playoffs": false,
-    "winner_owner_id": "5a7e24a745",
+    "winner_owner_id": "f7f8ddc451",
     "winner_team": "you have changed",
-    "loser_owner_id": "5a7e24a745",
+    "loser_owner_id": "0147f61d7e",
     "loser_team": "J Bro",
     "winner_points": 154.2,
     "loser_points": 61.64,
@@ -377,9 +2902,9 @@
     "season": 2019,
     "week": 5,
     "playoffs": false,
-    "winner_owner_id": "5a7e24a745",
+    "winner_owner_id": "be39370aac",
     "winner_team": "Bretty Boo",
-    "loser_owner_id": "5a7e24a745",
+    "loser_owner_id": "8129b66f61",
     "loser_team": "Huntman",
     "winner_points": 156.34,
     "loser_points": 63.84,
@@ -389,9 +2914,9 @@
     "season": 2022,
     "week": 6,
     "playoffs": false,
-    "winner_owner_id": "5a7e24a745",
+    "winner_owner_id": "0147f61d7e",
     "winner_team": "Super Ja\u2019Marrio Brothers",
-    "loser_owner_id": "5a7e24a745",
+    "loser_owner_id": "dd20efbe78",
     "loser_team": "Captain Suck Bucket",
     "winner_points": 121.74,
     "loser_points": 32.78,
@@ -401,9 +2926,9 @@
     "season": 2026,
     "week": 9,
     "playoffs": false,
-    "winner_owner_id": "5a7e24a745",
+    "winner_owner_id": "4be3421c20",
     "winner_team": "Larry Culpepper",
-    "loser_owner_id": "5a7e24a745",
+    "loser_owner_id": "be39370aac",
     "loser_team": "Bretty Boo",
     "winner_points": 174.58,
     "loser_points": 85.68,
@@ -413,9 +2938,9 @@
     "season": 2026,
     "week": 9,
     "playoffs": false,
-    "winner_owner_id": "5a7e24a745",
+    "winner_owner_id": "15b853bff9",
     "winner_team": "Love Tyrod",
-    "loser_owner_id": "5a7e24a745",
+    "loser_owner_id": "8129b66f61",
     "loser_team": "Clanker Banger",
     "winner_points": 194.44,
     "loser_points": 108.06,
@@ -425,9 +2950,9 @@
     "season": 2026,
     "week": 12,
     "playoffs": false,
-    "winner_owner_id": "5a7e24a745",
+    "winner_owner_id": "3eda73c725",
     "winner_team": "Hoos Your Daddy",
-    "loser_owner_id": "5a7e24a745",
+    "loser_owner_id": "4be3421c20",
     "loser_team": "Larry Culpepper",
     "winner_points": 198.68,
     "loser_points": 112.46,
@@ -437,9 +2962,9 @@
     "season": 2023,
     "week": 5,
     "playoffs": false,
-    "winner_owner_id": "5a7e24a745",
+    "winner_owner_id": "4be3421c20",
     "winner_team": "Larry Culpepper",
-    "loser_owner_id": "5a7e24a745",
+    "loser_owner_id": "8a47937c1d",
     "loser_team": "Matty Ice",
     "winner_points": 153.8,
     "loser_points": 68.08,
@@ -451,9 +2976,9 @@
     "season": 2025,
     "week": 4,
     "playoffs": false,
-    "winner_owner_id": "5a7e24a745",
+    "winner_owner_id": "18d3676778",
     "winner_team": "Tyrod Taliban",
-    "loser_owner_id": "5a7e24a745",
+    "loser_owner_id": "dd20efbe78",
     "loser_team": "Captain Suck Bucket",
     "winner_points": 129.64,
     "loser_points": 129.62,
@@ -463,9 +2988,9 @@
     "season": 2023,
     "week": 15,
     "playoffs": true,
-    "winner_owner_id": "5a7e24a745",
+    "winner_owner_id": "0147f61d7e",
     "winner_team": "I Choose You Pukachu",
-    "loser_owner_id": "5a7e24a745",
+    "loser_owner_id": "4be3421c20",
     "loser_team": "Larry Culpepper",
     "winner_points": 116.84,
     "loser_points": 116.76,
@@ -475,9 +3000,9 @@
     "season": 2023,
     "week": 2,
     "playoffs": false,
-    "winner_owner_id": "5a7e24a745",
+    "winner_owner_id": "0e197ef2d8",
     "winner_team": "Jimmy Williams",
-    "loser_owner_id": "5a7e24a745",
+    "loser_owner_id": "0147f61d7e",
     "loser_team": "I Choose You Pukachu",
     "winner_points": 103.1,
     "loser_points": 102.94,
@@ -487,9 +3012,9 @@
     "season": 2013,
     "week": 12,
     "playoffs": false,
-    "winner_owner_id": "5a7e24a745",
+    "winner_owner_id": "be39370aac",
     "winner_team": "Bretty Boo",
-    "loser_owner_id": "5a7e24a745",
+    "loser_owner_id": "8129b66f61",
     "loser_team": "Foreskin for the win",
     "winner_points": 76.68,
     "loser_points": 76.5,
@@ -499,9 +3024,9 @@
     "season": 2014,
     "week": 2,
     "playoffs": false,
-    "winner_owner_id": "5a7e24a745",
+    "winner_owner_id": "3eda73c725",
     "winner_team": "Not Me Not Hermione",
-    "loser_owner_id": "5a7e24a745",
+    "loser_owner_id": "f7f8ddc451",
     "loser_team": "you have changed",
     "winner_points": 89.34,
     "loser_points": 89.08,
@@ -511,9 +3036,9 @@
     "season": 2024,
     "week": 2,
     "playoffs": false,
-    "winner_owner_id": "5a7e24a745",
+    "winner_owner_id": "3eda73c725",
     "winner_team": "Hoos Your Daddy",
-    "loser_owner_id": "5a7e24a745",
+    "loser_owner_id": "4be3421c20",
     "loser_team": "Larry Culpepper",
     "winner_points": 139.44,
     "loser_points": 139.18,
@@ -523,9 +3048,9 @@
     "season": 2024,
     "week": 11,
     "playoffs": false,
-    "winner_owner_id": "5a7e24a745",
+    "winner_owner_id": "29be0d5cd8",
     "winner_team": "Tyrod Fashion God",
-    "loser_owner_id": "5a7e24a745",
+    "loser_owner_id": "8129b66f61",
     "loser_team": "Huntman",
     "winner_points": 111.98,
     "loser_points": 111.7,
@@ -535,9 +3060,9 @@
     "season": 2020,
     "week": 12,
     "playoffs": false,
-    "winner_owner_id": "5a7e24a745",
+    "winner_owner_id": "0e197ef2d8",
     "winner_team": "Jimmy Williams",
-    "loser_owner_id": "5a7e24a745",
+    "loser_owner_id": "ac6c16b047",
     "loser_team": "Send in the Clowns",
     "winner_points": 87.1,
     "loser_points": 86.74,
@@ -547,9 +3072,9 @@
     "season": 2012,
     "week": 12,
     "playoffs": false,
-    "winner_owner_id": "5a7e24a745",
+    "winner_owner_id": "11884640a9",
     "winner_team": "Jason's Meh Boner",
-    "loser_owner_id": "5a7e24a745",
+    "loser_owner_id": "3eda73c725",
     "loser_team": "Make It Next Season",
     "winner_points": 106.28,
     "loser_points": 105.86,
@@ -559,9 +3084,9 @@
     "season": 2014,
     "week": 15,
     "playoffs": true,
-    "winner_owner_id": "5a7e24a745",
+    "winner_owner_id": "dd20efbe78",
     "winner_team": "Liquid Hot Smegma",
-    "loser_owner_id": "5a7e24a745",
+    "loser_owner_id": "f7f8ddc451",
     "loser_team": "you have changed",
     "winner_points": 83.8,
     "loser_points": 83.38,
@@ -571,7 +3096,7 @@
   "best_seasons": [
    {
     "season": 2024,
-    "owner_id": "5a7e24a745",
+    "owner_id": "3eda73c725",
     "team": "Hoos Your Daddy",
     "wins": 12,
     "losses": 2,
@@ -582,7 +3107,7 @@
    },
    {
     "season": 2024,
-    "owner_id": "5a7e24a745",
+    "owner_id": "29be0d5cd8",
     "team": "Tyrod Fashion God",
     "wins": 12,
     "losses": 2,
@@ -593,7 +3118,7 @@
    },
    {
     "season": 2022,
-    "owner_id": "5a7e24a745",
+    "owner_id": "8a47937c1d",
     "team": "Matty Ice",
     "wins": 11,
     "losses": 3,
@@ -604,7 +3129,7 @@
    },
    {
     "season": 2018,
-    "owner_id": "5a7e24a745",
+    "owner_id": "0147f61d7e",
     "team": "SaQuadzilla",
     "wins": 11,
     "losses": 2,
@@ -615,7 +3140,7 @@
    },
    {
     "season": 2017,
-    "owner_id": "5a7e24a745",
+    "owner_id": "0147f61d7e",
     "team": "Team Suckass",
     "wins": 11,
     "losses": 2,
@@ -626,7 +3151,7 @@
    },
    {
     "season": 2026,
-    "owner_id": "5a7e24a745",
+    "owner_id": "8129b66f61",
     "team": "Clanker Banger",
     "wins": 10,
     "losses": 4,
@@ -637,7 +3162,7 @@
    },
    {
     "season": 2021,
-    "owner_id": "5a7e24a745",
+    "owner_id": "8a47937c1d",
     "team": "Matty Ice",
     "wins": 10,
     "losses": 4,
@@ -648,7 +3173,7 @@
    },
    {
     "season": 2020,
-    "owner_id": "5a7e24a745",
+    "owner_id": "0147f61d7e",
     "team": "Russell Who?",
     "wins": 10,
     "losses": 3,
@@ -659,7 +3184,7 @@
    },
    {
     "season": 2016,
-    "owner_id": "5a7e24a745",
+    "owner_id": "719a9df80b",
     "team": "Middle Aged Tyrod",
     "wins": 10,
     "losses": 3,
@@ -670,7 +3195,7 @@
    },
    {
     "season": 2026,
-    "owner_id": "5a7e24a745",
+    "owner_id": "0e197ef2d8",
     "team": "Jimmy Williams",
     "wins": 9,
     "losses": 5,
@@ -683,7 +3208,7 @@
   "most_points_season": [
    {
     "season": 2024,
-    "owner_id": "5a7e24a745",
+    "owner_id": "3eda73c725",
     "team": "Hoos Your Daddy",
     "wins": 12,
     "losses": 2,
@@ -694,7 +3219,7 @@
    },
    {
     "season": 2026,
-    "owner_id": "5a7e24a745",
+    "owner_id": "3eda73c725",
     "team": "Hoos Your Daddy",
     "wins": 7,
     "losses": 7,
@@ -705,7 +3230,7 @@
    },
    {
     "season": 2026,
-    "owner_id": "5a7e24a745",
+    "owner_id": "0e197ef2d8",
     "team": "Jimmy Williams",
     "wins": 9,
     "losses": 5,
@@ -716,7 +3241,7 @@
    },
    {
     "season": 2026,
-    "owner_id": "5a7e24a745",
+    "owner_id": "8129b66f61",
     "team": "Clanker Banger",
     "wins": 10,
     "losses": 4,
@@ -727,7 +3252,7 @@
    },
    {
     "season": 2025,
-    "owner_id": "5a7e24a745",
+    "owner_id": "0e197ef2d8",
     "team": "Jimmy Williams",
     "wins": 8,
     "losses": 6,
@@ -738,7 +3263,7 @@
    },
    {
     "season": 2026,
-    "owner_id": "5a7e24a745",
+    "owner_id": "0147f61d7e",
     "team": "Never Gonna Gibbs You Up",
     "wins": 7,
     "losses": 7,
@@ -749,7 +3274,7 @@
    },
    {
     "season": 2026,
-    "owner_id": "5a7e24a745",
+    "owner_id": "4be3421c20",
     "team": "Larry Culpepper",
     "wins": 7,
     "losses": 7,
@@ -760,7 +3285,7 @@
    },
    {
     "season": 2024,
-    "owner_id": "5a7e24a745",
+    "owner_id": "8a47937c1d",
     "team": "Matty Ice",
     "wins": 9,
     "losses": 5,
@@ -771,7 +3296,7 @@
    },
    {
     "season": 2026,
-    "owner_id": "5a7e24a745",
+    "owner_id": "15b853bff9",
     "team": "Love Tyrod",
     "wins": 8,
     "losses": 6,
@@ -782,7 +3307,7 @@
    },
    {
     "season": 2025,
-    "owner_id": "5a7e24a745",
+    "owner_id": "3eda73c725",
     "team": "Hoos Your Daddy",
     "wins": 9,
     "losses": 5,

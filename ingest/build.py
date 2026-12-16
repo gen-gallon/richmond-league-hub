@@ -12,6 +12,7 @@ Environment:
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import logging
 import os
@@ -21,13 +22,15 @@ from pathlib import Path
 
 from . import parse
 from .client import YahooClient
-from .history import apply_owner_config, build_history
+from .history import MAP_COLUMNS, apply_owner_map, build_history
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "site" / "data"
 SEASONS = DATA / "seasons"
 CONFIG = ROOT / "config"
 log = logging.getLogger("ingest")
+# Bump when season files need re-pulling for a new field (2: owner account ids from email).
+DATA_VERSION = 2
 
 
 def load_json(path: Path, default=None):
@@ -47,6 +50,29 @@ def current_league_key(client: YahooClient) -> str:
         sys.exit("Set YAHOO_LEAGUE_ID (or YAHOO_LEAGUE_KEY).")
     game_key = parse.parse_game_key(client.get("game/nfl"))
     return f"{game_key}.l.{league_id}"
+
+
+def past_league_keys(client: YahooClient, config: dict, have_seasons: set[int]) -> list[str]:
+    """League keys for old seasons Yahoo never linked with 'renew' (config/leagues.json).
+
+    Config maps season -> league id (e.g. {"2011": "123456"}) or a full key ("257.l.123456").
+    Seasons already in the history walk are skipped, so this costs nothing once pulled.
+    """
+    keys = []
+    for season, league in sorted((config.get("past_leagues") or {}).items()):
+        if not str(season).isdigit() or int(season) in have_seasons or not league:
+            continue
+        league = str(league).strip()
+        if ".l." in league:
+            keys.append(league)
+            continue
+        try:
+            game_key = parse.parse_game_key(client.get(f"games;game_codes=nfl;seasons={int(season)}"))
+        except (RuntimeError, ValueError) as e:
+            log.warning("Could not find Yahoo's NFL game for %s: %s", season, e)
+            continue
+        keys.append(f"{game_key}.l.{league}")
+    return keys
 
 
 def fetch_player_names(client: YahooClient, league_key: str, player_keys: list[str]) -> dict:
@@ -98,14 +124,41 @@ def pull_season(client: YahooClient, league_key: str, existing: dict | None) -> 
         log.warning("Transactions failed for %s: %s", league_key, e)
         transactions = (existing or {}).get("transactions", [])
 
-    return {**meta, "settings": settings, "standings": standings, "matchups": matchups,
+    with_account = sum(1 for t in standings if t.get("account_id"))
+    log.info("Season %s: %d of %d managers matched by account", meta["season"], with_account, len(standings))
+    return {**meta, "data_version": DATA_VERSION, "settings": settings, "standings": standings, "matchups": matchups,
             "draft": draft, "transactions": transactions}
+
+
+OWNER_MAP = CONFIG / "owner_map.csv"
+
+
+def read_owner_map(path: Path = OWNER_MAP) -> dict[tuple[int, int], str]:
+    """(season, team_id) -> person, from the 'person' column people fill in by hand."""
+    if not path.exists():
+        return {}
+    out = {}
+    with path.open(newline="", encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f):
+            try:
+                key = (int(r["season"]), int(r["team_id"]))
+            except (KeyError, TypeError, ValueError):
+                continue
+            if (r.get("person") or "").strip():
+                out[key] = r["person"].strip()
+    return out
+
+
+def write_owner_map(rows: list[dict], path: Path = OWNER_MAP) -> None:
+    with path.open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=MAP_COLUMNS, lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
 
 
 def write_outputs(seasons: list[dict], demo: bool = False) -> None:
     """Write index.json and history.json from season dicts (already saved individually)."""
-    config = load_json(CONFIG / "owners.json", {}) or {}
-    apply_owner_config(seasons, config)
+    map_rows = apply_owner_map(seasons, {} if demo else read_owner_map())
     for s in seasons:
         write_json(SEASONS / f"{s['season']}.json", s)
     seasons = sorted(seasons, key=lambda s: s["season"])
@@ -118,15 +171,8 @@ def write_outputs(seasons: list[dict], demo: bool = False) -> None:
         "updated_at": datetime.now(timezone.utc).isoformat(timespec="minutes"),
         "demo": demo,
     })
-    # Helper for filling in config/owners.json: every owner id and the names it has used.
-    seen: dict[str, dict] = {}
-    for s in seasons:
-        for t in s["standings"]:
-            e = seen.setdefault(t["owner_id"], {"names": [], "seasons": []})
-            if t["owner_name"] not in e["names"]:
-                e["names"].append(t["owner_name"])
-            e["seasons"].append(s["season"])
-    write_json(CONFIG / "owners_seen.json", seen)
+    if not demo:
+        write_owner_map(map_rows)
 
 
 def main() -> None:
@@ -142,21 +188,30 @@ def main() -> None:
     cached_by_key = {s["league_key"]: s for s in cached.values() if s and not s.get("demo")}
 
     seasons, seen_keys = [], set()
-    while key and key not in seen_keys and len(seasons) < args.max_seasons:
-        seen_keys.add(key)
-        existing = cached_by_key.get(key)
-        if existing and existing.get("is_finished") and not args.full:
-            log.info("Using cached season %s", existing["season"])
-            season = existing
-        else:
-            try:
-                season = pull_season(client, key, existing)
-            except RuntimeError as e:
-                # Very old seasons can be unavailable; stop walking back rather than fail the run.
-                log.warning("Stopping history walk at %s: %s", key, e)
-                break
-        seasons.append(season)
-        key = season.get("renew")
+
+    def walk(key: str | None) -> None:
+        while key and key not in seen_keys and len(seasons) < args.max_seasons:
+            seen_keys.add(key)
+            existing = cached_by_key.get(key)
+            if (existing and existing.get("is_finished") and not args.full
+                    and existing.get("data_version", 1) >= DATA_VERSION):
+                log.info("Using cached season %s", existing["season"])
+                season = existing
+            else:
+                try:
+                    season = pull_season(client, key, existing)
+                except RuntimeError as e:
+                    # Very old seasons can be unavailable; stop walking back rather than fail the run.
+                    log.warning("Stopping history walk at %s: %s", key, e)
+                    return
+            seasons.append(season)
+            key = season.get("renew")
+
+    walk(key)
+    # Older seasons that Yahoo didn't link to the next year's league.
+    leagues_config = load_json(CONFIG / "leagues.json", {}) or {}
+    for past_key in past_league_keys(client, leagues_config, {s["season"] for s in seasons}):
+        walk(past_key)
 
     if not seasons:
         sys.exit("No seasons pulled.")

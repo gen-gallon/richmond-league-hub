@@ -24,8 +24,8 @@
    "team_key": "414.l.57791.t.8",
    "team_id": 8,
    "name": "Matty Ice",
-   "owner_id": "5a7e24a745",
-   "owner_name": "Matt",
+   "owner_id": "8a47937c1d",
+   "owner_name": "Wellman",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_11.png",
    "moves": 10,
    "trades": 0,
@@ -36,14 +36,15 @@
    "ties": 0,
    "points_for": 1735.76,
    "points_against": 1462.6,
-   "streak": "L1"
+   "streak": "L1",
+   "nickname": "Matt"
   },
   {
    "team_key": "414.l.57791.t.6",
    "team_id": 6,
    "name": "Jimmy Williams",
-   "owner_id": "5a7e24a745",
-   "owner_name": "gtb",
+   "owner_id": "0e197ef2d8",
+   "owner_name": "Grant",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 63,
    "trades": 0,
@@ -54,13 +55,14 @@
    "ties": 0,
    "points_for": 1509.3,
    "points_against": 1537.38,
-   "streak": "W4"
+   "streak": "W4",
+   "nickname": "gtb"
   },
   {
    "team_key": "414.l.57791.t.9",
    "team_id": 9,
    "name": "Super Ja\u2019Marrio Brothers",
-   "owner_id": "5a7e24a745",
+   "owner_id": "0147f61d7e",
    "owner_name": "Jason",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_9_j.png",
    "moves": 35,
@@ -72,14 +74,15 @@
    "ties": 0,
    "points_for": 1611.24,
    "points_against": 1584.6,
-   "streak": "L3"
+   "streak": "L3",
+   "nickname": "Jason"
   },
   {
    "team_key": "414.l.57791.t.4",
    "team_id": 4,
    "name": "Doing it for the T.Hill",
-   "owner_id": "5a7e24a745",
-   "owner_name": "-- hidden --",
+   "owner_id": "70b50d6ca8",
+   "owner_name": "Hidden manager (2022)",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_12.png",
    "moves": 42,
    "trades": 0,
@@ -90,14 +93,15 @@
    "ties": 0,
    "points_for": 1657.38,
    "points_against": 1453.56,
-   "streak": "L1"
+   "streak": "L1",
+   "nickname": "Hidden manager"
   },
   {
    "team_key": "414.l.57791.t.5",
    "team_id": 5,
    "name": "Huntman",
-   "owner_id": "5a7e24a745",
-   "owner_name": "hunter o",
+   "owner_id": "8129b66f61",
+   "owner_name": "Hunter",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 15,
    "trades": 1,
@@ -108,14 +112,15 @@
    "ties": 0,
    "points_for": 1643.62,
    "points_against": 1520.0,
-   "streak": "L1"
+   "streak": "L1",
+   "nickname": "hunter o"
   },
   {
    "team_key": "414.l.57791.t.10",
    "team_id": 10,
    "name": "you have changed",
-   "owner_id": "5a7e24a745",
-   "owner_name": "Michael",
+   "owner_id": "7d6f0761db",
+   "owner_name": "Cao",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 25,
    "trades": 0,
@@ -126,14 +131,15 @@
    "ties": 0,
    "points_for": 1538.96,
    "points_against": 1553.16,
-   "streak": "W1"
+   "streak": "W1",
+   "nickname": "Michael"
   },
   {
    "team_key": "414.l.57791.t.2",
    "team_id": 2,
    "name": "Bretty Boo",
-   "owner_id": "5a7e24a745",
-   "owner_name": "Brett Wischow",
+   "owner_id": "be39370aac",
+   "owner_name": "Brett",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 18,
    "trades": 0,
@@ -144,13 +150,14 @@
    "ties": 0,
    "points_for": 1435.86,
    "points_against": 1645.68,
-   "streak": "W1"
+   "streak": "W1",
+   "nickname": "Brett Wischow"
   },
   {
    "team_key": "414.l.57791.t.1",
    "team_id": 1,
    "name": "Hoos Your Daddy",
-   "owner_id": "5a7e24a745",
+   "owner_id": "3eda73c725",
    "owner_name": "Dillon",
    "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/25198320641_3b1f524a35.jpg",
    "moves": 59,
@@ -162,13 +169,14 @@
    "ties": 0,
    "points_for": 1565.54,
    "points_against": 1578.18,
-   "streak": "W1"
+   "streak": "W1",
+   "nickname": "Dillon"
   },
   {
    "team_key": "414.l.57791.t.7",
    "team_id": 7,
    "name": "Larry Culpepper",
-   "owner_id": "5a7e24a745",
+   "owner_id": "4be3421c20",
    "owner_name": "Alan",
    "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/36916181211_2aaa0e.jpg",
    "moves": 21,
@@ -180,13 +188,14 @@
    "ties": 0,
    "points_for": 1431.2,
    "points_against": 1554.26,
-   "streak": "L3"
+   "streak": "L3",
+   "nickname": "Alan"
   },
   {
    "team_key": "414.l.57791.t.3",
    "team_id": 3,
    "name": "Captain Suck Bucket",
-   "owner_id": "5a7e24a745",
+   "owner_id": "dd20efbe78",
    "owner_name": "Stephen",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 23,
@@ -198,7 +207,8 @@
    "ties": 0,
    "points_for": 1382.7,
    "points_against": 1622.14,
-   "streak": "W3"
+   "streak": "W3",
+   "nickname": "Stephen"
   }
  ],
  "matchups": [

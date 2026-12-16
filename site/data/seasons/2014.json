@@ -24,8 +24,8 @@
    "team_key": "331.l.30940.t.6",
    "team_id": 6,
    "name": "C.R.E.A.M.",
-   "owner_id": "5a7e24a745",
-   "owner_name": "-- hidden --",
+   "owner_id": "fa81af7605",
+   "owner_name": "Hidden manager (2014)",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 15,
    "trades": 0,
@@ -36,13 +36,14 @@
    "ties": 0,
    "points_for": 1270.08,
    "points_against": 1362.26,
-   "streak": "L6"
+   "streak": "L6",
+   "nickname": "Hidden manager"
   },
   {
    "team_key": "331.l.30940.t.8",
    "team_id": 8,
    "name": "Liquid Hot Smegma",
-   "owner_id": "5a7e24a745",
+   "owner_id": "dd20efbe78",
    "owner_name": "Stephen",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 21,
@@ -54,13 +55,14 @@
    "ties": 0,
    "points_for": 1511.96,
    "points_against": 1372.44,
-   "streak": "L1"
+   "streak": "L1",
+   "nickname": "Stephen"
   },
   {
    "team_key": "331.l.30940.t.5",
    "team_id": 5,
    "name": "Demaryius Targaryen",
-   "owner_id": "5a7e24a745",
+   "owner_id": "11884640a9",
    "owner_name": "Chris",
    "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/25021222390_0f79a1396d.jpg",
    "moves": 30,
@@ -72,13 +74,14 @@
    "ties": 0,
    "points_for": 1383.06,
    "points_against": 1132.04,
-   "streak": "W2"
+   "streak": "W2",
+   "nickname": "Chris"
   },
   {
    "team_key": "331.l.30940.t.3",
    "team_id": 3,
    "name": "you have changed",
-   "owner_id": "5a7e24a745",
+   "owner_id": "f7f8ddc451",
    "owner_name": "you have changed",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 24,
@@ -90,14 +93,15 @@
    "ties": 0,
    "points_for": 1415.46,
    "points_against": 1282.68,
-   "streak": "W6"
+   "streak": "W6",
+   "nickname": "you have changed"
   },
   {
    "team_key": "331.l.30940.t.10",
    "team_id": 10,
    "name": "Jimmy Williams",
-   "owner_id": "5a7e24a745",
-   "owner_name": "gtb",
+   "owner_id": "0e197ef2d8",
+   "owner_name": "Grant",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 26,
    "trades": 0,
@@ -108,13 +112,14 @@
    "ties": 0,
    "points_for": 1351.52,
    "points_against": 1327.38,
-   "streak": "L1"
+   "streak": "L1",
+   "nickname": "gtb"
   },
   {
    "team_key": "331.l.30940.t.2",
    "team_id": 2,
    "name": "Rolled Up 20s",
-   "owner_id": "5a7e24a745",
+   "owner_id": "4be3421c20",
    "owner_name": "Alan",
    "logo": "https://s.yimg.com/dh/ap/fantasy/img/profile_96.png",
    "moves": 25,
@@ -126,13 +131,14 @@
    "ties": 0,
    "points_for": 1255.16,
    "points_against": 1300.24,
-   "streak": "W1"
+   "streak": "W1",
+   "nickname": "Alan"
   },
   {
    "team_key": "331.l.30940.t.7",
    "team_id": 7,
    "name": "J Bro",
-   "owner_id": "5a7e24a745",
+   "owner_id": "0147f61d7e",
    "owner_name": "Jason",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 30,
@@ -144,14 +150,15 @@
    "ties": 0,
    "points_for": 1142.38,
    "points_against": 1285.4,
-   "streak": "W1"
+   "streak": "W1",
+   "nickname": "Jason"
   },
   {
    "team_key": "331.l.30940.t.9",
    "team_id": 9,
    "name": "Bretty Boo",
-   "owner_id": "5a7e24a745",
-   "owner_name": "Brett Wischow",
+   "owner_id": "be39370aac",
+   "owner_name": "Brett",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
    "moves": 29,
    "trades": 1,
@@ -162,13 +169,14 @@
    "ties": 0,
    "points_for": 1239.72,
    "points_against": 1319.46,
-   "streak": "W1"
+   "streak": "W1",
+   "nickname": "Brett Wischow"
   },
   {
    "team_key": "331.l.30940.t.1",
    "team_id": 1,
    "name": "Not Me Not Hermione",
-   "owner_id": "5a7e24a745",
+   "owner_id": "3eda73c725",
    "owner_name": "Dillon",
    "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/25198320641_3b1f524a35.jpg",
    "moves": 36,
@@ -180,14 +188,15 @@
    "ties": 0,
    "points_for": 1199.68,
    "points_against": 1284.44,
-   "streak": "L4"
+   "streak": "L4",
+   "nickname": "Dillon"
   },
   {
    "team_key": "331.l.30940.t.4",
    "team_id": 4,
    "name": "Foreskin for the win",
-   "owner_id": "5a7e24a745",
-   "owner_name": "hunter o",
+   "owner_id": "8129b66f61",
+   "owner_name": "Hunter",
    "logo": "https://s.yimg.com/dh/ap/fantasy/img/profile_96.png",
    "moves": 25,
    "trades": 0,
@@ -198,7 +207,8 @@
    "ties": 0,
    "points_for": 1214.48,
    "points_against": 1317.16,
-   "streak": "L1"
+   "streak": "L1",
+   "nickname": "hunter o"
   }
  ],
  "matchups": [

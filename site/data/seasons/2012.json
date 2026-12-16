@@ -24,8 +24,8 @@
    "team_key": "273.l.16897.t.8",
    "team_id": 8,
    "name": "Jimmy Williams",
-   "owner_id": "5a7e24a745",
-   "owner_name": "gtb",
+   "owner_id": "0e197ef2d8",
+   "owner_name": "Grant",
    "logo": "https://s.yimg.com/dh/ap/fantasy/img/profile_96.png",
    "moves": 21,
    "trades": 0,
@@ -36,13 +36,14 @@
    "ties": 0,
    "points_for": 1288.2,
    "points_against": 1227.58,
-   "streak": "W3"
+   "streak": "W3",
+   "nickname": "gtb"
   },
   {
    "team_key": "273.l.16897.t.1",
    "team_id": 1,
    "name": "Make It Next Season",
-   "owner_id": "5a7e24a745",
+   "owner_id": "3eda73c725",
    "owner_name": "Dillon",
    "logo": "https://s.yimg.com/dh/ap/fantasy/img/profile_96.png",
    "moves": 34,
@@ -54,13 +55,14 @@
    "ties": 0,
    "points_for": 1288.98,
    "points_against": 1189.02,
-   "streak": "W1"
+   "streak": "W1",
+   "nickname": "Dillon"
   },
   {
    "team_key": "273.l.16897.t.5",
    "team_id": 5,
    "name": "Scholarly Seahorses",
-   "owner_id": "5a7e24a745",
+   "owner_id": "4be3421c20",
    "owner_name": "Alan",
    "logo": "https://s.yimg.com/dh/ap/fantasy/img/profile_96.png",
    "moves": 23,
@@ -72,14 +74,15 @@
    "ties": 0,
    "points_for": 1345.3,
    "points_against": 1216.8,
-   "streak": "L1"
+   "streak": "L1",
+   "nickname": "Alan"
   },
   {
    "team_key": "273.l.16897.t.3",
    "team_id": 3,
    "name": "Foreskin for the win",
-   "owner_id": "5a7e24a745",
-   "owner_name": "hunter o",
+   "owner_id": "8129b66f61",
+   "owner_name": "Hunter",
    "logo": "https://s.yimg.com/dh/ap/fantasy/img/profile_96.png",
    "moves": 37,
    "trades": 1,
@@ -90,13 +93,14 @@
    "ties": 0,
    "points_for": 1215.16,
    "points_against": 1161.04,
-   "streak": "W1"
+   "streak": "W1",
+   "nickname": "hunter o"
   },
   {
    "team_key": "273.l.16897.t.4",
    "team_id": 4,
    "name": "Jason's Meh Boner",
-   "owner_id": "5a7e24a745",
+   "owner_id": "11884640a9",
    "owner_name": "Chris",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_10.png",
    "moves": 37,
@@ -108,13 +112,14 @@
    "ties": 0,
    "points_for": 1287.96,
    "points_against": 1231.62,
-   "streak": "W4"
+   "streak": "W4",
+   "nickname": "Chris"
   },
   {
    "team_key": "273.l.16897.t.10",
    "team_id": 10,
    "name": "J Bone",
-   "owner_id": "5a7e24a745",
+   "owner_id": "0147f61d7e",
    "owner_name": "Jason",
    "logo": "https://s.yimg.com/dh/ap/fantasy/img/profile_96.png",
    "moves": 35,
@@ -126,13 +131,14 @@
    "ties": 0,
    "points_for": 1217.62,
    "points_against": 1236.74,
-   "streak": "L1"
+   "streak": "L1",
+   "nickname": "Jason"
   },
   {
    "team_key": "273.l.16897.t.2",
    "team_id": 2,
    "name": "Dopplesmeven",
-   "owner_id": "5a7e24a745",
+   "owner_id": "dd20efbe78",
    "owner_name": "Stephen",
    "logo": "https://s.yimg.com/dh/ap/fantasy/img/profile_96.png",
    "moves": 15,
@@ -144,13 +150,14 @@
    "ties": 0,
    "points_for": 1248.28,
    "points_against": 1247.62,
-   "streak": "L1"
+   "streak": "L1",
+   "nickname": "Stephen"
   },
   {
    "team_key": "273.l.16897.t.6",
    "team_id": 6,
    "name": "Team Squirteen",
-   "owner_id": "5a7e24a745",
+   "owner_id": "2d421230a0",
    "owner_name": "Team Squirteen",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_8.png",
    "moves": 26,
@@ -162,14 +169,15 @@
    "ties": 0,
    "points_for": 1222.98,
    "points_against": 1296.3,
-   "streak": "W1"
+   "streak": "W1",
+   "nickname": "Team Squirteen"
   },
   {
    "team_key": "273.l.16897.t.7",
    "team_id": 7,
    "name": "Send In The Clowns",
-   "owner_id": "5a7e24a745",
-   "owner_name": "-- hidden --",
+   "owner_id": "ed9ece253c",
+   "owner_name": "Hidden manager (2012)",
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_8.png",
    "moves": 10,
    "trades": 1,
@@ -180,14 +188,15 @@
    "ties": 0,
    "points_for": 1078.48,
    "points_against": 1285.16,
-   "streak": "L4"
+   "streak": "L4",
+   "nickname": "Hidden manager"
   },
   {
    "team_key": "273.l.16897.t.9",
    "team_id": 9,
    "name": "Bretty Boo",
-   "owner_id": "5a7e24a745",
-   "owner_name": "Brett Wischow",
+   "owner_id": "be39370aac",
+   "owner_name": "Brett",
    "logo": "https://s.yimg.com/dh/ap/fantasy/img/profile_96.png",
    "moves": 16,
    "trades": 0,
@@ -198,7 +207,8 @@
    "ties": 0,
    "points_for": 1175.78,
    "points_against": 1276.86,
-   "streak": "L4"
+   "streak": "L4",
+   "nickname": "Brett Wischow"
   }
  ],
  "matchups": [

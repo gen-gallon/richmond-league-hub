@@ -25,7 +25,7 @@
   },
   {
    "owner_id": "447ed33952",
-   "name": "Matt",
+   "name": "Wellman",
    "seasons": 11,
    "wins": 81,
    "losses": 68,
@@ -48,7 +48,7 @@
   },
   {
    "owner_id": "0cf57d1462",
-   "name": "Hidden manager",
+   "name": "Mickey",
    "seasons": 15,
    "wins": 102,
    "losses": 99,
@@ -71,7 +71,7 @@
   },
   {
    "owner_id": "efa6e3a2bc",
-   "name": "gtb",
+   "name": "Grant",
    "seasons": 15,
    "wins": 99,
    "losses": 102,
@@ -117,7 +117,7 @@
   },
   {
    "owner_id": "c395a76428",
-   "name": "hunter o",
+   "name": "Hunter",
    "seasons": 15,
    "wins": 92,
    "losses": 109,
@@ -139,30 +139,30 @@
    "best_finish": 1
   },
   {
-   "owner_id": "f7f8ddc451",
-   "name": "you have changed",
-   "seasons": 9,
-   "wins": 58,
-   "losses": 60,
+   "owner_id": "09440b71c0",
+   "name": "Cao",
+   "seasons": 14,
+   "wins": 91,
+   "losses": 97,
    "ties": 0,
-   "points_for": 12014.84,
-   "points_against": 12182.4,
+   "points_for": 20356.12,
+   "points_against": 20800.68,
    "titles": 1,
    "runner_ups": 0,
-   "playoffs": 5,
+   "playoffs": 9,
    "last_places": 2,
-   "playoff_wins": 6,
-   "playoff_losses": 8,
+   "playoff_wins": 9,
+   "playoff_losses": 14,
    "title_years": [
     2019
    ],
-   "win_pct": 0.492,
-   "avg_finish": 6.22,
+   "win_pct": 0.484,
+   "avg_finish": 5.85,
    "best_finish": 1
   },
   {
    "owner_id": "016f859b29",
-   "name": "Brett Wischow",
+   "name": "Brett",
    "seasons": 15,
    "wins": 93,
    "losses": 108,
@@ -220,26 +220,6 @@
    "title_years": [],
    "win_pct": 0.577,
    "avg_finish": 5.5,
-   "best_finish": 3
-  },
-  {
-   "owner_id": "09440b71c0",
-   "name": "Michael",
-   "seasons": 5,
-   "wins": 33,
-   "losses": 37,
-   "ties": 0,
-   "points_for": 8341.28,
-   "points_against": 8618.28,
-   "titles": 0,
-   "runner_ups": 0,
-   "playoffs": 4,
-   "last_places": 0,
-   "playoff_wins": 3,
-   "playoff_losses": 6,
-   "title_years": [],
-   "win_pct": 0.471,
-   "avg_finish": 5.0,
    "best_finish": 3
   },
   {
@@ -334,7 +314,7 @@
   },
   {
    "season": 2019,
-   "owner_id": "f7f8ddc451",
+   "owner_id": "09440b71c0",
    "team": "you have changed",
    "record": "8-5",
    "runner_up_owner_id": "9ee5e80e99",
@@ -444,19 +424,14 @@
     "l": 15,
     "t": 0
    },
-   "f7f8ddc451": {
-    "w": 7,
-    "l": 5,
+   "09440b71c0": {
+    "w": 11,
+    "l": 10,
     "t": 0
    },
    "447ed33952": {
     "w": 10,
     "l": 8,
-    "t": 0
-   },
-   "09440b71c0": {
-    "w": 4,
-    "l": 5,
     "t": 0
    }
   },
@@ -506,19 +481,14 @@
     "l": 11,
     "t": 0
    },
-   "f7f8ddc451": {
-    "w": 5,
-    "l": 8,
+   "09440b71c0": {
+    "w": 9,
+    "l": 13,
     "t": 0
    },
    "447ed33952": {
     "w": 8,
     "l": 10,
-    "t": 0
-   },
-   "09440b71c0": {
-    "w": 4,
-    "l": 5,
     "t": 0
    }
   },
@@ -568,19 +538,14 @@
     "l": 15,
     "t": 0
    },
-   "f7f8ddc451": {
-    "w": 4,
-    "l": 6,
+   "09440b71c0": {
+    "w": 9,
+    "l": 10,
     "t": 0
    },
    "447ed33952": {
     "w": 7,
     "l": 9,
-    "t": 0
-   },
-   "09440b71c0": {
-    "w": 5,
-    "l": 4,
     "t": 0
    }
   },
@@ -630,19 +595,14 @@
     "l": 9,
     "t": 0
    },
-   "f7f8ddc451": {
-    "w": 8,
-    "l": 9,
+   "09440b71c0": {
+    "w": 13,
+    "l": 10,
     "t": 0
    },
    "447ed33952": {
     "w": 9,
     "l": 9,
-    "t": 0
-   },
-   "09440b71c0": {
-    "w": 5,
-    "l": 1,
     "t": 0
    }
   },
@@ -692,7 +652,7 @@
     "l": 5,
     "t": 0
    },
-   "f7f8ddc451": {
+   "09440b71c0": {
     "w": 3,
     "l": 2,
     "t": 0
@@ -744,19 +704,14 @@
     "l": 9,
     "t": 0
    },
-   "f7f8ddc451": {
-    "w": 8,
-    "l": 9,
+   "09440b71c0": {
+    "w": 9,
+    "l": 17,
     "t": 0
    },
    "447ed33952": {
     "w": 9,
     "l": 10,
-    "t": 0
-   },
-   "09440b71c0": {
-    "w": 1,
-    "l": 8,
     "t": 0
    }
   },
@@ -806,19 +761,14 @@
     "l": 0,
     "t": 0
    },
-   "f7f8ddc451": {
-    "w": 4,
-    "l": 12,
+   "09440b71c0": {
+    "w": 13,
+    "l": 16,
     "t": 0
    },
    "447ed33952": {
     "w": 7,
     "l": 8,
-    "t": 0
-   },
-   "09440b71c0": {
-    "w": 9,
-    "l": 4,
     "t": 0
    }
   },
@@ -868,19 +818,14 @@
     "l": 2,
     "t": 0
    },
-   "f7f8ddc451": {
-    "w": 7,
-    "l": 8,
+   "09440b71c0": {
+    "w": 11,
+    "l": 11,
     "t": 0
    },
    "447ed33952": {
     "w": 9,
     "l": 8,
-    "t": 0
-   },
-   "09440b71c0": {
-    "w": 4,
-    "l": 3,
     "t": 0
    }
   },
@@ -977,26 +922,21 @@
     "l": 11,
     "t": 0
    },
-   "f7f8ddc451": {
-    "w": 12,
-    "l": 3,
+   "09440b71c0": {
+    "w": 17,
+    "l": 5,
     "t": 0
    },
    "447ed33952": {
     "w": 10,
     "l": 10,
     "t": 0
-   },
-   "09440b71c0": {
-    "w": 5,
-    "l": 2,
-    "t": 0
    }
   },
-  "f7f8ddc451": {
+  "09440b71c0": {
    "ecd3d8b07f": {
-    "w": 12,
-    "l": 4,
+    "w": 16,
+    "l": 13,
     "t": 0
    },
    "11884640a9": {
@@ -1005,43 +945,43 @@
     "t": 0
    },
    "da6f0ba0ab": {
-    "w": 8,
-    "l": 5,
+    "w": 13,
+    "l": 9,
     "t": 0
    },
    "9ee5e80e99": {
-    "w": 3,
-    "l": 12,
+    "w": 5,
+    "l": 17,
     "t": 0
    },
    "efa6e3a2bc": {
-    "w": 9,
-    "l": 8,
+    "w": 17,
+    "l": 9,
     "t": 0
    },
    "0cf57d1462": {
-    "w": 8,
-    "l": 7,
+    "w": 11,
+    "l": 11,
     "t": 0
    },
    "cace411149": {
-    "w": 5,
-    "l": 7,
+    "w": 10,
+    "l": 11,
     "t": 0
    },
    "016f859b29": {
-    "w": 9,
-    "l": 8,
+    "w": 10,
+    "l": 13,
     "t": 0
    },
    "c395a76428": {
-    "w": 6,
-    "l": 4,
+    "w": 10,
+    "l": 9,
     "t": 0
    },
    "447ed33952": {
-    "w": 2,
-    "l": 10,
+    "w": 6,
+    "l": 16,
     "t": 0
    }
   },
@@ -1061,9 +1001,9 @@
     "l": 9,
     "t": 0
    },
-   "f7f8ddc451": {
-    "w": 10,
-    "l": 2,
+   "09440b71c0": {
+    "w": 16,
+    "l": 6,
     "t": 0
    },
    "c395a76428": {
@@ -1089,58 +1029,6 @@
    "ecd3d8b07f": {
     "w": 8,
     "l": 7,
-    "t": 0
-   },
-   "09440b71c0": {
-    "w": 6,
-    "l": 4,
-    "t": 0
-   }
-  },
-  "09440b71c0": {
-   "efa6e3a2bc": {
-    "w": 8,
-    "l": 1,
-    "t": 0
-   },
-   "447ed33952": {
-    "w": 4,
-    "l": 6,
-    "t": 0
-   },
-   "cace411149": {
-    "w": 5,
-    "l": 4,
-    "t": 0
-   },
-   "da6f0ba0ab": {
-    "w": 5,
-    "l": 4,
-    "t": 0
-   },
-   "ecd3d8b07f": {
-    "w": 4,
-    "l": 9,
-    "t": 0
-   },
-   "0cf57d1462": {
-    "w": 3,
-    "l": 4,
-    "t": 0
-   },
-   "9ee5e80e99": {
-    "w": 2,
-    "l": 5,
-    "t": 0
-   },
-   "016f859b29": {
-    "w": 1,
-    "l": 5,
-    "t": 0
-   },
-   "c395a76428": {
-    "w": 4,
-    "l": 5,
     "t": 0
    }
   }
@@ -1351,7 +1239,7 @@
     "season": 2014,
     "week": 8,
     "playoffs": false,
-    "winner_owner_id": "f7f8ddc451",
+    "winner_owner_id": "09440b71c0",
     "winner_team": "you have changed",
     "loser_owner_id": "9ee5e80e99",
     "loser_team": "J Bro",
@@ -1487,7 +1375,7 @@
     "playoffs": false,
     "winner_owner_id": "cace411149",
     "winner_team": "Not Me Not Hermione",
-    "loser_owner_id": "f7f8ddc451",
+    "loser_owner_id": "09440b71c0",
     "loser_team": "you have changed",
     "winner_points": 89.34,
     "loser_points": 89.08,
@@ -1547,7 +1435,7 @@
     "playoffs": true,
     "winner_owner_id": "da6f0ba0ab",
     "winner_team": "Liquid Hot Smegma",
-    "loser_owner_id": "f7f8ddc451",
+    "loser_owner_id": "09440b71c0",
     "loser_team": "you have changed",
     "winner_points": 83.8,
     "loser_points": 83.38,

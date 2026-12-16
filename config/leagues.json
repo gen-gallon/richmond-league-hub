@@ -1,4 +1,11 @@
 {
   "_help": "Old seasons Yahoo didn't link to the following year's league. Map each season to its Yahoo league id, e.g. \"2011\": \"123456\".",
-  "past_leagues": {}
+  "past_leagues": {
+    "2006": "173630",
+    "2007": "49072",
+    "2008": "24685",
+    "2009": "109958",
+    "2010": "60898",
+    "2011": "48508"
+  }
 }

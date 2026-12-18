@@ -130,7 +130,7 @@
    "nickname": "Jason",
    "account_id": null,
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_9_j.png",
-   "moves": 37,
+   "moves": 38,
    "trades": 0,
    "rank": 6,
    "playoff_seed": 6,
@@ -1634,12 +1634,12 @@
     {
      "team_key": "470.l.8049.t.1",
      "points": 24.58,
-     "projected": 146.47
+     "projected": 146.66
     },
     {
      "team_key": "470.l.8049.t.3",
      "points": 0.0,
-     "projected": 133.4
+     "projected": 133.64
     }
    ]
   },
@@ -1654,12 +1654,12 @@
     {
      "team_key": "470.l.8049.t.5",
      "points": 12.5,
-     "projected": 131.49
+     "projected": 131.74
     },
     {
      "team_key": "470.l.8049.t.9",
      "points": 2.8,
-     "projected": 132.39
+     "projected": 132.38
     }
    ]
   }
@@ -3167,6 +3167,37 @@
   }
  ],
  "transactions": [
+  {
+   "id": 332,
+   "type": "add/drop",
+   "status": "successful",
+   "timestamp": 1797616365,
+   "faab_bid": null,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "Raheim Sanders",
+     "position": "RB",
+     "nfl_team": "Cle",
+     "action": "add",
+     "source_type": "freeagents",
+     "source_team_key": null,
+     "destination_type": "team",
+     "destination_team_key": "470.l.8049.t.5"
+    },
+    {
+     "name": "Jordan Mason",
+     "position": "RB",
+     "nfl_team": "Min",
+     "action": "drop",
+     "source_type": "team",
+     "source_team_key": "470.l.8049.t.5",
+     "destination_type": "waivers",
+     "destination_team_key": null
+    }
+   ]
+  },
   {
    "id": 331,
    "type": "add/drop",

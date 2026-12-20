@@ -50,7 +50,7 @@
    "nickname": "gtb",
    "account_id": null,
    "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/b38f46e3afc242d509f786f22e91adcc9b156947ebe544c2d99f849f1e010d70.jpg",
-   "moves": 29,
+   "moves": 30,
    "trades": 0,
    "rank": 2,
    "playoff_seed": 2,
@@ -1633,13 +1633,13 @@
    "teams": [
     {
      "team_key": "470.l.8049.t.1",
-     "points": 52.78,
-     "projected": 147.72
+     "points": 79.48,
+     "projected": 147.96
     },
     {
      "team_key": "470.l.8049.t.3",
-     "points": 78.74,
-     "projected": 134.48
+     "points": 89.14,
+     "projected": 134.44
     }
    ]
   },
@@ -1653,13 +1653,13 @@
    "teams": [
     {
      "team_key": "470.l.8049.t.5",
-     "points": 40.8,
-     "projected": 132.73
+     "points": 121.14,
+     "projected": 133.47
     },
     {
      "team_key": "470.l.8049.t.9",
-     "points": 2.8,
-     "projected": 132.56
+     "points": 68.88,
+     "projected": 132.74
     }
    ]
   }
@@ -3167,6 +3167,37 @@
   }
  ],
  "transactions": [
+  {
+   "id": 335,
+   "type": "add/drop",
+   "status": "successful",
+   "timestamp": 1797787103,
+   "faab_bid": null,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "Texans",
+     "position": "DEF",
+     "nfl_team": "Hou",
+     "action": "add",
+     "source_type": "freeagents",
+     "source_team_key": null,
+     "destination_type": "team",
+     "destination_team_key": "470.l.8049.t.6"
+    },
+    {
+     "name": "Jaylen Wright",
+     "position": "RB",
+     "nfl_team": "Mia",
+     "action": "drop",
+     "source_type": "team",
+     "source_team_key": "470.l.8049.t.6",
+     "destination_type": "waivers",
+     "destination_team_key": null
+    }
+   ]
+  },
   {
    "id": 334,
    "type": "add/drop",

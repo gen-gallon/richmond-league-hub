@@ -1633,13 +1633,13 @@
    "teams": [
     {
      "team_key": "470.l.8049.t.1",
-     "points": 79.48,
-     "projected": 147.96
+     "points": 127.56,
+     "projected": 148.01
     },
     {
      "team_key": "470.l.8049.t.3",
-     "points": 89.14,
-     "projected": 134.44
+     "points": 137.88,
+     "projected": 134.84
     }
    ]
   },
@@ -1653,13 +1653,13 @@
    "teams": [
     {
      "team_key": "470.l.8049.t.5",
-     "points": 121.14,
+     "points": 153.74,
      "projected": 133.47
     },
     {
      "team_key": "470.l.8049.t.9",
-     "points": 68.88,
-     "projected": 132.74
+     "points": 71.3,
+     "projected": 132.82
     }
    ]
   }

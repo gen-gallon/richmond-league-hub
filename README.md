@@ -1,6 +1,6 @@
 # Richmond League Hub
 
-Private league history site for our fantasy football league. Fantasy data provided by Yahoo Fantasy.
+Private league history site for our fantasy football league, shown on the site as **Bro Lovers Hub**. Fantasy data provided by Yahoo Fantasy.
 
 Live site: https://gen-gallon.github.io/richmond-league-hub/
 
@@ -16,8 +16,7 @@ GitHub Actions (every 4h) ──> ingest/ (Python) ──> Yahoo Fantasy API (re
   It walks back through past seasons using Yahoo's `renew` links. Yahoo's links stop at 2012, so the older
   leagues (2006-2011) are listed by ID in `config/leagues.json` and pulled too. All 21 seasons, 2006-2026, are live.
 - Finished seasons are pulled once and cached in `site/data/seasons/`. Only the current season is refreshed.
-- **site/** is plain HTML/CSS/JS with no build step: This Season, All-Time, Head-to-Head, Records, and Past Seasons.
-  Head-to-Head cells are shaded by net wins (green = winning record, white = even, red = losing).
+- **site/** is plain HTML/CSS/JS with no build step. See [Site tabs](#site-tabs).
   Numbers use thousands separators. Colors are muted navy and burnt orange.
 - Privacy: only team names, manager nicknames and stats are stored. Manager emails and Yahoo GUIDs are never
   written or shown. Who-was-who is tracked in `config/owner_map.csv` (see below).
@@ -25,6 +24,25 @@ GitHub Actions (every 4h) ──> ingest/ (Python) ──> Yahoo Fantasy API (re
 - Attribution: the footer has "Fantasy data provided by Yahoo Fantasy" and Yahoo's official Yahoo Fantasy logo
   (`site/img/yahoo-fantasy.svg`, unmodified), as Yahoo's developer terms require. Keep both, and don't recolor,
   stretch or add effects to the logo. The site says it is unofficial and not affiliated with Yahoo.
+
+## Site tabs
+
+- **This Season:** standings, matchups by week, recent transactions.
+- **All-Time:** champions and the owner leaderboard (titles, record, playoff %, points per game, average finish).
+- **Head-to-Head:** a regular season grid and a playoff grid. Each row is the record of the person on the left,
+  shaded by net wins (green = ahead, white = even, red = behind). Consolation games are excluded.
+- **Records:** season records (including most moves and most trades) and single-game records.
+- **Past Seasons:** final standings, plus the top 30 auction prices (or draft picks in snake years), overall or by position.
+- **Playoff Odds & Simulator** and **Auction Value Return:** under construction.
+
+Things to know when changing them:
+
+- **Era filter** (All-Time, Head-to-Head, Records): snake 2006-11, auction before superflex 2012-19, superflex 2020 on.
+  Snake or auction comes from Yahoo's settings; the superflex year is `SUPERFLEX_SINCE` in `ingest/history.py`.
+  `history.json` holds all years at the top level, and every other mix of eras under `views`.
+- **Playoff %** counts the current season once the regular season is over and its playoff teams are set.
+- **Moves** are Yahoo's own count: player pickups, with or without a drop. Trades are counted separately.
+- Standings, leaderboard and draft tables sort by clicking a heading. Records tables have a fixed order.
 
 ## What Yahoo's API does and doesn't give us
 
@@ -34,8 +52,8 @@ GitHub Actions (every 4h) ──> ingest/ (Python) ──> Yahoo Fantasy API (re
   email itself is never stored.)
 - **Team ids aren't stable** across seasons, so they can't stand in for a person.
 - **No player projections.** Team projections, weekly lineups, player points and roster positions are available
-  back to 2006.
-- **League eras** (useful for future stats): snake draft 2006-11, auction 2012+, flex added 2018, superflex 2020,
+  back to 2006. Of these, only team projections are pulled today.
+- **League format changes:** snake draft 2006-11, auction 2012+, flex added 2018, superflex 2020,
   half PPR 2024. The 2006 league was named "Da Ruff Ridas".
 
 ## Setup (done Dec 15, 2026; kept for reference)

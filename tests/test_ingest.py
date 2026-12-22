@@ -3,7 +3,7 @@ from pathlib import Path
 
 from ingest import build, parse
 from ingest.client import parse_xml
-from ingest.history import apply_owner_map, build_history
+from ingest.history import apply_owner_map, build_history, build_history_with_eras, playoff_field_set
 
 FX = Path(__file__).parent / "fixtures"
 
@@ -110,7 +110,7 @@ def test_history_aggregates():
     alan = next(o for o in h["owners"] if o["name"] == "Alan")
     assert alan["titles"] == 1 and alan["playoffs"] == 1
     mike_id = next(o["owner_id"] for o in h["owners"] if o["name"] == "Mike")
-    assert h["h2h"][alan["owner_id"]][mike_id]["w"] == 12  # fixture week repeated 12 times
+    assert sum(g.get(alan["owner_id"], {}).get(mike_id, {}).get("w", 0) for g in h["h2h"].values()) == 12  # fixture week repeated 12 times
     assert h["records"]["high_scores"][0]["points"] == 132.4
 
 
@@ -193,3 +193,51 @@ def test_account_ids_link_seasons_and_split_hidden_managers():
     assert old[1]["owner_id"] == mid[1]["owner_id"] and old[1]["owner_name"] == "x"  # same account
     assert old[2]["owner_name"] == "Mickey"  # account of a confirmed person
     assert old[0]["owner_name"] == "Grant" and old[0]["owner_id"] != mid[0]["owner_id"]  # no proof they match
+
+
+def _season(year, auction, finished=True, week=16):
+    teams = [{"team_key": f"{year}.{i}", "team_id": i, "name": f"T{i}", "owner_id": f"o{i}", "owner_name": f"O{i}",
+              "rank": i, "playoff_seed": i, "wins": 3 - i, "losses": i - 1, "ties": 0, "points_for": 200.0 + i,
+              "points_against": 200.0, "moves": year - 2000 + i, "trades": i - 1} for i in (1, 2)]
+    return {"season": year, "is_finished": finished, "num_teams": 2, "current_week": week, "standings": teams,
+            "settings": {"num_playoff_teams": 1, "playoff_start_week": 15, "is_auction_draft": auction},
+            "matchups": [{"week": 1, "status": "postevent", "is_playoffs": False, "is_consolation": False,
+                          "teams": [{"team_key": f"{year}.1", "points": 110.0}, {"team_key": f"{year}.2", "points": 90.0}]}]}
+
+
+def test_playoff_pct_counts_current_season_once_field_is_set():
+    past, now = _season(2025, True), _season(2026, True, finished=False)
+    owners = {o["owner_id"]: o for o in build_history([past, now])["owners"]}
+    assert (owners["o1"]["playoffs"], owners["o1"]["playoff_seasons"], owners["o1"]["playoff_pct"]) == (2, 2, 1.0)
+    assert owners["o2"]["playoff_pct"] == 0
+    assert owners["o1"]["titles"] == 1                       # an unfinished season has no champion
+    assert owners["o1"]["ppg"] == 100.5                      # (201 + 201) points / 4 games
+    early = _season(2026, True, finished=False, week=10)
+    assert not playoff_field_set(early)
+    assert {o["playoff_seasons"] for o in build_history([past, early])["owners"]} == {1}
+    now["matchups"][0]["status"] = "midevent"
+    assert not playoff_field_set(now)
+
+
+def test_eras_and_views():
+    h = build_history_with_eras([_season(2011, False), _season(2012, True), _season(2019, True), _season(2020, True)])
+    assert [(e["id"], e["seasons"]) for e in h["eras"]] == [("snake", [2011]), ("auction", [2012, 2019]), ("superflex", [2020])]
+    assert set(h["views"]) == {"snake", "auction", "superflex", "snake+auction", "snake+superflex", "auction+superflex"}
+    assert [c["season"] for c in h["views"]["auction+superflex"]["champions"]] == [2020, 2019, 2012]
+    assert h["views"]["snake"]["h2h"]["regular"]["o1"]["o2"] == {"w": 1, "l": 0, "t": 0}
+    assert len(h["champions"]) == 4
+
+
+def test_most_moves_and_trades():
+    r = build_history([_season(2019, True), _season(2020, True)])["records"]
+    assert [(x["season"], x["moves"]) for x in r["most_moves_season"]] == [(2020, 22), (2020, 21), (2019, 21), (2019, 20)]
+    assert [(x["season"], x["trades"]) for x in r["most_trades_season"]] == [(2020, 1), (2019, 1)]   # zero-trade teams left out
+
+
+def test_h2h_splits_regular_season_and_playoffs():
+    s = _season(2020, True)
+    s["matchups"].append({**s["matchups"][0], "week": 16, "is_playoffs": True, "teams": [
+        {"team_key": "2020.1", "points": 80.0}, {"team_key": "2020.2", "points": 95.0}]})
+    h2h = build_history([s])["h2h"]
+    assert h2h["regular"]["o1"]["o2"] == {"w": 1, "l": 0, "t": 0}
+    assert h2h["playoffs"]["o1"]["o2"] == {"w": 0, "l": 1, "t": 0}

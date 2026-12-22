@@ -38,7 +38,7 @@
    "playoffs": 11,
    "last_places": 0,
    "playoff_wins": 8,
-   "playoff_losses": 15,
+   "playoff_losses": 16,
    "title_years": [
     2007,
     2014,
@@ -109,7 +109,7 @@
    "runner_ups": 5,
    "playoffs": 17,
    "last_places": 1,
-   "playoff_wins": 19,
+   "playoff_wins": 20,
    "playoff_losses": 18,
    "title_years": [
     2013,
@@ -179,7 +179,7 @@
    "playoffs": 18,
    "last_places": 0,
    "playoff_wins": 17,
-   "playoff_losses": 19,
+   "playoff_losses": 20,
    "title_years": [
     2006
    ],
@@ -242,7 +242,7 @@
    "runner_ups": 1,
    "playoffs": 3,
    "last_places": 6,
-   "playoff_wins": 2,
+   "playoff_wins": 3,
    "playoff_losses": 4,
    "title_years": [],
    "win_pct": 0.371,
@@ -446,7 +446,7 @@
    },
    "dd20efbe78": {
     "w": 21,
-    "l": 9,
+    "l": 10,
     "t": 0
    },
    "667b943763": {
@@ -493,7 +493,7 @@
    },
    "0147f61d7e": {
     "w": 19,
-    "l": 17,
+    "l": 18,
     "t": 0
    },
    "4be3421c20": {
@@ -700,7 +700,7 @@
     "t": 0
    },
    "3eda73c725": {
-    "w": 9,
+    "w": 10,
     "l": 21,
     "t": 0
    },
@@ -851,7 +851,7 @@
     "t": 0
    },
    "15b853bff9": {
-    "w": 17,
+    "w": 18,
     "l": 19,
     "t": 0
    },

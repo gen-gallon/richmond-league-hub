@@ -33,6 +33,8 @@ GitHub Actions (every 4h) ──> ingest/ (Python) ──> Yahoo Fantasy API (re
   shaded by net wins (green = ahead, white = even, red = behind). Consolation games are excluded.
 - **Records:** season records (including most moves and most trades) and single-game records.
 - **Past Seasons:** final standings, plus the top 30 auction prices (or draft picks in snake years), overall or by position.
+  Prices are hidden for 2012, 2014, 2015, 2018 and 2019. Those auctions were held offline (`draft_type` is `self`),
+  and the costs Yahoo returns aren't the real bids: team totals run from $157 to $301 against a $200 budget.
 - **Playoff Odds & Simulator** and **Auction Value Return:** under construction.
 
 Things to know when changing them:

@@ -299,6 +299,10 @@ function renderRecords() {
 const POSITIONS = { QB: "Quarterbacks", RB: "Running backs", WR: "Wide receivers", TE: "Tight ends", K: "Kickers", DEF: "Defenses" };
 const DRAFT_TOP = 30;
 
+// Offline auctions ("self") were entered into Yahoo afterward without the real prices, so don't show them.
+// Offline snake drafts are fine: their pick order was entered correctly.
+const pricesMissing = (season) => season.settings?.is_auction_draft && season.settings.draft_type === "self";
+
 // Auction years rank by price; snake years by pick order. Players listed at two positions count for both.
 function draftTable(season, pos) {
   const byKey = Object.fromEntries(season.standings.map((t) => [t.team_key, t]));
@@ -317,10 +321,10 @@ async function renderPastSeason(year) {
   const options = Object.entries(POSITIONS).map(([k, label]) => `<option value="${k}" ${k === state.draftPos ? "selected" : ""}>${label}</option>`).join("");
   $("#past").innerHTML = `<h2>${s.season}: ${esc(s.name)}</h2>${standingsTable("past", s, { final: s.is_finished })}
     <h2>${s.settings?.is_auction_draft ? "Top Auction Prices" : "Top Draft Picks"}</h2>
-    <div class="controls"><label for="draft-pos">Show top ${DRAFT_TOP}</label>
+    ${pricesMissing(s) ? `<p class="muted">This auction was held offline, and Yahoo does not have the real prices.</p>` : `<div class="controls"><label for="draft-pos">Show top ${DRAFT_TOP}</label>
       <select id="draft-pos"><option value="">Overall</option>${options}</select></div>
-    <div id="draft">${draftTable(s, state.draftPos)}</div>`;
-  $("#draft-pos").addEventListener("change", (e) => {
+    <div id="draft">${draftTable(s, state.draftPos)}</div>`}`;
+  $("#draft-pos")?.addEventListener("change", (e) => {
     state.draftPos = e.target.value;
     $("#draft").innerHTML = draftTable(s, state.draftPos);
   });

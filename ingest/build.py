@@ -22,7 +22,7 @@ from pathlib import Path
 
 from . import parse
 from .client import YahooClient
-from .history import MAP_COLUMNS, apply_owner_map, build_history
+from .history import MAP_COLUMNS, apply_owner_map, build_history_with_eras
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "site" / "data"
@@ -163,7 +163,7 @@ def write_outputs(seasons: list[dict], demo: bool = False) -> None:
         write_json(SEASONS / f"{s['season']}.json", s)
     seasons = sorted(seasons, key=lambda s: s["season"])
     current = seasons[-1]
-    write_json(DATA / "history.json", build_history(seasons))
+    write_json(DATA / "history.json", build_history_with_eras(seasons))
     write_json(DATA / "index.json", {
         "league_name": current["name"],
         "current_season": current["season"],

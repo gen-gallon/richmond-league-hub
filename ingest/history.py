@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from collections import defaultdict
+from itertools import combinations
 from typing import Any
 
 from .parse import HIDDEN_NAME, canonical_nickname, owner_id_for
@@ -74,6 +75,43 @@ def apply_owner_map(seasons: list[dict], person_for: dict[tuple[int, int], str])
     return out
 
 
+def playoff_field_set(s: dict) -> bool:
+    """True once a season's playoff teams are known, even if the playoffs aren't over."""
+    if s.get("is_finished"):
+        return True
+    start = (s.get("settings") or {}).get("playoff_start_week")
+    regular = [m for m in s.get("matchups", []) if not m["is_playoffs"]]
+    return bool(start and regular and (s.get("current_week") or 0) >= start
+                and all(m["status"] == "postevent" for m in regular))
+
+
+SUPERFLEX_SINCE = 2020
+ERAS = [("snake", "Snake draft"), ("auction", "Auction, pre-superflex"), ("superflex", "Superflex")]
+
+
+def era_for(s: dict) -> str:
+    if not (s.get("settings") or {}).get("is_auction_draft"):
+        return "snake"
+    return "superflex" if s["season"] >= SUPERFLEX_SINCE else "auction"
+
+
+def build_history_with_eras(seasons: list[dict]) -> dict[str, Any]:
+    """All-time history, plus "eras" and the same history for each partial mix of eras.
+
+    "views" is keyed by era ids joined with "+", in ERAS order (e.g. "auction+superflex").
+    """
+    by_era: dict[str, list[dict]] = defaultdict(list)
+    for s in sorted(seasons, key=lambda s: s["season"]):
+        by_era[era_for(s)].append(s)
+    present = [(i, label) for i, label in ERAS if by_era[i]]
+    ids = [i for i, _ in present]
+    views = {"+".join(mix): build_history([s for i in mix for s in by_era[i]])
+             for n in range(1, len(ids)) for mix in combinations(ids, n)}
+    return {**build_history(seasons),
+            "eras": [{"id": i, "label": label, "seasons": [s["season"] for s in by_era[i]]} for i, label in present],
+            "views": views}
+
+
 def build_history(seasons: list[dict], top_n: int = 10) -> dict[str, Any]:
     seasons = sorted(seasons, key=lambda s: s["season"])
     owners: dict[str, dict] = {}
@@ -83,13 +121,14 @@ def build_history(seasons: list[dict], top_n: int = 10) -> dict[str, Any]:
     for s in seasons:
         finished = s.get("is_finished", False)
         n_playoff = (s.get("settings") or {}).get("num_playoff_teams")
+        field_set = playoff_field_set(s)
         team_owner = {t["team_key"]: t for t in s["standings"]}
 
         for t in s["standings"]:
             o = owners.setdefault(t["owner_id"], {
                 "owner_id": t["owner_id"], "name": t["owner_name"], "seasons": 0,
                 "wins": 0, "losses": 0, "ties": 0, "points_for": 0.0, "points_against": 0.0,
-                "titles": 0, "runner_ups": 0, "playoffs": 0, "last_places": 0,
+                "titles": 0, "runner_ups": 0, "playoffs": 0, "playoff_seasons": 0,
                 "playoff_wins": 0, "playoff_losses": 0, "finishes": [], "title_years": [],
             })
             o["name"] = t["owner_name"]  # most recent name wins
@@ -106,9 +145,9 @@ def build_history(seasons: list[dict], top_n: int = 10) -> dict[str, Any]:
                     o["title_years"].append(s["season"])
                 elif t["rank"] == 2:
                     o["runner_ups"] += 1
-                if t["rank"] == s.get("num_teams"):
-                    o["last_places"] += 1
-                if n_playoff and t.get("playoff_seed") and t["playoff_seed"] <= n_playoff:
+            if field_set and n_playoff:
+                o["playoff_seasons"] += 1
+                if t.get("playoff_seed") and t["playoff_seed"] <= n_playoff:
                     o["playoffs"] += 1
             games_played = t["wins"] + t["losses"] + t["ties"]
             season_rows.append({
@@ -116,6 +155,7 @@ def build_history(seasons: list[dict], top_n: int = 10) -> dict[str, Any]:
                 "wins": t["wins"], "losses": t["losses"], "ties": t["ties"],
                 "points_for": t["points_for"], "rank": t["rank"] if finished else None,
                 "ppg": round(t["points_for"] / games_played, 2) if games_played else 0,
+                "moves": t.get("moves") or 0, "trades": t.get("trades") or 0,
             })
 
         if finished:
@@ -166,6 +206,8 @@ def build_history(seasons: list[dict], top_n: int = 10) -> dict[str, Any]:
     for o in owners.values():
         gp = o["wins"] + o["losses"] + o["ties"]
         o["win_pct"] = round((o["wins"] + 0.5 * o["ties"]) / gp, 3) if gp else 0
+        o["ppg"] = round(o["points_for"] / gp, 2) if gp else None
+        o["playoff_pct"] = round(o["playoffs"] / o["playoff_seasons"], 3) if o["playoff_seasons"] else None
         o["points_for"] = round(o["points_for"], 2)
         o["points_against"] = round(o["points_against"], 2)
         o["avg_finish"] = round(sum(o["finishes"]) / len(o["finishes"]), 2) if o["finishes"] else None
@@ -185,5 +227,8 @@ def build_history(seasons: list[dict], top_n: int = 10) -> dict[str, Any]:
             "closest": sorted(decided, key=lambda g: g["margin"])[:top_n],
             "best_seasons": sorted(season_rows, key=lambda r: (-r["wins"], -r["points_for"]))[:top_n],
             "most_points_season": sorted(season_rows, key=lambda r: -r["points_for"])[:top_n],
+            # Ties go to the most recent season.
+            "most_moves_season": sorted((r for r in season_rows if r["moves"]), key=lambda r: (-r["moves"], -r["season"]))[:top_n],
+            "most_trades_season": sorted((r for r in season_rows if r["trades"]), key=lambda r: (-r["trades"], -r["season"]))[:top_n],
         },
     }

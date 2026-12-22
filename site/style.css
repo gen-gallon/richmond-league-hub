@@ -29,7 +29,7 @@ h1 { margin: 4px 0 18px; font-size: clamp(26px, 5vw, 40px); letter-spacing: -.01
 }
 .tabs button[aria-selected="true"] { color: #fff; border-bottom-color: var(--accent-2-light); }
 .banner { background: var(--orange-soft); color: #7a3f14; text-align: center; padding: 8px 16px; font-size: 14px; font-weight: 600; }
-main { padding: 24px 16px 8px; }
+main.wrap { padding: 24px 16px 8px; }
 h2 { font-size: 20px; margin: 28px 0 10px; }
 h2:first-child { margin-top: 0; }
 .card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
@@ -53,10 +53,41 @@ tr:last-child td { border-bottom: 0; }
 .matchup .meta { font-size: 12px; color: var(--muted); margin-top: 4px; }
 .controls { display: flex; gap: 10px; align-items: center; margin: 0 0 12px; flex-wrap: wrap; }
 select { font: inherit; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--paper); }
-.champs { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
-.champ { padding: 12px 14px; border-left: 4px solid var(--accent-2); }
-.champ .yr { font-weight: 800; font-size: 18px; }
+.champs { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(155px, 1fr)); }
+.champ { padding: 6px 10px; border-left: 3px solid var(--accent-2); font-size: 13px; line-height: 1.35; }
+.champ div { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.champ .yr { font-weight: 800; font-size: 14px; }
+.champ .yr span { color: var(--orange-ink); }
+.champ .owner { font-size: 12px; }
+.champ .won { display: flex; gap: 5px; }
+.champ .won > span { flex: none; }
+.eras { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 0 0 6px; }
+.eras button {
+  font: inherit; font-size: 14px; font-weight: 600; padding: 6px 12px; border-radius: 99px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--paper); color: var(--ink);
+}
+.eras button small { font-weight: 400; color: var(--muted); }
+.eras button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.eras button[aria-pressed="true"] small { color: #d9e2ea; }
+.era-note { margin: 0 0 20px; font-size: 13px; }
+th button.sort {
+  all: unset; cursor: pointer; white-space: nowrap;
+}
+th button.sort:hover { color: var(--ink); }
+button:focus-visible, th button.sort:focus-visible, .h2h td:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
+th[aria-sort] { color: var(--accent); }
+.standings th, .standings td { padding-top: 5px; padding-bottom: 5px; }
+.standings .teamline { width: 100%; max-width: 0; }
+.standings .teamline > div { display: flex; gap: 8px; align-items: baseline; }
+.standings .teamline .team { overflow: hidden; text-overflow: ellipsis; }
+.standings .teamline .owner { flex: none; }
+.short { display: none; }
+.section { margin-top: 34px; padding-bottom: 4px; border-bottom: 2px solid var(--accent-2); }
+h3 { font-size: 16px; margin: 20px 0 8px; }
 .h2h td { text-align: center; font-size: 13px; }
+.h2h td.heat { cursor: pointer; }
+.h2h tbody tr:hover th { color: var(--ink); }
+.h2h-say { min-height: 1.45em; margin: 0 0 8px; font-weight: 600; }
 .h2h td.self { background: #eeeae3; }
 .h2h td.heat { color: var(--ink); font-weight: 600; }
 .heat-key i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin: 0 4px 0 8px; vertical-align: -1px; border: 1px solid var(--line); }
@@ -73,5 +104,12 @@ select { font: inherit; padding: 6px 10px; border-radius: 8px; border: 1px solid
 @media (max-width: 600px) {
   body { font-size: 14px; }
   th, td { padding: 8px 7px; }
-  main { padding-top: 18px; }
+  main.wrap { padding-top: 18px; }
+  .standings th, .standings td { padding-left: 4px; padding-right: 4px; font-size: 13px; }
+  .standings th { font-size: 11px; letter-spacing: .02em; }
+  .standings th:first-child, .standings td:first-child { padding-left: 8px; }
+  .standings th:last-child, .standings td:last-child { padding-right: 8px; }
+  .standings .teamline > div { gap: 5px; }
+  .standings .teamline .owner { font-size: 12px; }
+  .full { display: none; } .short { display: inline; }
 }

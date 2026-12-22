@@ -115,7 +115,7 @@ def build_history_with_eras(seasons: list[dict]) -> dict[str, Any]:
 def build_history(seasons: list[dict], top_n: int = 10) -> dict[str, Any]:
     seasons = sorted(seasons, key=lambda s: s["season"])
     owners: dict[str, dict] = {}
-    h2h: dict[str, dict[str, dict[str, int]]] = defaultdict(lambda: defaultdict(lambda: {"w": 0, "l": 0, "t": 0}))
+    h2h = {k: defaultdict(lambda: defaultdict(lambda: {"w": 0, "l": 0, "t": 0})) for k in ("regular", "playoffs")}
     champions, weekly_scores, games, season_rows = [], [], [], []
 
     for s in seasons:
@@ -188,8 +188,9 @@ def build_history(seasons: list[dict], top_n: int = 10) -> dict[str, Any]:
             else:
                 res_a = "t"
             res_b = {"w": "l", "l": "w", "t": "t"}[res_a]
-            h2h[oa][ob][res_a] += 1
-            h2h[ob][oa][res_b] += 1
+            grid = h2h["playoffs" if m["is_playoffs"] else "regular"]
+            grid[oa][ob][res_a] += 1
+            grid[ob][oa][res_b] += 1
             if m["is_playoffs"] and res_a != "t":
                 winner, loser = (oa, ob) if res_a == "w" else (ob, oa)
                 owners[winner]["playoff_wins"] += 1
@@ -219,7 +220,7 @@ def build_history(seasons: list[dict], top_n: int = 10) -> dict[str, Any]:
     return {
         "owners": sorted(owners.values(), key=lambda o: (-o["titles"], -o["win_pct"])),
         "champions": sorted(champions, key=lambda c: -c["season"]),
-        "h2h": {a: dict(v) for a, v in h2h.items()},
+        "h2h": {k: {a: dict(v) for a, v in grid.items()} for k, grid in h2h.items()},
         "records": {
             "high_scores": sorted(scored, key=lambda w: -w["points"])[:top_n],
             "low_scores": sorted(scored, key=lambda w: w["points"])[:top_n],

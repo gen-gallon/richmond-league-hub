@@ -110,7 +110,7 @@ def test_history_aggregates():
     alan = next(o for o in h["owners"] if o["name"] == "Alan")
     assert alan["titles"] == 1 and alan["playoffs"] == 1
     mike_id = next(o["owner_id"] for o in h["owners"] if o["name"] == "Mike")
-    assert h["h2h"][alan["owner_id"]][mike_id]["w"] == 12  # fixture week repeated 12 times
+    assert sum(g.get(alan["owner_id"], {}).get(mike_id, {}).get("w", 0) for g in h["h2h"].values()) == 12  # fixture week repeated 12 times
     assert h["records"]["high_scores"][0]["points"] == 132.4
 
 
@@ -224,7 +224,7 @@ def test_eras_and_views():
     assert [(e["id"], e["seasons"]) for e in h["eras"]] == [("snake", [2011]), ("auction", [2012, 2019]), ("superflex", [2020])]
     assert set(h["views"]) == {"snake", "auction", "superflex", "snake+auction", "snake+superflex", "auction+superflex"}
     assert [c["season"] for c in h["views"]["auction+superflex"]["champions"]] == [2020, 2019, 2012]
-    assert h["views"]["snake"]["h2h"]["o1"]["o2"] == {"w": 1, "l": 0, "t": 0}
+    assert h["views"]["snake"]["h2h"]["regular"]["o1"]["o2"] == {"w": 1, "l": 0, "t": 0}
     assert len(h["champions"]) == 4
 
 
@@ -232,3 +232,12 @@ def test_most_moves_and_trades():
     r = build_history([_season(2019, True), _season(2020, True)])["records"]
     assert [(x["season"], x["moves"]) for x in r["most_moves_season"]] == [(2020, 22), (2020, 21), (2019, 21), (2019, 20)]
     assert [(x["season"], x["trades"]) for x in r["most_trades_season"]] == [(2020, 1), (2019, 1)]   # zero-trade teams left out
+
+
+def test_h2h_splits_regular_season_and_playoffs():
+    s = _season(2020, True)
+    s["matchups"].append({**s["matchups"][0], "week": 16, "is_playoffs": True, "teams": [
+        {"team_key": "2020.1", "points": 80.0}, {"team_key": "2020.2", "points": 95.0}]})
+    h2h = build_history([s])["h2h"]
+    assert h2h["regular"]["o1"]["o2"] == {"w": 1, "l": 0, "t": 0}
+    assert h2h["playoffs"]["o1"]["o2"] == {"w": 0, "l": 1, "t": 0}

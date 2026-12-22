@@ -16,7 +16,7 @@ async function getJSON(path) {
   return cache[path];
 }
 
-const state = { index: null, history: null, owners: {}, eras: new Set(), sort: {}, h2hOwner: null };
+const state = { index: null, history: null, owners: {}, eras: new Set(), sort: {} };
 const ownerName = (id) => state.owners[id]?.name ?? "Unknown";
 
 // A cell is HTML, or [HTML, sort value] when the text itself doesn't sort properly.
@@ -57,6 +57,13 @@ function tableInner(id) {
 function table(id, headers, rows, cls = "") {
   tables[id] = { headers, rows };
   return `<div class="card scroll"><table id="t-${id}" class="${cls}">${tableInner(id)}</table></div>`;
+}
+
+// Table with a fixed order, for top-10 lists.
+function plainTable(headers, rows) {
+  const cls = (i) => (headers[i].num ? "num" : "");
+  return `<div class="card scroll"><table><thead><tr>${headers.map((h, i) => `<th class="${cls(i)}">${esc(h.label)}</th>`).join("")}</tr></thead>` +
+    `<tbody>${rows.map((r) => `<tr>${r.map((c, i) => `<td class="${cls(i)}">${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
 }
 
 document.addEventListener("click", (e) => {
@@ -218,28 +225,11 @@ const plural = (n, word) => `${n} ${word}${n === 1 ? "" : word === "loss" ? "es"
 const h2hSentence = (a, b, r) =>
   `${ownerName(a)} against ${ownerName(b)}: ${plural(r.w, "win")}, ${plural(r.l, "loss")}${r.t ? `, ${plural(r.t, "tie")}` : ""}`;
 
-function h2hOwnerTable(h, ids, me) {
-  const rows = ids.filter((b) => h.h2h[me]?.[b]).map((b) => [b, h.h2h[me][b]])
-    .sort(([, x], [, y]) => winPct(y.w, y.l, y.t) - winPct(x.w, x.l, x.t));
-  const ties = rows.some(([, r]) => r.t);
-  const sum = rows.reduce((s, [, r]) => ({ w: s.w + r.w, l: s.l + r.l, t: s.t + r.t }), { w: 0, l: 0, t: 0 });
-  const pct = (r) => { const p = winPct(r.w, r.l, r.t); return p == null ? "–" : `${fmt(p * 100, 0)}%`; };
-  return `<p><b>${esc(ownerName(me))}</b> overall: ${plural(sum.w, "win")}, ${plural(sum.l, "loss")}${sum.t ? `, ${plural(sum.t, "tie")}` : ""} (${pct(sum)})</p>` +
-    table(ties ? "h2h-ties" : "h2h",
-      [{ label: "Opponent" }, { label: "Wins", num: true }, { label: "Losses", num: true }, ...(ties ? [{ label: "Ties", num: true }] : []),
-       { label: "Win %", num: true, initial: "desc" }, { label: "Games", num: true }],
-      rows.map(([b, r]) => [[`<span class="muted">vs.</span> <span class="team">${esc(ownerName(b))}</span>`, ownerName(b)], r.w, r.l,
-        ...(ties ? [r.t] : []), [pct(r), winPct(r.w, r.l, r.t)], r.w + r.l + r.t]));
-}
-
-function renderH2H() {
-  const h = eraView();
-  const ids = h.owners.map((o) => o.owner_id).sort((a, b) => ownerName(a).localeCompare(ownerName(b)));
-  const me = ids.includes(state.h2hOwner) ? state.h2hOwner : ids[0];
+function h2hGrid(ids, h2h) {
   // Shade each cell by net wins (W − L): white = even, greener = better record, redder = worse.
   let maxNet = 1;
   for (const a of ids) for (const b of ids) {
-    const r = a !== b && h.h2h[a]?.[b];
+    const r = a !== b && h2h[a]?.[b];
     if (r) maxNet = Math.max(maxNet, Math.abs(r.w - r.l));
   }
   const GREEN = [76, 160, 96], RED = [205, 82, 72];
@@ -247,64 +237,62 @@ function renderH2H() {
     const c = t >= 0 ? GREEN : RED, k = Math.abs(t);
     return `rgb(${c.map((v) => Math.round(255 + (v - 255) * k)).join(",")})`;
   };
-  const heat = (net) => `background:${shade(Math.max(-1, Math.min(1, net / maxNet)))}`;
   const head = `<th class="rowh">Record of ↓ vs. →</th>` + ids.map((id) => `<th>${esc(ownerName(id))}</th>`).join("");
   const rows = ids.map((a) => `<tr><th class="rowh">${esc(ownerName(a))}<span class="full">’s record</span></th>` + ids.map((b) => {
     if (a === b) return `<td class="self"></td>`;
-    const r = h.h2h[a]?.[b];
+    const r = h2h[a]?.[b];
     if (!r) return `<td class="muted">–</td>`;
     const say = esc(h2hSentence(a, b, r));
-    return `<td class="heat" tabindex="0" style="${heat(r.w - r.l)}" title="${say}" data-say="${say}">${rec(r.w, r.l, r.t)}</td>`;
+    return `<td class="heat" tabindex="0" style="background:${shade((r.w - r.l) / maxNet)}" title="${say}" data-say="${say}">${rec(r.w, r.l, r.t)}</td>`;
   }).join("") + "</tr>").join("");
-  const hint = "Tap any box to see it spelled out here.";
-  $("#tab-h2h").innerHTML = `${eraBar()}<h2>One Owner vs. Everyone</h2>
-    <div class="controls"><label for="h2h-owner">Owner</label>
-      <select id="h2h-owner">${ids.map((id) => `<option value="${esc(id)}" ${id === me ? "selected" : ""}>${esc(ownerName(id))}</option>`).join("")}</select></div>
-    <div id="h2h-list">${h2hOwnerTable(h, ids, me)}</div>
-    <h2>Everyone vs. Everyone</h2>
+  return `<div class="h2h-block"><p class="h2h-say" aria-live="polite">Tap any box to see it spelled out here.</p>
+    <div class="card scroll"><table class="h2h"><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div></div>`;
+}
+
+function renderH2H() {
+  const h = eraView();
+  const ids = h.owners.map((o) => o.owner_id).sort((a, b) => ownerName(a).localeCompare(ownerName(b)));
+  $("#tab-h2h").innerHTML = `${eraBar()}
     <p class="muted">Each row is the record of the person on the left: their wins first, then their losses.<br>
       <span class="heat-key"><i style="background:rgb(76,160,96)"></i>person on the left is ahead <i style="background:#fff"></i>even <i style="background:rgb(205,82,72)"></i>person on the left is behind</span></p>
-    <p class="h2h-say" aria-live="polite">${hint}</p>
-    <div class="card scroll"><table class="h2h"><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div>
-    <p class="muted">Both tables include playoffs and exclude consolation games.</p>`;
-  $("#h2h-owner").addEventListener("change", (e) => {
-    state.h2hOwner = e.target.value;
-    $("#h2h-list").innerHTML = h2hOwnerTable(h, ids, state.h2hOwner);
-  });
-  const say = (e) => { const c = e.target.closest("td.heat"); if (c) $(".h2h-say").textContent = c.dataset.say; };
-  const grid = $("#tab-h2h table.h2h");
-  grid.addEventListener("click", say);
-  grid.addEventListener("focusin", say);
+    <h2>Regular Season</h2>${h2hGrid(ids, h.h2h.regular)}
+    <h2>Playoffs</h2>${h2hGrid(ids, h.h2h.playoffs)}
+    <p class="muted">Consolation games are excluded. A dash means no games in the selected years.</p>`;
+  const say = (e) => {
+    const c = e.target.closest("td.heat");
+    if (c) c.closest(".h2h-block").querySelector(".h2h-say").textContent = c.dataset.say;
+  };
+  document.querySelectorAll("#tab-h2h .h2h-block").forEach((g) => { g.addEventListener("click", say); g.addEventListener("focusin", say); });
 }
 
 // ---------------------------------------------------------------- Records
 function renderRecords() {
   const r = eraView().records;
-  const when = (w) => [`${w.season} Wk ${w.week}${w.playoffs ? ` <span class="pill">PO</span>` : ""}`, w.season * 100 + w.week];
-  const owner = (id) => textCell(ownerName(id));
-  const scoreTable = (id, dir, rows) => table(id, [{ label: "Owner" }, { label: "Team" }, { label: "When" }, { label: "Pts", num: true, initial: dir }],
-    rows.map((x) => [owner(x.owner_id), textCell(x.team), when(x), [`<b>${fmt(x.points)}</b>`, x.points]]));
-  const gameTable = (id, dir, rows) => table(id, [{ label: "Winner" }, { label: "Loser" }, { label: "When" }, { label: "Score", num: true }, { label: "Margin", num: true, initial: dir }],
-    rows.map((g) => [owner(g.winner_owner_id), owner(g.loser_owner_id), when(g), [`${fmt(g.winner_points)}–${fmt(g.loser_points)}`, g.winner_points], [`<b>${fmt(g.margin)}</b>`, g.margin]]));
-  const seasonCells = (x) => [owner(x.owner_id), textCell(x.team), x.season];
+  const when = (w) => `${w.season} Wk ${w.week}${w.playoffs ? ` <span class="pill">Playoff</span>` : ""}`;
+  const owner = (id) => esc(ownerName(id));
+  const scoreTable = (rows) => plainTable([{ label: "Owner" }, { label: "Team" }, { label: "When" }, { label: "Pts", num: true }],
+    rows.map((x) => [owner(x.owner_id), esc(x.team), when(x), `<b>${fmt(x.points)}</b>`]));
+  const gameTable = (rows) => plainTable([{ label: "Winner" }, { label: "Loser" }, { label: "When" }, { label: "Score", num: true }, { label: "Margin", num: true }],
+    rows.map((g) => [owner(g.winner_owner_id), owner(g.loser_owner_id), when(g), `${fmt(g.winner_points)}–${fmt(g.loser_points)}`, `<b>${fmt(g.margin)}</b>`]));
   const seasonHead = [{ label: "Owner" }, { label: "Team" }, { label: "Season" }];
-  const seasonTable = (id, by, rows) => table(id, [...seasonHead, { label: "W-L", num: true, initial: by === "W-L" ? "desc" : null }, { label: "PF", num: true, initial: by === "PF" ? "desc" : null }, { label: "PPG", num: true }],
-    rows.map((x) => [...seasonCells(x), recCell(x.wins, x.losses, x.ties), [fmt(x.points_for), x.points_for], [fmt(x.ppg), x.ppg]]));
-  const countTable = (id, label, key, rows) => rows.length ? table(id, [...seasonHead, { label, num: true, initial: "desc" }],
-    rows.map((x) => [...seasonCells(x), [`<b>${x[key]}</b>`, x[key]]])) : `<p class="muted">None in these seasons.</p>`;
+  const seasonCells = (x) => [owner(x.owner_id), esc(x.team), x.season];
+  const seasonTable = (rows) => plainTable([...seasonHead, { label: "W-L", num: true }, { label: "PF", num: true }, { label: "PPG", num: true }],
+    rows.map((x) => [...seasonCells(x), rec(x.wins, x.losses, x.ties), fmt(x.points_for), fmt(x.ppg)]));
+  const countTable = (label, key, rows) => rows.length ? plainTable([...seasonHead, { label, num: true }],
+    rows.map((x) => [...seasonCells(x), `<b>${x[key]}</b>`])) : `<p class="muted">None in these seasons.</p>`;
   $("#tab-records").innerHTML = `${eraBar()}
     <h2 class="section">Season Records</h2>
-    <h3>Best Regular Seasons</h3>${seasonTable("best-seasons", "W-L", r.best_seasons)}
-    <h3>Most Points in a Season</h3>${seasonTable("most-points", "PF", r.most_points_season)}
-    <h3>Most Moves in a Season</h3>${countTable("most-moves", "Moves", "moves", r.most_moves_season)}
+    <h3>Best Regular Seasons</h3>${seasonTable(r.best_seasons)}
+    <h3>Most Points in a Season</h3>${seasonTable(r.most_points_season)}
+    <h3>Most Moves in a Season</h3>${countTable("Moves", "moves", r.most_moves_season)}
     <p class="muted">As counted by Yahoo: each player pickup, with or without a drop. Trades are separate.</p>
-    <h3>Most Trades in a Season</h3>${countTable("most-trades", "Trades", "trades", r.most_trades_season)}
+    <h3>Most Trades in a Season</h3>${countTable("Trades", "trades", r.most_trades_season)}
     <p class="muted">Top 10 shown. Ties go to the most recent season.</p>
     <h2 class="section">Single-Game Records</h2>
-    <h3>Highest Single-Week Scores</h3>${scoreTable("high-scores", "desc", r.high_scores)}
-    <h3>Lowest Single-Week Scores</h3>${scoreTable("low-scores", "asc", r.low_scores)}
-    <h3>Biggest Blowouts</h3>${gameTable("blowouts", "desc", r.blowouts)}
-    <h3>Closest Games</h3>${gameTable("closest", "asc", r.closest)}`;
+    <h3>Highest Single-Week Scores</h3>${scoreTable(r.high_scores)}
+    <h3>Lowest Single-Week Scores</h3>${scoreTable(r.low_scores)}
+    <h3>Biggest Blowouts</h3>${gameTable(r.blowouts)}
+    <h3>Closest Games</h3>${gameTable(r.closest)}`;
 }
 
 // ---------------------------------------------------------------- Past seasons
@@ -318,7 +306,7 @@ async function renderPastSeason(year) {
     draft.map((d, i) => [auction ? i + 1 : d.pick, textCell(d.name ?? d.player_key), textCell(d.position ?? ""), textCell(byKey[d.team_key]?.name ?? ""),
       auction ? [`$${d.cost ?? "?"}`, d.cost] : d.round])
   ) : `<p class="muted">No draft data.</p>`;
-  $("#past").innerHTML = `<h2>${s.season}: ${esc(s.name)}</h2>${standingsTable("past", s, { final: s.is_finished })}
+  $("#past").innerHTML = `<h2>${s.season}: ${esc(s.name)}</h2>${standingsTable(s, { final: s.is_finished })}
     <h2>${auction ? "Top Auction Prices" : "Draft (first 25 picks)"}</h2>${draftTable}`;
 }
 

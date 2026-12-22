@@ -16,7 +16,7 @@ async function getJSON(path) {
   return cache[path];
 }
 
-const state = { index: null, history: null, owners: {}, eras: new Set(), sort: {} };
+const state = { index: null, history: null, owners: {}, eras: new Set(), sort: {}, draftPos: "" };
 const ownerName = (id) => state.owners[id]?.name ?? "Unknown";
 
 // A cell is HTML, or [HTML, sort value] when the text itself doesn't sort properly.
@@ -296,18 +296,34 @@ function renderRecords() {
 }
 
 // ---------------------------------------------------------------- Past seasons
-async function renderPastSeason(year) {
-  const s = await getJSON(`data/seasons/${year}.json`);
-  const byKey = Object.fromEntries(s.standings.map((t) => [t.team_key, t]));
-  const auction = s.settings?.is_auction_draft;
-  const draft = [...s.draft].sort((a, b) => auction ? (b.cost ?? 0) - (a.cost ?? 0) : a.pick - b.pick).slice(0, 25);
-  const draftTable = draft.length ? table(auction ? "auction" : "snake",
+const POSITIONS = { QB: "Quarterbacks", RB: "Running backs", WR: "Wide receivers", TE: "Tight ends", K: "Kickers", DEF: "Defenses" };
+const DRAFT_TOP = 30;
+
+// Auction years rank by price; snake years by pick order. Players listed at two positions count for both.
+function draftTable(season, pos) {
+  const byKey = Object.fromEntries(season.standings.map((t) => [t.team_key, t]));
+  const auction = season.settings?.is_auction_draft;
+  const draft = season.draft.filter((d) => !pos || (d.position ?? "").split(",").includes(pos))
+    .sort((a, b) => (auction && (b.cost ?? 0) - (a.cost ?? 0)) || a.pick - b.pick).slice(0, DRAFT_TOP);
+  if (!draft.length) return `<p class="muted">No draft data.</p>`;
+  return table(auction ? "auction" : "snake",
     [{ label: auction ? "#" : "Pick", initial: "asc" }, { label: "Player" }, { label: "Pos" }, { label: "Team" }, { label: auction ? "Cost" : "Rd", num: true, asc: !auction }],
     draft.map((d, i) => [auction ? i + 1 : d.pick, textCell(d.name ?? d.player_key), textCell(d.position ?? ""), textCell(byKey[d.team_key]?.name ?? ""),
-      auction ? [`$${d.cost ?? "?"}`, d.cost] : d.round])
-  ) : `<p class="muted">No draft data.</p>`;
-  $("#past").innerHTML = `<h2>${s.season}: ${esc(s.name)}</h2>${standingsTable(s, { final: s.is_finished })}
-    <h2>${auction ? "Top Auction Prices" : "Draft (first 25 picks)"}</h2>${draftTable}`;
+      auction ? [`$${d.cost ?? "?"}`, d.cost] : d.round]));
+}
+
+async function renderPastSeason(year) {
+  const s = await getJSON(`data/seasons/${year}.json`);
+  const options = Object.entries(POSITIONS).map(([k, label]) => `<option value="${k}" ${k === state.draftPos ? "selected" : ""}>${label}</option>`).join("");
+  $("#past").innerHTML = `<h2>${s.season}: ${esc(s.name)}</h2>${standingsTable("past", s, { final: s.is_finished })}
+    <h2>${s.settings?.is_auction_draft ? "Top Auction Prices" : "Top Draft Picks"}</h2>
+    <div class="controls"><label for="draft-pos">Show top ${DRAFT_TOP}</label>
+      <select id="draft-pos"><option value="">Overall</option>${options}</select></div>
+    <div id="draft">${draftTable(s, state.draftPos)}</div>`;
+  $("#draft-pos").addEventListener("change", (e) => {
+    state.draftPos = e.target.value;
+    $("#draft").innerHTML = draftTable(s, state.draftPos);
+  });
 }
 
 function renderSeasons() {
@@ -318,8 +334,14 @@ function renderSeasons() {
   renderPastSeason(years[0]);
 }
 
+// ---------------------------------------------------------------- Under construction
+const underConstruction = (tab, title) => () => {
+  $(`#tab-${tab}`).innerHTML = `<h2>${esc(title)}</h2><div class="card construction">🚧 Under construction</div>`;
+};
+
 // ---------------------------------------------------------------- Boot
-const renderers = { season: renderSeason, history: renderHistory, h2h: renderH2H, records: renderRecords, seasons: renderSeasons };
+const renderers = { season: renderSeason, history: renderHistory, h2h: renderH2H, records: renderRecords, seasons: renderSeasons,
+  odds: underConstruction("odds", "Playoff Odds & Simulator"), auction: underConstruction("auction", "Auction Value Return") };
 const rendered = new Set();
 
 function show(tab) {

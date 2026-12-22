@@ -97,6 +97,7 @@ h3 { font-size: 16px; margin: 20px 0 8px; }
 /* Official Yahoo Fantasy logo, unmodified; the frame only trims the file's built-in whitespace. */
 .yf-logo { display: inline-block; width: 164px; height: 28px; overflow: hidden; background: #fff; border-radius: 4px; margin-bottom: 6px; }
 .yf-logo img { display: block; margin: -114px 0 0 -46px; }
+.construction { padding: 40px 16px; text-align: center; font-size: 18px; font-weight: 600; color: var(--muted); }
 .error { color: var(--loss); }
 .tx { padding: 10px 14px; border-bottom: 1px solid var(--line); }
 .tx:last-child { border-bottom: 0; }

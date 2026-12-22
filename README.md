@@ -13,18 +13,32 @@ GitHub Actions (every 4h) ──> ingest/ (Python) ──> Yahoo Fantasy API (re
 ```
 
 - **ingest/** pulls league metadata, settings, standings, weekly scoreboards, draft results and transactions.
-  It walks back through past seasons using Yahoo's `renew` links, so all 20 seasons come from one league ID.
+  It walks back through past seasons using Yahoo's `renew` links. Yahoo's links stop at 2012, so the older
+  leagues (2006-2011) are listed by ID in `config/leagues.json` and pulled too. All 21 seasons, 2006-2026, are live.
 - Finished seasons are pulled once and cached in `site/data/seasons/`. Only the current season is refreshed.
 - **site/** is plain HTML/CSS/JS with no build step: This Season, All-Time, Head-to-Head, Records, and Past Seasons.
+  Head-to-Head cells are shaded by net wins (green = winning record, white = even, red = losing).
+  Numbers use thousands separators. Colors are muted navy and burnt orange.
 - Privacy: only team names, manager nicknames and stats are stored. Manager emails and Yahoo GUIDs are never
-  written. Yahoo hides GUIDs, so owners are matched across seasons by a keyed hash of their email (keyed with
-  the `YAHOO_CLIENT_SECRET` secret, or `OWNER_ID_SALT` if set), falling back to their nickname; the email is
-  dropped as soon as it is hashed. Who-was-who is tracked in `config/owner_map.csv`.
+  written or shown. Who-was-who is tracked in `config/owner_map.csv` (see below).
   The page has `noindex` so search engines skip it.
+- Attribution: the footer has "Fantasy data provided by Yahoo Fantasy" and Yahoo's official Yahoo Fantasy logo
+  (`site/img/yahoo-fantasy.svg`, unmodified), as Yahoo's developer terms require. Keep both, and don't recolor,
+  stretch or add effects to the logo. The site says it is unofficial and not affiliated with Yahoo.
 
-Until Yahoo credentials are added, the site shows clearly labelled **demo data** (`python -m ingest.demo`).
+## What Yahoo's API does and doesn't give us
 
-## Setup (one time, after Yahoo approves API access)
+- **No way to identify people across seasons.** Yahoo masks every manager's GUID as `--hidden--` and returns no
+  emails, and private profiles show the nickname `-- hidden --`. So owners are matched by nickname plus the
+  hand-filled `config/owner_map.csv`. (The code would use a keyed hash of an email if Yahoo ever sent one; the
+  email itself is never stored.)
+- **Team ids aren't stable** across seasons, so they can't stand in for a person.
+- **No player projections.** Team projections, weekly lineups, player points and roster positions are available
+  back to 2006.
+- **League eras** (useful for future stats): snake draft 2006-11, auction 2012+, flex added 2018, superflex 2020,
+  half PPR 2024. The 2006 league was named "Da Ruff Ridas".
+
+## Setup (done Dec 15, 2026; kept for reference)
 
 1. **Turn on Pages:** repo Settings → Pages → Source: **GitHub Actions**.
 2. **Get a refresh token** on your own computer:
@@ -37,6 +51,7 @@ Until Yahoo credentials are added, the site shows clearly labelled **demo data**
    If Yahoo's app settings require a real redirect URI instead of `oob`, enter that same URI when the script asks.
 3. **Add repo secrets** (Settings → Secrets and variables → Actions → *Secrets*):
    `YAHOO_CLIENT_ID`, `YAHOO_CLIENT_SECRET`, `YAHOO_REFRESH_TOKEN` (and `YAHOO_REDIRECT_URI` if not `oob`).
+   This league uses `YAHOO_REDIRECT_URI=https://localhost:8080`.
 4. **Optional variable** (same page → *Variables*): `YAHOO_LEAGUE_ID` (defaults to `8049`).
 5. **Run it:** Actions → *Refresh league data and deploy* → Run workflow. The first run backfills every season
    (a few hundred API calls, several minutes). Later runs take well under a minute.
@@ -47,8 +62,12 @@ Until Yahoo credentials are added, the site shows clearly labelled **demo data**
 **person** column. To fix a row, edit the file on GitHub (pencil icon) and type the person's name in its
 **person** column, then commit. The next run applies it.
 
+All 210 team-seasons (2006-2026) have been confirmed by hand as of Dec 15, 2026. A new season's rows start
+unconfirmed; if a nickname is unchanged it carries over automatically, otherwise fill in **person**.
+
 - **matched_by** says how the site decided: `you` (typed in the person column), `account` (same Yahoo
   account), `nickname` (same Yahoo nickname), or `unmatched` (a hidden profile with nothing to go on).
+- Adding an older season: put its league ID in `config/leagues.json` under `past_leagues`.
 - A name typed in one row also applies to other seasons with the same Yahoo account or the same nickname.
 - Rows nobody has confirmed are shown under that season's Yahoo nickname, and hidden profiles as
   "Hidden manager (year)".
@@ -64,10 +83,10 @@ python -m http.server -d site 8000     # http://localhost:8000
 
 With credentials in your environment, `python -m ingest.build` pulls real data (`--full` re-pulls everything).
 
-## Known unknowns (verify on first real run)
+## Things to keep an eye on
 
 - **Final rank = playoff finish.** Champions come from Yahoo's final standings rank once a season is finished.
-- **How far back history goes.** If Yahoo stops returning a very old season, the walk stops there and the
-  site shows what it has; the log says where it stopped.
+- **Refresh token rotation.** Yahoo has kept the same refresh token so far. If it issues a new one, the job logs
+  a warning and the `YAHOO_REFRESH_TOKEN` secret needs updating.
 - **Scheduled runs pause after 60 days without repo activity** (a GitHub rule for public repos). In the
   offseason, re-enable from the Actions tab or push any commit.

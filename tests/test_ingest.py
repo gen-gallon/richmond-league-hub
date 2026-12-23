@@ -241,3 +241,41 @@ def test_h2h_splits_regular_season_and_playoffs():
     h2h = build_history([s])["h2h"]
     assert h2h["regular"]["o1"]["o2"] == {"w": 1, "l": 0, "t": 0}
     assert h2h["playoffs"]["o1"]["o2"] == {"w": 0, "l": 1, "t": 0}
+
+
+def test_draft_prices_override_and_undo():
+    s = {"season": 2014, "draft": [{"player_key": "a", "cost": 5}, {"player_key": "b", "cost": 9}]}
+    prices = {2014: {"source": "Sheet", "prices": {"a": 63}}}
+    for _ in range(2):                                       # re-running must not lose Yahoo's number
+        build.apply_draft_prices([s], prices)
+        assert s["draft"] == [{"player_key": "a", "cost": 63, "yahoo_cost": 5}, {"player_key": "b", "cost": 9}]
+        assert s["draft_price_source"] == "Sheet"
+    build.apply_draft_prices([s], {})
+    assert s["draft"][0] == {"player_key": "a", "cost": 5} and "draft_price_source" not in s
+
+
+def test_draft_fix_swaps_a_mistyped_player_and_undoes():
+    wrong = {"player_key": "g", "name": "George Bryan", "position": "TE", "nfl_team": "Cle", "cost": 0}
+    right = {"player_key": "m", "name": "Matt Bryant", "position": "K", "nfl_team": None}
+    s = {"season": 2012, "draft": [dict(wrong)]}
+    for _ in range(2):
+        build.apply_draft_prices([s], {2012: {"source": "Sheet", "prices": {"g": 1}, "fixes": {"g": right}}})
+        assert {k: s["draft"][0][k] for k in right} == right and s["draft"][0]["cost"] == 1
+    build.apply_draft_prices([s], {})
+    assert s["draft"][0] == wrong
+
+
+def test_draft_price_file_fits_real_rosters():
+    """Every price belongs to a real pick, covers the whole draft, and keeps each team within $200."""
+    overrides = build.read_draft_prices()
+    assert set(overrides) == {2012, 2014, 2015, 2018, 2019}
+    for season, entry in overrides.items():
+        saved = build.load_json(build.SEASONS / f"{season}.json")
+        if not saved or saved.get("demo"):
+            continue
+        build.apply_draft_prices([saved], {})                # back to Yahoo's own picks
+        spent = {}
+        for d in saved["draft"]:
+            spent[d["team_key"]] = spent.get(d["team_key"], 0) + entry["prices"][d["player_key"]]
+        assert len(entry["prices"]) == len(saved["draft"]) == 150
+        assert max(spent.values()) <= 200

@@ -156,9 +156,61 @@ def write_owner_map(rows: list[dict], path: Path = OWNER_MAP) -> None:
         w.writerows(rows)
 
 
+DRAFT_PRICES = CONFIG / "draft_prices.csv"
+
+
+def read_draft_prices(path: Path = DRAFT_PRICES) -> dict[int, dict]:
+    """season -> {"source": sheet name, "prices": {player_key: price}, "fixes": {player_key: right player}}.
+
+    Covers auctions held outside Yahoo. A fix is for a player typed into Yahoo wrong (fix_player_key is filled in).
+    """
+    if not path.exists():
+        return {}
+    out: dict[int, dict] = {}
+    with path.open(newline="", encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f):
+            try:
+                season, price = int(r["season"]), int(r["price"])
+            except (KeyError, TypeError, ValueError):
+                continue
+            entry = out.setdefault(season, {"source": (r.get("source") or "").strip(), "prices": {}, "fixes": {}})
+            key = (r.get("player_key") or "").strip()
+            entry["prices"][key] = price
+            if (r.get("fix_player_key") or "").strip():
+                entry["fixes"][key] = {"player_key": r["fix_player_key"].strip(), "name": r["player"].strip(),
+                                       "position": (r.get("fix_position") or "").strip(), "nfl_team": None}
+    return out
+
+
+def apply_draft_prices(seasons: list[dict], overrides: dict[int, dict]) -> None:
+    """Replace Yahoo's costs (and mistyped players) with what the draft sheets say.
+
+    Yahoo's own values are kept as yahoo_cost and yahoo_player, so this can re-run or be undone safely.
+    """
+    for s in seasons:
+        entry = overrides.get(s["season"], {})
+        left = dict(entry.get("prices", {}))
+        for d in s.get("draft") or []:
+            d.update(d.pop("yahoo_player", {}))
+            d["cost"] = d.pop("yahoo_cost", d.get("cost"))
+            key = d.get("player_key")
+            if key in left:
+                d["yahoo_cost"], d["cost"] = d["cost"], left.pop(key)
+            if key in entry.get("fixes", {}):
+                fix = entry["fixes"][key]
+                d["yahoo_player"] = {k: d.get(k) for k in fix}
+                d.update(fix)
+        s.pop("draft_price_source", None)
+        if entry:
+            s["draft_price_source"] = entry["source"]
+        if left:
+            log.warning("Season %s: %d prices in draft_prices.csv match no Yahoo pick: %s", s["season"], len(left), sorted(left))
+
+
 def write_outputs(seasons: list[dict], demo: bool = False) -> None:
     """Write index.json and history.json from season dicts (already saved individually)."""
     map_rows = apply_owner_map(seasons, {} if demo else read_owner_map())
+    apply_draft_prices(seasons, {} if demo else read_draft_prices())
     for s in seasons:
         write_json(SEASONS / f"{s['season']}.json", s)
     seasons = sorted(seasons, key=lambda s: s["season"])

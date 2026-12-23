@@ -1748,22 +1748,24 @@
   {
    "pick": 1,
    "round": 1,
-   "cost": 37,
+   "cost": 58,
    "team_key": "273.l.16897.t.1",
    "player_key": "273.p.7200",
    "name": "Aaron Rodgers",
    "position": "QB",
-   "nfl_team": "Pit"
+   "nfl_team": "Pit",
+   "yahoo_cost": 37
   },
   {
    "pick": 2,
    "round": 1,
-   "cost": 13,
+   "cost": 14,
    "team_key": "273.l.16897.t.2",
    "player_key": "273.p.6624",
    "name": "Tony Romo",
    "position": "QB",
-   "nfl_team": "Dal"
+   "nfl_team": "Dal",
+   "yahoo_cost": 13
   },
   {
    "pick": 3,
@@ -1773,47 +1775,52 @@
    "player_key": "273.p.9527",
    "name": "Arian Foster",
    "position": "RB",
-   "nfl_team": "Mia"
+   "nfl_team": "Mia",
+   "yahoo_cost": 56
   },
   {
    "pick": 4,
    "round": 1,
-   "cost": 32,
+   "cost": 56,
    "team_key": "273.l.16897.t.4",
    "player_key": "273.p.5479",
    "name": "Drew Brees",
    "position": "QB",
-   "nfl_team": "NO"
+   "nfl_team": "NO",
+   "yahoo_cost": 32
   },
   {
    "pick": 5,
    "round": 1,
-   "cost": 27,
+   "cost": 51,
    "team_key": "273.l.16897.t.5",
    "player_key": "273.p.9265",
    "name": "Matthew Stafford",
    "position": "QB",
-   "nfl_team": "LAR"
+   "nfl_team": "LAR",
+   "yahoo_cost": 27
   },
   {
    "pick": 6,
    "round": 1,
-   "cost": 19,
+   "cost": 20,
    "team_key": "273.l.16897.t.6",
    "player_key": "273.p.6663",
    "name": "Antonio Gates",
    "position": "TE",
-   "nfl_team": "LAC"
+   "nfl_team": "LAC",
+   "yahoo_cost": 19
   },
   {
    "pick": 7,
    "round": 1,
-   "cost": 13,
+   "cost": 34,
    "team_key": "273.l.16897.t.7",
    "player_key": "273.p.6760",
    "name": "Eli Manning",
    "position": "QB",
-   "nfl_team": "NYG"
+   "nfl_team": "NYG",
+   "yahoo_cost": 13
   },
   {
    "pick": 8,
@@ -1823,17 +1830,19 @@
    "player_key": "273.p.24788",
    "name": "Cam Newton",
    "position": "QB",
-   "nfl_team": "Car"
+   "nfl_team": "Car",
+   "yahoo_cost": 41
   },
   {
    "pick": 9,
    "round": 1,
-   "cost": 41,
+   "cost": 57,
    "team_key": "273.l.16897.t.9",
    "player_key": "273.p.8832",
    "name": "Ray Rice",
    "position": "RB",
-   "nfl_team": "Bal"
+   "nfl_team": "Bal",
+   "yahoo_cost": 41
   },
   {
    "pick": 10,
@@ -1843,27 +1852,30 @@
    "player_key": "273.p.8780",
    "name": "Matt Ryan",
    "position": "QB",
-   "nfl_team": "Ind"
+   "nfl_team": "Ind",
+   "yahoo_cost": 15
   },
   {
    "pick": 11,
    "round": 2,
-   "cost": 39,
+   "cost": 27,
    "team_key": "273.l.16897.t.1",
    "player_key": "273.p.23987",
    "name": "Ryan Mathews",
    "position": "RB",
-   "nfl_team": "Phi"
+   "nfl_team": "Phi",
+   "yahoo_cost": 39
   },
   {
    "pick": 12,
    "round": 2,
-   "cost": 32,
+   "cost": 25,
    "team_key": "273.l.16897.t.2",
    "player_key": "273.p.25713",
    "name": "Trent Richardson",
    "position": "RB",
-   "nfl_team": "LV"
+   "nfl_team": "LV",
+   "yahoo_cost": 32
   },
   {
    "pick": 13,
@@ -1873,47 +1885,52 @@
    "player_key": "273.p.8266",
    "name": "Marshawn Lynch",
    "position": "RB",
-   "nfl_team": "Sea"
+   "nfl_team": "Sea",
+   "yahoo_cost": 35
   },
   {
    "pick": 14,
    "round": 2,
-   "cost": 36,
+   "cost": 41,
    "team_key": "273.l.16897.t.4",
    "player_key": "273.p.7809",
    "name": "Maurice Jones-Drew",
    "position": "RB",
-   "nfl_team": "LV"
+   "nfl_team": "LV",
+   "yahoo_cost": 36
   },
   {
    "pick": 15,
    "round": 2,
-   "cost": 21,
+   "cost": 24,
    "team_key": "273.l.16897.t.5",
    "player_key": "273.p.8850",
    "name": "Jamaal Charles",
    "position": "RB",
-   "nfl_team": "Jax"
+   "nfl_team": "Jax",
+   "yahoo_cost": 21
   },
   {
    "pick": 16,
    "round": 2,
-   "cost": 27,
+   "cost": 35,
    "team_key": "273.l.16897.t.6",
    "player_key": "273.p.8261",
    "name": "Adrian Peterson",
    "position": "RB",
-   "nfl_team": "Sea"
+   "nfl_team": "Sea",
+   "yahoo_cost": 27
   },
   {
    "pick": 17,
    "round": 2,
-   "cost": 41,
+   "cost": 61,
    "team_key": "273.l.16897.t.7",
    "player_key": "273.p.9317",
    "name": "LeSean McCoy",
    "position": "RB",
-   "nfl_team": "TB"
+   "nfl_team": "TB",
+   "yahoo_cost": 41
   },
   {
    "pick": 18,
@@ -1923,17 +1940,19 @@
    "player_key": "273.p.8801",
    "name": "Chris Johnson",
    "position": "RB",
-   "nfl_team": "Ari"
+   "nfl_team": "Ari",
+   "yahoo_cost": 46
   },
   {
    "pick": 19,
    "round": 2,
-   "cost": 37,
+   "cost": 45,
    "team_key": "273.l.16897.t.9",
    "player_key": "273.p.6762",
    "name": "Larry Fitzgerald",
    "position": "WR",
-   "nfl_team": "Ari"
+   "nfl_team": "Ari",
+   "yahoo_cost": 37
   },
   {
    "pick": 20,
@@ -1943,7 +1962,8 @@
    "player_key": "273.p.8063",
    "name": "Fred Jackson",
    "position": "RB",
-   "nfl_team": "Sea"
+   "nfl_team": "Sea",
+   "yahoo_cost": 18
   },
   {
    "pick": 21,
@@ -1953,17 +1973,19 @@
    "player_key": "273.p.7868",
    "name": "Brandon Marshall",
    "position": "WR",
-   "nfl_team": "Sea"
+   "nfl_team": "Sea",
+   "yahoo_cost": 30
   },
   {
    "pick": 22,
    "round": 3,
-   "cost": 27,
+   "cost": 36,
    "team_key": "273.l.16897.t.2",
    "player_key": "273.p.24017",
    "name": "Rob Gronkowski",
    "position": "TE",
-   "nfl_team": "TB"
+   "nfl_team": "TB",
+   "yahoo_cost": 27
   },
   {
    "pick": 23,
@@ -1973,47 +1995,52 @@
    "player_key": "273.p.24793",
    "name": "Julio Jones",
    "position": "WR",
-   "nfl_team": "Phi"
+   "nfl_team": "Phi",
+   "yahoo_cost": 29
   },
   {
    "pick": 24,
    "round": 3,
-   "cost": 27,
+   "cost": 31,
    "team_key": "273.l.16897.t.4",
    "player_key": "273.p.24791",
    "name": "A.J. Green",
    "position": "WR",
-   "nfl_team": "Ari"
+   "nfl_team": "Ari",
+   "yahoo_cost": 27
   },
   {
    "pick": 25,
    "round": 3,
-   "cost": 32,
+   "cost": 27,
    "team_key": "273.l.16897.t.5",
    "player_key": "273.p.7203",
    "name": "Roddy White",
    "position": "WR",
-   "nfl_team": "Atl"
+   "nfl_team": "Atl",
+   "yahoo_cost": 32
   },
   {
    "pick": 26,
    "round": 3,
-   "cost": 30,
+   "cost": 46,
    "team_key": "273.l.16897.t.6",
    "player_key": "273.p.8781",
    "name": "Darren McFadden",
    "position": "RB",
-   "nfl_team": "Dal"
+   "nfl_team": "Dal",
+   "yahoo_cost": 30
   },
   {
    "pick": 27,
    "round": 3,
-   "cost": 39,
+   "cost": 51,
    "team_key": "273.l.16897.t.7",
    "player_key": "273.p.8256",
    "name": "Calvin Johnson",
    "position": "WR",
-   "nfl_team": "Det"
+   "nfl_team": "Det",
+   "yahoo_cost": 39
   },
   {
    "pick": 28,
@@ -2023,17 +2050,19 @@
    "player_key": "273.p.6359",
    "name": "Willis McGahee",
    "position": "RB",
-   "nfl_team": "Cle"
+   "nfl_team": "Cle",
+   "yahoo_cost": 11
   },
   {
    "pick": 29,
    "round": 3,
-   "cost": 18,
+   "cost": 15,
    "team_key": "273.l.16897.t.9",
    "player_key": "273.p.6913",
    "name": "Michael Turner",
    "position": "RB",
-   "nfl_team": "Atl"
+   "nfl_team": "Atl",
+   "yahoo_cost": 18
   },
   {
    "pick": 30,
@@ -2043,27 +2072,30 @@
    "player_key": "273.p.8504",
    "name": "Ahmad Bradshaw",
    "position": "RB",
-   "nfl_team": "Ind"
+   "nfl_team": "Ind",
+   "yahoo_cost": 10
   },
   {
    "pick": 31,
    "round": 4,
-   "cost": 22,
+   "cost": 12,
    "team_key": "273.l.16897.t.1",
    "player_key": "273.p.8001",
    "name": "Marques Colston",
    "position": "WR",
-   "nfl_team": "NO"
+   "nfl_team": "NO",
+   "yahoo_cost": 22
   },
   {
    "pick": 32,
    "round": 4,
-   "cost": 16,
+   "cost": 12,
    "team_key": "273.l.16897.t.2",
    "player_key": "273.p.7306",
    "name": "Darren Sproles",
    "position": "RB",
-   "nfl_team": "Phi"
+   "nfl_team": "Phi",
+   "yahoo_cost": 16
   },
   {
    "pick": 33,
@@ -2073,47 +2105,52 @@
    "player_key": "273.p.5448",
    "name": "Michael Vick",
    "position": "QB",
-   "nfl_team": "Pit"
+   "nfl_team": "Pit",
+   "yahoo_cost": 31
   },
   {
    "pick": 34,
    "round": 4,
-   "cost": 23,
+   "cost": 25,
    "team_key": "273.l.16897.t.4",
    "player_key": "273.p.24858",
    "name": "DeMarco Murray",
    "position": "RB",
-   "nfl_team": "Ten"
+   "nfl_team": "Ten",
+   "yahoo_cost": 23
   },
   {
    "pick": 35,
    "round": 4,
-   "cost": 24,
+   "cost": 8,
    "team_key": "273.l.16897.t.5",
    "player_key": "273.p.8021",
    "name": "Miles Austin",
    "position": "WR",
-   "nfl_team": "Phi"
+   "nfl_team": "Phi",
+   "yahoo_cost": 24
   },
   {
    "pick": 36,
    "round": 4,
-   "cost": 29,
+   "cost": 56,
    "team_key": "273.l.16897.t.6",
    "player_key": "273.p.5228",
    "name": "Tom Brady",
    "position": "QB",
-   "nfl_team": "TB"
+   "nfl_team": "TB",
+   "yahoo_cost": 29
   },
   {
    "pick": 37,
    "round": 4,
-   "cost": 8,
+   "cost": 15,
    "team_key": "273.l.16897.t.7",
    "player_key": "273.p.25742",
    "name": "David Wilson",
    "position": "RB",
-   "nfl_team": "NYG"
+   "nfl_team": "NYG",
+   "yahoo_cost": 8
   },
   {
    "pick": 38,
@@ -2123,17 +2160,19 @@
    "player_key": "273.p.6339",
    "name": "Andre Johnson",
    "position": "WR",
-   "nfl_team": "Ten"
+   "nfl_team": "Ten",
+   "yahoo_cost": 32
   },
   {
    "pick": 39,
    "round": 4,
-   "cost": 17,
+   "cost": 11,
    "team_key": "273.l.16897.t.9",
    "player_key": "273.p.8277",
    "name": "Dwayne Bowe",
    "position": "WR",
-   "nfl_team": "Cle"
+   "nfl_team": "Cle",
+   "yahoo_cost": 17
   },
   {
    "pick": 40,
@@ -2143,27 +2182,30 @@
    "player_key": "273.p.9001",
    "name": "Stevie Johnson",
    "position": "WR",
-   "nfl_team": "LAC"
+   "nfl_team": "LAC",
+   "yahoo_cost": 21
   },
   {
    "pick": 41,
    "round": 5,
-   "cost": 17,
+   "cost": 20,
    "team_key": "273.l.16897.t.1",
    "player_key": "273.p.6783",
    "name": "Steven Jackson",
    "position": "RB",
-   "nfl_team": "NE"
+   "nfl_team": "NE",
+   "yahoo_cost": 17
   },
   {
    "pick": 42,
    "round": 5,
-   "cost": 28,
+   "cost": 39,
    "team_key": "273.l.16897.t.2",
    "player_key": "273.p.7801",
    "name": "Greg Jennings",
    "position": "WR",
-   "nfl_team": "Mia"
+   "nfl_team": "Mia",
+   "yahoo_cost": 28
   },
   {
    "pick": 43,
@@ -2173,47 +2215,52 @@
    "player_key": "273.p.24088",
    "name": "Aaron Hernandez",
    "position": "TE",
-   "nfl_team": "NE"
+   "nfl_team": "NE",
+   "yahoo_cost": 9
   },
   {
    "pick": 44,
    "round": 5,
-   "cost": 25,
+   "cost": 32,
    "team_key": "273.l.16897.t.4",
    "player_key": "273.p.7027",
    "name": "Wes Welker",
    "position": "WR",
-   "nfl_team": "LAR"
+   "nfl_team": "LAR",
+   "yahoo_cost": 25
   },
   {
    "pick": 45,
    "round": 5,
-   "cost": 11,
+   "cost": 10,
    "team_key": "273.l.16897.t.5",
    "player_key": "273.p.5477",
    "name": "Reggie Wayne",
    "position": "WR",
-   "nfl_team": "Ind"
+   "nfl_team": "Ind",
+   "yahoo_cost": 11
   },
   {
    "pick": 46,
    "round": 5,
-   "cost": 7,
+   "cost": 12,
    "team_key": "273.l.16897.t.6",
    "player_key": "273.p.5463",
    "name": "Santana Moss",
    "position": "WR",
-   "nfl_team": "Was"
+   "nfl_team": "Was",
+   "yahoo_cost": 7
   },
   {
    "pick": 47,
    "round": 5,
-   "cost": 17,
+   "cost": 16,
    "team_key": "273.l.16897.t.7",
    "player_key": "273.p.6460",
    "name": "Brandon Lloyd",
    "position": "WR",
-   "nfl_team": "SF"
+   "nfl_team": "SF",
+   "yahoo_cost": 17
   },
   {
    "pick": 48,
@@ -2223,17 +2270,19 @@
    "player_key": "273.p.9348",
    "name": "Mike Wallace",
    "position": "WR",
-   "nfl_team": "Phi"
+   "nfl_team": "Phi",
+   "yahoo_cost": 22
   },
   {
    "pick": 49,
    "round": 5,
-   "cost": 15,
+   "cost": 3,
    "team_key": "273.l.16897.t.9",
    "player_key": "273.p.8825",
    "name": "Fred Davis",
    "position": "TE",
-   "nfl_team": "Was"
+   "nfl_team": "Was",
+   "yahoo_cost": 15
   },
   {
    "pick": 50,
@@ -2243,27 +2292,30 @@
    "player_key": "273.p.24171",
    "name": "Antonio Brown",
    "position": "WR",
-   "nfl_team": "TB"
+   "nfl_team": "TB",
+   "yahoo_cost": 24
   },
   {
    "pick": 51,
    "round": 6,
-   "cost": 15,
+   "cost": 3,
    "team_key": "273.l.16897.t.1",
    "player_key": "273.p.7755",
    "name": "Vernon Davis",
    "position": "TE",
-   "nfl_team": "Was"
+   "nfl_team": "Was",
+   "yahoo_cost": 15
   },
   {
    "pick": 52,
    "round": 6,
-   "cost": 24,
+   "cost": 25,
    "team_key": "273.l.16897.t.2",
    "player_key": "273.p.5521",
    "name": "Steve Smith",
    "position": "WR",
-   "nfl_team": "Bal"
+   "nfl_team": "Bal",
+   "yahoo_cost": 24
   },
   {
    "pick": 53,
@@ -2273,47 +2325,52 @@
    "player_key": "273.p.9293",
    "name": "Hakeem Nicks",
    "position": "WR",
-   "nfl_team": "NYG"
+   "nfl_team": "NYG",
+   "yahoo_cost": 26
   },
   {
    "pick": 54,
    "round": 6,
-   "cost": 12,
+   "cost": 5,
    "team_key": "273.l.16897.t.4",
    "player_key": "273.p.24845",
    "name": "Torrey Smith",
    "position": "WR",
-   "nfl_team": "Car"
+   "nfl_team": "Car",
+   "yahoo_cost": 12
   },
   {
    "pick": 55,
    "round": 6,
-   "cost": 3,
+   "cost": 2,
    "team_key": "273.l.16897.t.5",
    "player_key": "273.p.9353",
    "name": "Jared Cook",
    "position": "TE",
-   "nfl_team": "LAC"
+   "nfl_team": "LAC",
+   "yahoo_cost": 3
   },
   {
    "pick": 56,
    "round": 6,
-   "cost": 13,
+   "cost": 20,
    "team_key": "273.l.16897.t.6",
    "player_key": "273.p.8826",
    "name": "DeSean Jackson",
    "position": "WR",
-   "nfl_team": "Bal"
+   "nfl_team": "Bal",
+   "yahoo_cost": 13
   },
   {
    "pick": 57,
    "round": 6,
-   "cost": 0,
+   "cost": 1,
    "team_key": "273.l.16897.t.7",
    "player_key": "273.p.3664",
    "name": "Terrell Owens",
    "position": "WR",
-   "nfl_team": "Cin"
+   "nfl_team": "Cin",
+   "yahoo_cost": 0
   },
   {
    "pick": 58,
@@ -2323,17 +2380,19 @@
    "player_key": "273.p.23999",
    "name": "Dez Bryant",
    "position": "WR",
-   "nfl_team": "Bal"
+   "nfl_team": "Bal",
+   "yahoo_cost": 20
   },
   {
    "pick": 59,
    "round": 6,
-   "cost": 13,
+   "cost": 28,
    "team_key": "273.l.16897.t.9",
    "player_key": "273.p.4256",
    "name": "Peyton Manning",
    "position": "QB",
-   "nfl_team": "Den"
+   "nfl_team": "Den",
+   "yahoo_cost": 13
   },
   {
    "pick": 60,
@@ -2343,27 +2402,30 @@
    "player_key": "273.p.9286",
    "name": "Percy Harvin",
    "position": "WR",
-   "nfl_team": "Buf"
+   "nfl_team": "Buf",
+   "yahoo_cost": 16
   },
   {
    "pick": 61,
    "round": 7,
-   "cost": 15,
+   "cost": 8,
    "team_key": "273.l.16897.t.1",
    "player_key": "273.p.7237",
    "name": "Vincent Jackson",
    "position": "WR",
-   "nfl_team": "TB"
+   "nfl_team": "TB",
+   "yahoo_cost": 15
   },
   {
    "pick": 62,
    "round": 7,
-   "cost": 30,
+   "cost": 22,
    "team_key": "273.l.16897.t.2",
    "player_key": "273.p.24553",
    "name": "Victor Cruz",
    "position": "WR",
-   "nfl_team": "NYG"
+   "nfl_team": "NYG",
+   "yahoo_cost": 30
   },
   {
    "pick": 63,
@@ -2373,47 +2435,52 @@
    "player_key": "273.p.9294",
    "name": "Kenny Britt",
    "position": "WR",
-   "nfl_team": "NE"
+   "nfl_team": "NE",
+   "yahoo_cost": 6
   },
   {
    "pick": 64,
    "round": 7,
-   "cost": 3,
+   "cost": 1,
    "team_key": "273.l.16897.t.4",
    "player_key": "273.p.23996",
    "name": "Jermaine Gresham",
    "position": "TE",
-   "nfl_team": "Ari"
+   "nfl_team": "Ari",
+   "yahoo_cost": 3
   },
   {
    "pick": 65,
    "round": 7,
-   "cost": 0,
+   "cost": 1,
    "team_key": "273.l.16897.t.5",
    "player_key": "273.p.100008",
    "name": "Lions",
    "position": "DEF",
-   "nfl_team": "Det"
+   "nfl_team": "Det",
+   "yahoo_cost": 0
   },
   {
    "pick": 66,
    "round": 7,
-   "cost": 0,
+   "cost": 3,
    "team_key": "273.l.16897.t.6",
    "player_key": "273.p.8819",
    "name": "Eddie Royal",
    "position": "WR",
-   "nfl_team": "Chi"
+   "nfl_team": "Chi",
+   "yahoo_cost": 0
   },
   {
    "pick": 67,
    "round": 7,
-   "cost": 7,
+   "cost": 3,
    "team_key": "273.l.16897.t.7",
    "player_key": "273.p.9284",
    "name": "Brandon Pettigrew",
    "position": "TE",
-   "nfl_team": "Det"
+   "nfl_team": "Det",
+   "yahoo_cost": 7
   },
   {
    "pick": 68,
@@ -2423,17 +2490,19 @@
    "player_key": "273.p.8868",
    "name": "Jermichael Finley",
    "position": "TE",
-   "nfl_team": "GB"
+   "nfl_team": "GB",
+   "yahoo_cost": 4
   },
   {
    "pick": 69,
    "round": 7,
-   "cost": 11,
+   "cost": 15,
    "team_key": "273.l.16897.t.9",
    "player_key": "273.p.8982",
    "name": "Pierre Garcon",
    "position": "WR",
-   "nfl_team": "SF"
+   "nfl_team": "SF",
+   "yahoo_cost": 11
   },
   {
    "pick": 70,
@@ -2443,17 +2512,19 @@
    "player_key": "273.p.24070",
    "name": "Jimmy Graham",
    "position": "TE",
-   "nfl_team": "NO"
+   "nfl_team": "NO",
+   "yahoo_cost": 37
   },
   {
    "pick": 71,
    "round": 8,
-   "cost": 14,
+   "cost": 10,
    "team_key": "273.l.16897.t.1",
    "player_key": "273.p.7751",
    "name": "Reggie Bush",
    "position": "RB",
-   "nfl_team": "Buf"
+   "nfl_team": "Buf",
+   "yahoo_cost": 14
   },
   {
    "pick": 72,
@@ -2463,7 +2534,8 @@
    "player_key": "273.p.100033",
    "name": "Ravens",
    "position": "DEF",
-   "nfl_team": "Bal"
+   "nfl_team": "Bal",
+   "yahoo_cost": 1
   },
   {
    "pick": 73,
@@ -2473,7 +2545,8 @@
    "player_key": "273.p.6390",
    "name": "Anquan Boldin",
    "position": "WR",
-   "nfl_team": "Det"
+   "nfl_team": "Det",
+   "yahoo_cost": 1
   },
   {
    "pick": 74,
@@ -2483,37 +2556,47 @@
    "player_key": "273.p.100009",
    "name": "Packers",
    "position": "DEF",
-   "nfl_team": "GB"
+   "nfl_team": "GB",
+   "yahoo_cost": 1
   },
   {
    "pick": 75,
    "round": 8,
-   "cost": 0,
+   "cost": 1,
    "team_key": "273.l.16897.t.5",
-   "player_key": "273.p.26062",
-   "name": "George Bryan",
-   "position": "TE",
-   "nfl_team": "Cle"
+   "player_key": "273.p.6243",
+   "name": "Matt Bryant",
+   "position": "K",
+   "nfl_team": null,
+   "yahoo_cost": 0,
+   "yahoo_player": {
+    "player_key": "273.p.26062",
+    "name": "George Bryan",
+    "position": "TE",
+    "nfl_team": "Cle"
+   }
   },
   {
    "pick": 76,
    "round": 8,
-   "cost": 0,
+   "cost": 1,
    "team_key": "273.l.16897.t.6",
    "player_key": "273.p.100020",
    "name": "Jets",
    "position": "DEF",
-   "nfl_team": "NYJ"
+   "nfl_team": "NYJ",
+   "yahoo_cost": 0
   },
   {
    "pick": 77,
    "round": 8,
-   "cost": 1,
+   "cost": 3,
    "team_key": "273.l.16897.t.7",
    "player_key": "273.p.100003",
    "name": "Bears",
    "position": "DEF",
-   "nfl_team": "Chi"
+   "nfl_team": "Chi",
+   "yahoo_cost": 1
   },
   {
    "pick": 78,
@@ -2523,17 +2606,19 @@
    "player_key": "273.p.100019",
    "name": "Giants",
    "position": "DEF",
-   "nfl_team": "NYG"
+   "nfl_team": "NYG",
+   "yahoo_cost": 2
   },
   {
    "pick": 79,
    "round": 8,
-   "cost": 11,
+   "cost": 1,
    "team_key": "273.l.16897.t.9",
    "player_key": "273.p.9295",
    "name": "Beanie Wells",
    "position": "RB",
-   "nfl_team": "Ari"
+   "nfl_team": "Ari",
+   "yahoo_cost": 11
   },
   {
    "pick": 80,
@@ -2543,17 +2628,19 @@
    "player_key": "273.p.100025",
    "name": "49ers",
    "position": "DEF",
-   "nfl_team": "SF"
+   "nfl_team": "SF",
+   "yahoo_cost": 5
   },
   {
    "pick": 81,
    "round": 9,
-   "cost": 10,
+   "cost": 1,
    "team_key": "273.l.16897.t.1",
    "player_key": "273.p.9004",
    "name": "Peyton Hillis",
    "position": "RB",
-   "nfl_team": "NYG"
+   "nfl_team": "NYG",
+   "yahoo_cost": 10
   },
   {
    "pick": 82,
@@ -2563,7 +2650,8 @@
    "player_key": "273.p.8447",
    "name": "Mason Crosby",
    "position": "K",
-   "nfl_team": "NYG"
+   "nfl_team": "NYG",
+   "yahoo_cost": 1
   },
   {
    "pick": 83,
@@ -2573,47 +2661,52 @@
    "player_key": "273.p.100023",
    "name": "Steelers",
    "position": "DEF",
-   "nfl_team": "Pit"
+   "nfl_team": "Pit",
+   "yahoo_cost": 1
   },
   {
    "pick": 84,
    "round": 9,
-   "cost": 0,
+   "cost": 1,
    "team_key": "273.l.16897.t.4",
    "player_key": "273.p.2034",
    "name": "Jason Hanson",
    "position": "K",
-   "nfl_team": "Det"
+   "nfl_team": "Det",
+   "yahoo_cost": 0
   },
   {
    "pick": 85,
    "round": 9,
-   "cost": 12,
+   "cost": 9,
    "team_key": "273.l.16897.t.5",
    "player_key": "273.p.7241",
    "name": "Frank Gore",
    "position": "RB",
-   "nfl_team": "NYJ"
+   "nfl_team": "NYJ",
+   "yahoo_cost": 12
   },
   {
    "pick": 86,
    "round": 9,
-   "cost": 0,
+   "cost": 1,
    "team_key": "273.l.16897.t.6",
    "player_key": "273.p.24907",
    "name": "Alex Henery",
    "position": "K",
-   "nfl_team": "Det"
+   "nfl_team": "Det",
+   "yahoo_cost": 0
   },
   {
    "pick": 87,
    "round": 9,
-   "cost": 0,
+   "cost": 1,
    "team_key": "273.l.16897.t.7",
    "player_key": "273.p.7434",
    "name": "Rob Bironas",
    "position": "K",
-   "nfl_team": "Ten"
+   "nfl_team": "Ten",
+   "yahoo_cost": 0
   },
   {
    "pick": 88,
@@ -2623,17 +2716,19 @@
    "player_key": "273.p.8565",
    "name": "Matt Prater",
    "position": "K",
-   "nfl_team": "Buf"
+   "nfl_team": "Buf",
+   "yahoo_cost": 2
   },
   {
    "pick": 89,
    "round": 9,
-   "cost": 11,
+   "cost": 5,
    "team_key": "273.l.16897.t.9",
    "player_key": "273.p.7774",
    "name": "Santonio Holmes",
    "position": "WR",
-   "nfl_team": "Chi"
+   "nfl_team": "Chi",
+   "yahoo_cost": 11
   },
   {
    "pick": 90,
@@ -2643,27 +2738,30 @@
    "player_key": "273.p.4587",
    "name": "David Akers",
    "position": "K",
-   "nfl_team": "Det"
+   "nfl_team": "Det",
+   "yahoo_cost": 8
   },
   {
    "pick": 91,
    "round": 10,
-   "cost": 8,
+   "cost": 3,
    "team_key": "273.l.16897.t.1",
    "player_key": "273.p.7149",
    "name": "Malcom Floyd",
    "position": "WR",
-   "nfl_team": "LAC"
+   "nfl_team": "LAC",
+   "yahoo_cost": 8
   },
   {
    "pick": 92,
    "round": 10,
-   "cost": 10,
+   "cost": 4,
    "team_key": "273.l.16897.t.2",
    "player_key": "273.p.6770",
    "name": "Ben Roethlisberger",
    "position": "QB",
-   "nfl_team": "Pit"
+   "nfl_team": "Pit",
+   "yahoo_cost": 10
   },
   {
    "pick": 93,
@@ -2673,47 +2771,52 @@
    "player_key": "273.p.5046",
    "name": "Sebastian Janikowski",
    "position": "K",
-   "nfl_team": "Sea"
+   "nfl_team": "Sea",
+   "yahoo_cost": 1
   },
   {
    "pick": 94,
    "round": 10,
-   "cost": 0,
+   "cost": 1,
    "team_key": "273.l.16897.t.4",
    "player_key": "273.p.8841",
    "name": "Kevin Smith",
    "position": "RB",
-   "nfl_team": "Det"
+   "nfl_team": "Det",
+   "yahoo_cost": 0
   },
   {
    "pick": 95,
    "round": 10,
-   "cost": 11,
+   "cost": 2,
    "team_key": "273.l.16897.t.5",
    "player_key": "273.p.25712",
    "name": "Robert Griffin III",
    "position": "QB",
-   "nfl_team": "Bal"
+   "nfl_team": "Bal",
+   "yahoo_cost": 11
   },
   {
    "pick": 96,
    "round": 10,
-   "cost": 11,
+   "cost": 1,
    "team_key": "273.l.16897.t.6",
    "player_key": "273.p.9271",
    "name": "Darrius Heyward-Bey",
    "position": "WR",
-   "nfl_team": "Pit"
+   "nfl_team": "Pit",
+   "yahoo_cost": 11
   },
   {
    "pick": 97,
    "round": 10,
-   "cost": 5,
+   "cost": 10,
    "team_key": "273.l.16897.t.7",
    "player_key": "273.p.24825",
    "name": "Ryan Williams",
    "position": "RB",
-   "nfl_team": "Dal"
+   "nfl_team": "Dal",
+   "yahoo_cost": 5
   },
   {
    "pick": 98,
@@ -2723,17 +2826,19 @@
    "player_key": "273.p.24062",
    "name": "Eric Decker",
    "position": "WR",
-   "nfl_team": "Ten"
+   "nfl_team": "Ten",
+   "yahoo_cost": 4
   },
   {
    "pick": 99,
    "round": 10,
-   "cost": 7,
+   "cost": 6,
    "team_key": "273.l.16897.t.9",
    "player_key": "273.p.9274",
    "name": "Michael Crabtree",
    "position": "WR",
-   "nfl_team": "Ari"
+   "nfl_team": "Ari",
+   "yahoo_cost": 7
   },
   {
    "pick": 100,
@@ -2743,7 +2848,8 @@
    "player_key": "273.p.6763",
    "name": "Philip Rivers",
    "position": "QB",
-   "nfl_team": "Ind"
+   "nfl_team": "Ind",
+   "yahoo_cost": 5
   },
   {
    "pick": 101,
@@ -2753,17 +2859,19 @@
    "player_key": "273.p.25427",
    "name": "Dan Bailey",
    "position": "K",
-   "nfl_team": "Min"
+   "nfl_team": "Min",
+   "yahoo_cost": 1
   },
   {
    "pick": 102,
    "round": 11,
-   "cost": 11,
+   "cost": 3,
    "team_key": "273.l.16897.t.2",
    "player_key": "273.p.9329",
    "name": "Shonn Greene",
    "position": "RB",
-   "nfl_team": "Ten"
+   "nfl_team": "Ten",
+   "yahoo_cost": 11
   },
   {
    "pick": 103,
@@ -2773,47 +2881,52 @@
    "player_key": "273.p.23976",
    "name": "Sam Bradford",
    "position": "QB",
-   "nfl_team": "Ari"
+   "nfl_team": "Ari",
+   "yahoo_cost": 1
   },
   {
    "pick": 104,
    "round": 11,
-   "cost": 0,
+   "cost": 1,
    "team_key": "273.l.16897.t.4",
    "player_key": "273.p.24053",
    "name": "Brandon LaFell",
    "position": "WR",
-   "nfl_team": "LV"
+   "nfl_team": "LV",
+   "yahoo_cost": 0
   },
   {
    "pick": 105,
    "round": 11,
-   "cost": 18,
+   "cost": 4,
    "team_key": "273.l.16897.t.5",
    "player_key": "273.p.25741",
    "name": "Doug Martin",
    "position": "RB",
-   "nfl_team": "LV"
+   "nfl_team": "LV",
+   "yahoo_cost": 18
   },
   {
    "pick": 106,
    "round": 11,
-   "cost": 9,
+   "cost": 1,
    "team_key": "273.l.16897.t.6",
    "player_key": "273.p.24076",
    "name": "Mike Williams",
    "position": "WR",
-   "nfl_team": "Buf"
+   "nfl_team": "Buf",
+   "yahoo_cost": 9
   },
   {
    "pick": 107,
    "round": 11,
-   "cost": 3,
+   "cost": 1,
    "team_key": "273.l.16897.t.7",
    "player_key": "273.p.24822",
    "name": "Andy Dalton",
    "position": "QB",
-   "nfl_team": "Atl"
+   "nfl_team": "Atl",
+   "yahoo_cost": 3
   },
   {
    "pick": 108,
@@ -2823,17 +2936,19 @@
    "player_key": "273.p.24860",
    "name": "Stevan Ridley",
    "position": "RB",
-   "nfl_team": "Pit"
+   "nfl_team": "Pit",
+   "yahoo_cost": 1
   },
   {
    "pick": 109,
    "round": 11,
-   "cost": 3,
+   "cost": 1,
    "team_key": "273.l.16897.t.9",
    "player_key": "273.p.6337",
    "name": "Carson Palmer",
    "position": "QB",
-   "nfl_team": "Ari"
+   "nfl_team": "Ari",
+   "yahoo_cost": 3
   },
   {
    "pick": 110,
@@ -2843,7 +2958,8 @@
    "player_key": "273.p.23997",
    "name": "Demaryius Thomas",
    "position": "WR",
-   "nfl_team": "NE"
+   "nfl_team": "NE",
+   "yahoo_cost": 8
   },
   {
    "pick": 111,
@@ -2853,7 +2969,8 @@
    "player_key": "273.p.100034",
    "name": "Texans",
    "position": "DEF",
-   "nfl_team": "Hou"
+   "nfl_team": "Hou",
+   "yahoo_cost": 1
   },
   {
    "pick": 112,
@@ -2863,7 +2980,8 @@
    "player_key": "273.p.24831",
    "name": "Titus Young",
    "position": "WR",
-   "nfl_team": "Det"
+   "nfl_team": "Det",
+   "yahoo_cost": 3
   },
   {
    "pick": 113,
@@ -2873,27 +2991,30 @@
    "player_key": "273.p.8872",
    "name": "Mario Manningham",
    "position": "WR",
-   "nfl_team": "SF"
+   "nfl_team": "SF",
+   "yahoo_cost": 1
   },
   {
    "pick": 114,
    "round": 12,
-   "cost": 5,
+   "cost": 1,
    "team_key": "273.l.16897.t.4",
    "player_key": "273.p.25723",
    "name": "Michael Floyd",
    "position": "WR",
-   "nfl_team": "Was"
+   "nfl_team": "Was",
+   "yahoo_cost": 5
   },
   {
    "pick": 115,
    "round": 12,
-   "cost": 10,
+   "cost": 14,
    "team_key": "273.l.16897.t.5",
    "player_key": "273.p.25715",
    "name": "Justin Blackmon",
    "position": "WR",
-   "nfl_team": "Jax"
+   "nfl_team": "Jax",
+   "yahoo_cost": 10
   },
   {
    "pick": 116,
@@ -2903,17 +3024,19 @@
    "player_key": "273.p.8800",
    "name": "Rashard Mendenhall",
    "position": "RB",
-   "nfl_team": "Ari"
+   "nfl_team": "Ari",
+   "yahoo_cost": 1
   },
   {
    "pick": 117,
    "round": 12,
-   "cost": 9,
+   "cost": 1,
    "team_key": "273.l.16897.t.7",
    "player_key": "273.p.24935",
    "name": "Denarius Moore",
    "position": "WR",
-   "nfl_team": "Buf"
+   "nfl_team": "Buf",
+   "yahoo_cost": 9
   },
   {
    "pick": 118,
@@ -2923,17 +3046,19 @@
    "player_key": "273.p.23984",
    "name": "C.J. Spiller",
    "position": "RB",
-   "nfl_team": "KC"
+   "nfl_team": "KC",
+   "yahoo_cost": 1
   },
   {
    "pick": 119,
    "round": 12,
-   "cost": 3,
+   "cost": 7,
    "team_key": "273.l.16897.t.9",
    "player_key": "273.p.4262",
    "name": "Randy Moss",
    "position": "WR",
-   "nfl_team": "SF"
+   "nfl_team": "SF",
+   "yahoo_cost": 3
   },
   {
    "pick": 120,
@@ -2943,27 +3068,30 @@
    "player_key": "273.p.8790",
    "name": "Jonathan Stewart",
    "position": "RB",
-   "nfl_team": "NYG"
+   "nfl_team": "NYG",
+   "yahoo_cost": 4
   },
   {
    "pick": 121,
    "round": 13,
-   "cost": 0,
+   "cost": 1,
    "team_key": "273.l.16897.t.1",
    "player_key": "273.p.100017",
    "name": "Patriots",
    "position": "DEF",
-   "nfl_team": "NE"
+   "nfl_team": "NE",
+   "yahoo_cost": 0
   },
   {
    "pick": 122,
    "round": 13,
-   "cost": 12,
+   "cost": 3,
    "team_key": "273.l.16897.t.2",
    "player_key": "273.p.6405",
    "name": "Jason Witten",
    "position": "TE",
-   "nfl_team": "LV"
+   "nfl_team": "LV",
+   "yahoo_cost": 12
   },
   {
    "pick": 123,
@@ -2973,47 +3101,52 @@
    "player_key": "273.p.24164",
    "name": "Jonathan Dwyer",
    "position": "RB",
-   "nfl_team": "Ari"
+   "nfl_team": "Ari",
+   "yahoo_cost": 1
   },
   {
    "pick": 124,
    "round": 13,
-   "cost": 2,
+   "cost": 1,
    "team_key": "273.l.16897.t.4",
    "player_key": "273.p.25711",
    "name": "Andrew Luck",
    "position": "QB",
-   "nfl_team": "Ind"
+   "nfl_team": "Ind",
+   "yahoo_cost": 2
   },
   {
    "pick": 125,
    "round": 13,
-   "cost": 10,
+   "cost": 2,
    "team_key": "273.l.16897.t.5",
    "player_key": "273.p.24846",
    "name": "Greg Little",
    "position": "WR",
-   "nfl_team": "Cin"
+   "nfl_team": "Cin",
+   "yahoo_cost": 10
   },
   {
    "pick": 126,
    "round": 13,
-   "cost": 5,
+   "cost": 1,
    "team_key": "273.l.16897.t.6",
    "player_key": "273.p.7492",
    "name": "Nate Washington",
    "position": "WR",
-   "nfl_team": "Hou"
+   "nfl_team": "Hou",
+   "yahoo_cost": 5
   },
   {
    "pick": 127,
    "round": 13,
-   "cost": 3,
+   "cost": 1,
    "team_key": "273.l.16897.t.7",
    "player_key": "273.p.8416",
    "name": "Brent Celek",
    "position": "TE",
-   "nfl_team": "Phi"
+   "nfl_team": "Phi",
+   "yahoo_cost": 3
   },
   {
    "pick": 128,
@@ -3023,17 +3156,19 @@
    "player_key": "273.p.3950",
    "name": "Tony Gonzalez",
    "position": "TE",
-   "nfl_team": "Atl"
+   "nfl_team": "Atl",
+   "yahoo_cost": 2
   },
   {
    "pick": 129,
    "round": 13,
-   "cost": 0,
+   "cost": 2,
    "team_key": "273.l.16897.t.9",
    "player_key": "273.p.7180",
    "name": "Cedric Benson",
    "position": "RB",
-   "nfl_team": "GB"
+   "nfl_team": "GB",
+   "yahoo_cost": 0
   },
   {
    "pick": 130,
@@ -3043,27 +3178,30 @@
    "player_key": "273.p.24932",
    "name": "Jacquizz Rodgers",
    "position": "RB",
-   "nfl_team": "TB"
+   "nfl_team": "TB",
+   "yahoo_cost": 4
   },
   {
    "pick": 131,
    "round": 14,
-   "cost": 23,
+   "cost": 17,
    "team_key": "273.l.16897.t.1",
    "player_key": "273.p.8813",
    "name": "Jordy Nelson",
    "position": "WR",
-   "nfl_team": "LV"
+   "nfl_team": "LV",
+   "yahoo_cost": 23
   },
   {
    "pick": 132,
    "round": 14,
-   "cost": 12,
+   "cost": 1,
    "team_key": "273.l.16897.t.2",
    "player_key": "273.p.8281",
    "name": "Robert Meachem",
    "position": "WR",
-   "nfl_team": "NO"
+   "nfl_team": "NO",
+   "yahoo_cost": 12
   },
   {
    "pick": 133,
@@ -3073,47 +3211,52 @@
    "player_key": "273.p.24000",
    "name": "Tim Tebow",
    "position": "QB",
-   "nfl_team": "NYJ"
+   "nfl_team": "NYJ",
+   "yahoo_cost": 1
   },
   {
    "pick": 134,
    "round": 14,
-   "cost": 8,
+   "cost": 1,
    "team_key": "273.l.16897.t.4",
    "player_key": "273.p.8354",
    "name": "Michael Bush",
    "position": "RB",
-   "nfl_team": "Ari"
+   "nfl_team": "Ari",
+   "yahoo_cost": 8
   },
   {
    "pick": 135,
    "round": 14,
-   "cost": 2,
+   "cost": 1,
    "team_key": "273.l.16897.t.5",
    "player_key": "273.p.9030",
    "name": "Davone Bess",
    "position": "WR",
-   "nfl_team": "Cle"
+   "nfl_team": "Cle",
+   "yahoo_cost": 2
   },
   {
    "pick": 136,
    "round": 14,
-   "cost": 9,
+   "cost": 1,
    "team_key": "273.l.16897.t.6",
    "player_key": "273.p.24005",
    "name": "Jahvid Best",
    "position": "RB",
-   "nfl_team": "Det"
+   "nfl_team": "Det",
+   "yahoo_cost": 9
   },
   {
    "pick": 137,
    "round": 14,
-   "cost": 11,
+   "cost": 1,
    "team_key": "273.l.16897.t.7",
    "player_key": "273.p.8298",
    "name": "Sidney Rice",
    "position": "WR",
-   "nfl_team": "Sea"
+   "nfl_team": "Sea",
+   "yahoo_cost": 11
   },
   {
    "pick": 138,
@@ -3123,17 +3266,19 @@
    "player_key": "273.p.25730",
    "name": "Kendall Wright",
    "position": "WR",
-   "nfl_team": "Ari"
+   "nfl_team": "Ari",
+   "yahoo_cost": 3
   },
   {
    "pick": 139,
    "round": 14,
-   "cost": 1,
+   "cost": 2,
    "team_key": "273.l.16897.t.9",
    "player_key": "273.p.100021",
    "name": "Eagles",
    "position": "DEF",
-   "nfl_team": "Phi"
+   "nfl_team": "Phi",
+   "yahoo_cost": 1
   },
   {
    "pick": 140,
@@ -3143,37 +3288,41 @@
    "player_key": "273.p.8916",
    "name": "Jacob Tamme",
    "position": "TE",
-   "nfl_team": "Atl"
+   "nfl_team": "Atl",
+   "yahoo_cost": 2
   },
   {
    "pick": 141,
    "round": 15,
-   "cost": 11,
+   "cost": 8,
    "team_key": "273.l.16897.t.1",
    "player_key": "273.p.9039",
    "name": "BenJarvus Green-Ellis",
    "position": "RB",
-   "nfl_team": "Cin"
+   "nfl_team": "Cin",
+   "yahoo_cost": 11
   },
   {
    "pick": 142,
    "round": 15,
-   "cost": 0,
+   "cost": 1,
    "team_key": "273.l.16897.t.2",
    "player_key": "273.p.25785",
    "name": "Russell Wilson",
    "position": "QB",
-   "nfl_team": "NYG"
+   "nfl_team": "NYG",
+   "yahoo_cost": 0
   },
   {
    "pick": 143,
    "round": 15,
-   "cost": 0,
+   "cost": 1,
    "team_key": "273.l.16897.t.3",
    "player_key": "273.p.7286",
    "name": "Brandon Jacobs",
    "position": "RB",
-   "nfl_team": "NYG"
+   "nfl_team": "NYG",
+   "yahoo_cost": 0
   },
   {
    "pick": 144,
@@ -3183,37 +3332,41 @@
    "player_key": "273.p.24869",
    "name": "Vincent Brown",
    "position": "WR",
-   "nfl_team": "LAC"
+   "nfl_team": "LAC",
+   "yahoo_cost": 1
   },
   {
    "pick": 145,
    "round": 15,
-   "cost": 25,
+   "cost": 44,
    "team_key": "273.l.16897.t.5",
    "player_key": "273.p.8821",
    "name": "Matt Forte",
    "position": "RB",
-   "nfl_team": "NYJ"
+   "nfl_team": "NYJ",
+   "yahoo_cost": 25
   },
   {
    "pick": 146,
    "round": 15,
-   "cost": 0,
+   "cost": 1,
    "team_key": "273.l.16897.t.6",
    "player_key": "273.p.6765",
    "name": "Kellen Winslow",
    "position": "TE",
-   "nfl_team": "NYJ"
+   "nfl_team": "NYJ",
+   "yahoo_cost": 0
   },
   {
    "pick": 147,
    "round": 15,
-   "cost": 0,
+   "cost": 1,
    "team_key": "273.l.16897.t.7",
    "player_key": "273.p.100012",
    "name": "Chiefs",
    "position": "DEF",
-   "nfl_team": "KC"
+   "nfl_team": "KC",
+   "yahoo_cost": 0
   },
   {
    "pick": 148,
@@ -3223,17 +3376,19 @@
    "player_key": "273.p.7760",
    "name": "Jay Cutler",
    "position": "QB",
-   "nfl_team": "Mia"
+   "nfl_team": "Mia",
+   "yahoo_cost": 1
   },
   {
    "pick": 149,
    "round": 15,
-   "cost": 1,
+   "cost": 2,
    "team_key": "273.l.16897.t.9",
    "player_key": "273.p.7867",
    "name": "Stephen Gostkowski",
    "position": "K",
-   "nfl_team": "Ten"
+   "nfl_team": "Ten",
+   "yahoo_cost": 1
   },
   {
    "pick": 150,
@@ -3243,7 +3398,8 @@
    "player_key": "273.p.9283",
    "name": "Jeremy Maclin",
    "position": "WR",
-   "nfl_team": "Bal"
+   "nfl_team": "Bal",
+   "yahoo_cost": 23
   }
  ],
  "transactions": [
@@ -11542,5 +11698,6 @@
    "tradee_team_key": null,
    "players": []
   }
- ]
+ ],
+ "draft_price_source": "Hunter's Google Sheet"
 }

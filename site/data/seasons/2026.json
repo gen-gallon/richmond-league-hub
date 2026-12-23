@@ -1674,12 +1674,12 @@
     {
      "team_key": "470.l.8049.t.1",
      "points": 0.0,
-     "projected": 132.7
+     "projected": 132.66
     },
     {
      "team_key": "470.l.8049.t.9",
      "points": 0.0,
-     "projected": 125.2
+     "projected": 124.7
     }
    ]
   },
@@ -1694,12 +1694,12 @@
     {
      "team_key": "470.l.8049.t.2",
      "points": 0.0,
-     "projected": 99.37
+     "projected": 99.55
     },
     {
      "team_key": "470.l.8049.t.7",
      "points": 0.0,
-     "projected": 132.98
+     "projected": 133.25
     }
    ]
   },
@@ -1714,12 +1714,12 @@
     {
      "team_key": "470.l.8049.t.3",
      "points": 0.0,
-     "projected": 127.41
+     "projected": 127.44
     },
     {
      "team_key": "470.l.8049.t.4",
      "points": 0.0,
-     "projected": 135.0
+     "projected": 135.06
     }
    ]
   },
@@ -1734,12 +1734,12 @@
     {
      "team_key": "470.l.8049.t.5",
      "points": 0.0,
-     "projected": 140.61
+     "projected": 140.65
     },
     {
      "team_key": "470.l.8049.t.6",
      "points": 0.0,
-     "projected": 138.06
+     "projected": 139.74
     }
    ]
   },
@@ -1754,12 +1754,12 @@
     {
      "team_key": "470.l.8049.t.8",
      "points": 0.0,
-     "projected": 126.78
+     "projected": 126.82
     },
     {
      "team_key": "470.l.8049.t.10",
      "points": 0.0,
-     "projected": 113.44
+     "projected": 113.19
     }
    ]
   }
@@ -3267,6 +3267,26 @@
   }
  ],
  "transactions": [
+  {
+   "id": 337,
+   "type": "commish",
+   "status": "successful",
+   "timestamp": 1797984464,
+   "faab_bid": null,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": []
+  },
+  {
+   "id": 336,
+   "type": "commish",
+   "status": "successful",
+   "timestamp": 1797984464,
+   "faab_bid": null,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": []
+  },
   {
    "id": 335,
    "type": "add/drop",

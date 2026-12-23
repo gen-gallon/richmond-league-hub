@@ -52,7 +52,7 @@ tr:last-child td { border-bottom: 0; }
 .matchup .pts { font-variant-numeric: tabular-nums; font-weight: 600; }
 .matchup .meta { font-size: 12px; color: var(--muted); margin-top: 4px; }
 .controls { display: flex; gap: 10px; align-items: center; margin: 0 0 12px; flex-wrap: wrap; }
-select { font: inherit; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--paper); }
+select { max-width: 100%; font: inherit; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--paper); }
 .champs { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(155px, 1fr)); }
 .champ { padding: 6px 10px; border-left: 3px solid var(--accent-2); font-size: 13px; line-height: 1.35; }
 .champ div { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

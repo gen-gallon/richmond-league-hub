@@ -254,6 +254,17 @@ def test_draft_prices_override_and_undo():
     assert s["draft"][0] == {"player_key": "a", "cost": 5} and "draft_price_source" not in s
 
 
+def test_draft_fix_swaps_a_mistyped_player_and_undoes():
+    wrong = {"player_key": "g", "name": "George Bryan", "position": "TE", "nfl_team": "Cle", "cost": 0}
+    right = {"player_key": "m", "name": "Matt Bryant", "position": "K", "nfl_team": None}
+    s = {"season": 2012, "draft": [dict(wrong)]}
+    for _ in range(2):
+        build.apply_draft_prices([s], {2012: {"source": "Sheet", "prices": {"g": 1}, "fixes": {"g": right}}})
+        assert {k: s["draft"][0][k] for k in right} == right and s["draft"][0]["cost"] == 1
+    build.apply_draft_prices([s], {})
+    assert s["draft"][0] == wrong
+
+
 def test_draft_price_file_fits_real_rosters():
     """Every price belongs to a real pick, covers the whole draft, and keeps each team within $200."""
     overrides = build.read_draft_prices()
@@ -262,6 +273,7 @@ def test_draft_price_file_fits_real_rosters():
         saved = build.load_json(build.SEASONS / f"{season}.json")
         if not saved or saved.get("demo"):
             continue
+        build.apply_draft_prices([saved], {})                # back to Yahoo's own picks
         spent = {}
         for d in saved["draft"]:
             spent[d["team_key"]] = spent.get(d["team_key"], 0) + entry["prices"][d["player_key"]]

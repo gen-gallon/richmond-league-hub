@@ -16,7 +16,7 @@ async function getJSON(path) {
   return cache[path];
 }
 
-const state = { index: null, history: null, owners: {}, eras: new Set(), sort: {}, draftPos: "" };
+const state = { index: null, history: null, owners: {}, eras: new Set(), sort: {}, draftPos: "", draftOwner: "" };
 const ownerName = (id) => state.owners[id]?.name ?? "Unknown";
 
 // A cell is HTML, or [HTML, sort value] when the text itself doesn't sort properly.
@@ -314,12 +314,13 @@ function draftNote(season) {
 }
 
 // Auction years rank by price; snake years by pick order. Players listed at two positions count for both.
-function draftTable(season, pos) {
+function draftTable(season, pos, ownerId) {
   const byKey = Object.fromEntries(season.standings.map((t) => [t.team_key, t]));
   const auction = season.settings?.is_auction_draft;
-  const draft = season.draft.filter((d) => !pos || (d.position ?? "").split(",").includes(pos))
+  const draft = season.draft.filter((d) => (!pos || (d.position ?? "").split(",").includes(pos))
+      && (!ownerId || byKey[d.team_key]?.owner_id === ownerId))
     .sort((a, b) => (auction && (b.cost ?? 0) - (a.cost ?? 0)) || a.pick - b.pick).slice(0, DRAFT_TOP);
-  if (!draft.length) return `<p class="muted">No draft data.</p>`;
+  if (!draft.length) return `<p class="muted">${season.draft.length ? "No players drafted at this position." : "No draft data."}</p>`;
   return table(auction ? "auction" : "snake",
     [{ label: auction ? "#" : "Pick", initial: "asc" }, { label: "Player" }, { label: "Pos" }, { label: "Team" }, { label: auction ? "Cost" : "Rd", num: true, asc: !auction }],
     draft.map((d, i) => [auction ? i + 1 : d.pick, textCell(d.name ?? d.player_key), textCell(d.position ?? ""), textCell(byKey[d.team_key]?.name ?? ""),
@@ -329,16 +330,20 @@ function draftTable(season, pos) {
 async function renderPastSeason(year) {
   const s = await getJSON(`data/seasons/${year}.json`);
   const options = Object.entries(POSITIONS).map(([k, label]) => `<option value="${k}" ${k === state.draftPos ? "selected" : ""}>${label}</option>`).join("");
+  // The team filter follows the person from year to year, since team names change.
+  const owner = s.standings.some((t) => t.owner_id === state.draftOwner) ? state.draftOwner : "";
+  const teams = [...s.standings].sort((a, b) => a.owner_name.localeCompare(b.owner_name))
+    .map((t) => `<option value="${esc(t.owner_id)}" ${t.owner_id === owner ? "selected" : ""}>${esc(`${t.owner_name} · ${t.name}`)}</option>`).join("");
   $("#past").innerHTML = `<h2>${s.season}: ${esc(s.name)}</h2>${standingsTable("past", s, { final: s.is_finished })}
     <h2>${s.settings?.is_auction_draft ? "Top Auction Prices" : "Top Draft Picks"}</h2>
     ${draftNote(s)}
     ${pricesMissing(s) ? "" : `<div class="controls"><label for="draft-pos">Show top ${DRAFT_TOP}</label>
-      <select id="draft-pos"><option value="">Overall</option>${options}</select></div>
-    <div id="draft">${draftTable(s, state.draftPos)}</div>`}`;
-  $("#draft-pos")?.addEventListener("change", (e) => {
-    state.draftPos = e.target.value;
-    $("#draft").innerHTML = draftTable(s, state.draftPos);
-  });
+      <select id="draft-pos"><option value="">All positions</option>${options}</select>
+      <select id="draft-team" aria-label="Team"><option value="">All teams</option>${teams}</select></div>
+    <div id="draft">${draftTable(s, state.draftPos, owner)}</div>`}`;
+  const redraw = () => { $("#draft").innerHTML = draftTable(s, $("#draft-pos").value, $("#draft-team").value); };
+  $("#draft-pos")?.addEventListener("change", (e) => { state.draftPos = e.target.value; redraw(); });
+  $("#draft-team")?.addEventListener("change", (e) => { state.draftOwner = e.target.value; redraw(); });
 }
 
 function renderSeasons() {

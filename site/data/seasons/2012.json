@@ -2564,11 +2564,17 @@
    "round": 8,
    "cost": 1,
    "team_key": "273.l.16897.t.5",
-   "player_key": "273.p.26062",
-   "name": "George Bryan",
-   "position": "TE",
-   "nfl_team": "Cle",
-   "yahoo_cost": 0
+   "player_key": "273.p.6243",
+   "name": "Matt Bryant",
+   "position": "K",
+   "nfl_team": null,
+   "yahoo_cost": 0,
+   "yahoo_player": {
+    "player_key": "273.p.26062",
+    "name": "George Bryan",
+    "position": "TE",
+    "nfl_team": "Cle"
+   }
   },
   {
    "pick": 76,

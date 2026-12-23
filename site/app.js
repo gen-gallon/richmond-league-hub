@@ -299,9 +299,19 @@ function renderRecords() {
 const POSITIONS = { QB: "Quarterbacks", RB: "Running backs", WR: "Wide receivers", TE: "Tight ends", K: "Kickers", DEF: "Defenses" };
 const DRAFT_TOP = 30;
 
-// Offline auctions ("self") were entered into Yahoo afterward without the real prices, so don't show them.
-// Offline snake drafts are fine: their pick order was entered correctly.
-const pricesMissing = (season) => season.settings?.is_auction_draft && season.settings.draft_type === "self";
+// Yahoo's draft_type: "live" is Yahoo's own draft room; "self" was held offline and typed into Yahoo afterward.
+const heldOffline = (season) => season.settings?.draft_type === "self";
+// Yahoo's costs for offline auctions aren't the real bids, so show prices only when we have them from a draft sheet.
+const pricesMissing = (season) => season.settings?.is_auction_draft && heldOffline(season) && !season.draft_price_source;
+
+function draftNote(season) {
+  if (!season.settings?.draft_type) return "";
+  const detail = !heldOffline(season) ? "Held in Yahoo's draft room."
+    : !season.settings.is_auction_draft ? "Picks were entered into Yahoo afterward."
+    : season.draft_price_source ? `Prices from ${esc(season.draft_price_source)}.`
+    : "Yahoo does not have the real prices.";
+  return `<p class="muted"><span class="pill">${heldOffline(season) ? "Offline draft" : "Online draft"}</span> ${detail}</p>`;
+}
 
 // Auction years rank by price; snake years by pick order. Players listed at two positions count for both.
 function draftTable(season, pos) {
@@ -321,7 +331,8 @@ async function renderPastSeason(year) {
   const options = Object.entries(POSITIONS).map(([k, label]) => `<option value="${k}" ${k === state.draftPos ? "selected" : ""}>${label}</option>`).join("");
   $("#past").innerHTML = `<h2>${s.season}: ${esc(s.name)}</h2>${standingsTable("past", s, { final: s.is_finished })}
     <h2>${s.settings?.is_auction_draft ? "Top Auction Prices" : "Top Draft Picks"}</h2>
-    ${pricesMissing(s) ? `<p class="muted">This auction was held offline, and Yahoo does not have the real prices.</p>` : `<div class="controls"><label for="draft-pos">Show top ${DRAFT_TOP}</label>
+    ${draftNote(s)}
+    ${pricesMissing(s) ? "" : `<div class="controls"><label for="draft-pos">Show top ${DRAFT_TOP}</label>
       <select id="draft-pos"><option value="">Overall</option>${options}</select></div>
     <div id="draft">${draftTable(s, state.draftPos)}</div>`}`;
   $("#draft-pos")?.addEventListener("change", (e) => {

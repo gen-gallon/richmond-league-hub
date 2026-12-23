@@ -156,9 +156,46 @@ def write_owner_map(rows: list[dict], path: Path = OWNER_MAP) -> None:
         w.writerows(rows)
 
 
+DRAFT_PRICES = CONFIG / "draft_prices.csv"
+
+
+def read_draft_prices(path: Path = DRAFT_PRICES) -> dict[int, dict]:
+    """season -> {"source": sheet name, "prices": {player_key: price}} for auctions held outside Yahoo."""
+    if not path.exists():
+        return {}
+    out: dict[int, dict] = {}
+    with path.open(newline="", encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f):
+            try:
+                season, price = int(r["season"]), int(r["price"])
+            except (KeyError, TypeError, ValueError):
+                continue
+            entry = out.setdefault(season, {"source": (r.get("source") or "").strip(), "prices": {}})
+            entry["prices"][(r.get("player_key") or "").strip()] = price
+    return out
+
+
+def apply_draft_prices(seasons: list[dict], overrides: dict[int, dict]) -> None:
+    """Replace Yahoo's costs with the real bids. Yahoo's own number is kept as yahoo_cost, so this can re-run safely."""
+    for s in seasons:
+        entry = overrides.get(s["season"], {"source": None, "prices": {}})
+        left = dict(entry["prices"])
+        for d in s.get("draft") or []:
+            yahoo_cost = d.pop("yahoo_cost", d.get("cost"))
+            d["cost"] = yahoo_cost
+            if d.get("player_key") in left:
+                d["cost"], d["yahoo_cost"] = left.pop(d["player_key"]), yahoo_cost
+        s.pop("draft_price_source", None)
+        if entry["prices"]:
+            s["draft_price_source"] = entry["source"]
+        if left:
+            log.warning("Season %s: %d prices in draft_prices.csv match no Yahoo pick: %s", s["season"], len(left), sorted(left))
+
+
 def write_outputs(seasons: list[dict], demo: bool = False) -> None:
     """Write index.json and history.json from season dicts (already saved individually)."""
     map_rows = apply_owner_map(seasons, {} if demo else read_owner_map())
+    apply_draft_prices(seasons, {} if demo else read_draft_prices())
     for s in seasons:
         write_json(SEASONS / f"{s['season']}.json", s)
     seasons = sorted(seasons, key=lambda s: s["season"])

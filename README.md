@@ -33,8 +33,9 @@ GitHub Actions (every 4h) ──> ingest/ (Python) ──> Yahoo Fantasy API (re
   shaded by net wins (green = ahead, white = even, red = behind). Consolation games are excluded.
 - **Records:** season records (including most moves and most trades) and single-game records.
 - **Past Seasons:** final standings, plus the top 30 auction prices (or draft picks in snake years), overall or by position.
-  Prices are hidden for 2012, 2014, 2015, 2018 and 2019. Those auctions were held offline (`draft_type` is `self`),
-  and the costs Yahoo returns aren't the real bids: team totals run from $157 to $301 against a $200 budget.
+  Each year is labeled **Online draft** (Yahoo's draft room, `draft_type` is `live`) or **Offline draft** (`self`).
+  Offline auctions (2012, 2014, 2015, 2018, 2019) use the real bids from the league's draft-day Google Sheets,
+  because the costs Yahoo returns for them are wrong. See [Offline auction prices](#offline-auction-prices).
 - **Playoff Odds & Simulator** and **Auction Value Return:** under construction.
 
 Things to know when changing them:
@@ -91,6 +92,15 @@ unconfirmed; if a nickname is unchanged it carries over automatically, otherwise
 - A name typed in one row also applies to other seasons with the same Yahoo account or the same nickname.
 - Rows nobody has confirmed are shown under that season's Yahoo nickname, and hidden profiles as
   "Hidden manager (year)".
+
+## Offline auction prices
+
+`config/draft_prices.csv` has one row per player for each offline auction. On every run the **price** column replaces
+Yahoo's cost for that player, matched by `player_key`. Yahoo's number is kept in the season file as `yahoo_cost`.
+
+- To fix a price, edit the CSV on GitHub and commit. The next run applies it.
+- **source** is what the site shows as the origin of the prices.
+- An offline auction with no rows here shows no prices.
 
 ## Local development
 

@@ -50,7 +50,7 @@
    "nickname": "gtb",
    "account_id": null,
    "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/b38f46e3afc242d509f786f22e91adcc9b156947ebe544c2d99f849f1e010d70.jpg",
-   "moves": 30,
+   "moves": 31,
    "trades": 0,
    "rank": 2,
    "playoff_seed": 2,
@@ -90,7 +90,7 @@
    "nickname": "Stephen",
    "account_id": null,
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
-   "moves": 17,
+   "moves": 18,
    "trades": 0,
    "rank": 4,
    "playoff_seed": 4,
@@ -130,7 +130,7 @@
    "nickname": "Jason",
    "account_id": null,
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_9_j.png",
-   "moves": 39,
+   "moves": 41,
    "trades": 0,
    "rank": 6,
    "playoff_seed": 6,
@@ -1674,12 +1674,12 @@
     {
      "team_key": "470.l.8049.t.1",
      "points": 0.0,
-     "projected": 132.61
+     "projected": 132.71
     },
     {
      "team_key": "470.l.8049.t.9",
      "points": 0.0,
-     "projected": 125.03
+     "projected": 125.0
     }
    ]
   },
@@ -1694,12 +1694,12 @@
     {
      "team_key": "470.l.8049.t.2",
      "points": 0.0,
-     "projected": 99.54
+     "projected": 99.55
     },
     {
      "team_key": "470.l.8049.t.7",
      "points": 0.0,
-     "projected": 133.15
+     "projected": 133.23
     }
    ]
   },
@@ -1719,7 +1719,7 @@
     {
      "team_key": "470.l.8049.t.4",
      "points": 0.0,
-     "projected": 134.74
+     "projected": 134.7
     }
    ]
   },
@@ -1734,12 +1734,12 @@
     {
      "team_key": "470.l.8049.t.5",
      "points": 0.0,
-     "projected": 140.65
+     "projected": 132.76
     },
     {
      "team_key": "470.l.8049.t.6",
      "points": 0.0,
-     "projected": 137.63
+     "projected": 140.99
     }
    ]
   },
@@ -1754,12 +1754,12 @@
     {
      "team_key": "470.l.8049.t.8",
      "points": 0.0,
-     "projected": 126.74
+     "projected": 126.57
     },
     {
      "team_key": "470.l.8049.t.10",
      "points": 0.0,
-     "projected": 113.23
+     "projected": 113.26
     }
    ]
   }
@@ -3267,6 +3267,130 @@
   }
  ],
  "transactions": [
+  {
+   "id": 342,
+   "type": "add/drop",
+   "status": "successful",
+   "timestamp": 1798017183,
+   "faab_bid": 0,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "Matt Gay",
+     "position": "K",
+     "nfl_team": "LV",
+     "action": "add",
+     "source_type": "waivers",
+     "source_team_key": null,
+     "destination_type": "team",
+     "destination_team_key": "470.l.8049.t.6"
+    },
+    {
+     "name": "Spencer Shrader",
+     "position": "K",
+     "nfl_team": "Ind",
+     "action": "drop",
+     "source_type": "team",
+     "source_team_key": "470.l.8049.t.6",
+     "destination_type": "waivers",
+     "destination_team_key": null
+    }
+   ]
+  },
+  {
+   "id": 341,
+   "type": "add/drop",
+   "status": "successful",
+   "timestamp": 1798017183,
+   "faab_bid": 0,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "Panthers",
+     "position": "DEF",
+     "nfl_team": "Car",
+     "action": "add",
+     "source_type": "waivers",
+     "source_team_key": null,
+     "destination_type": "team",
+     "destination_team_key": "470.l.8049.t.5"
+    },
+    {
+     "name": "Buccaneers",
+     "position": "DEF",
+     "nfl_team": "TB",
+     "action": "drop",
+     "source_type": "team",
+     "source_team_key": "470.l.8049.t.5",
+     "destination_type": "waivers",
+     "destination_team_key": null
+    }
+   ]
+  },
+  {
+   "id": 340,
+   "type": "add/drop",
+   "status": "successful",
+   "timestamp": 1798017183,
+   "faab_bid": 5,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "Harrison Wallace III",
+     "position": "WR",
+     "nfl_team": "Ari",
+     "action": "add",
+     "source_type": "waivers",
+     "source_team_key": null,
+     "destination_type": "team",
+     "destination_team_key": "470.l.8049.t.5"
+    },
+    {
+     "name": "Ted Hurst III",
+     "position": "WR",
+     "nfl_team": "TB",
+     "action": "drop",
+     "source_type": "team",
+     "source_team_key": "470.l.8049.t.5",
+     "destination_type": "waivers",
+     "destination_team_key": null
+    }
+   ]
+  },
+  {
+   "id": 339,
+   "type": "add/drop",
+   "status": "successful",
+   "timestamp": 1798017183,
+   "faab_bid": 26,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "Emanuel Wilson",
+     "position": "RB",
+     "nfl_team": "Sea",
+     "action": "add",
+     "source_type": "waivers",
+     "source_team_key": null,
+     "destination_type": "team",
+     "destination_team_key": "470.l.8049.t.3"
+    },
+    {
+     "name": "Chig Okonkwo",
+     "position": "TE",
+     "nfl_team": "Was",
+     "action": "drop",
+     "source_type": "team",
+     "source_team_key": "470.l.8049.t.3",
+     "destination_type": "waivers",
+     "destination_team_key": null
+    }
+   ]
+  },
   {
    "id": 338,
    "type": "drop",

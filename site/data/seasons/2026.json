@@ -1679,7 +1679,7 @@
     {
      "team_key": "470.l.8049.t.9",
      "points": 0.0,
-     "projected": 124.7
+     "projected": 124.65
     }
    ]
   },
@@ -1694,12 +1694,12 @@
     {
      "team_key": "470.l.8049.t.2",
      "points": 0.0,
-     "projected": 99.55
+     "projected": 99.5
     },
     {
      "team_key": "470.l.8049.t.7",
      "points": 0.0,
-     "projected": 133.25
+     "projected": 133.28
     }
    ]
   },
@@ -1719,7 +1719,7 @@
     {
      "team_key": "470.l.8049.t.4",
      "points": 0.0,
-     "projected": 135.06
+     "projected": 135.12
     }
    ]
   },
@@ -1734,12 +1734,12 @@
     {
      "team_key": "470.l.8049.t.5",
      "points": 0.0,
-     "projected": 140.65
+     "projected": 140.66
     },
     {
      "team_key": "470.l.8049.t.6",
      "points": 0.0,
-     "projected": 139.74
+     "projected": 139.73
     }
    ]
   },
@@ -1754,7 +1754,7 @@
     {
      "team_key": "470.l.8049.t.8",
      "points": 0.0,
-     "projected": 126.82
+     "projected": 126.83
     },
     {
      "team_key": "470.l.8049.t.10",
@@ -3267,6 +3267,27 @@
   }
  ],
  "transactions": [
+  {
+   "id": 338,
+   "type": "drop",
+   "status": "successful",
+   "timestamp": 1797999744,
+   "faab_bid": null,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "Saints",
+     "position": "DEF",
+     "nfl_team": "NO",
+     "action": "drop",
+     "source_type": "team",
+     "source_team_key": "470.l.8049.t.6",
+     "destination_type": "waivers",
+     "destination_team_key": null
+    }
+   ]
+  },
   {
    "id": 337,
    "type": "commish",

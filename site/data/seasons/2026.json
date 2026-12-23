@@ -50,7 +50,7 @@
    "nickname": "gtb",
    "account_id": null,
    "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/b38f46e3afc242d509f786f22e91adcc9b156947ebe544c2d99f849f1e010d70.jpg",
-   "moves": 31,
+   "moves": 32,
    "trades": 0,
    "rank": 2,
    "playoff_seed": 2,
@@ -130,7 +130,7 @@
    "nickname": "Jason",
    "account_id": null,
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_9_j.png",
-   "moves": 41,
+   "moves": 42,
    "trades": 0,
    "rank": 6,
    "playoff_seed": 6,
@@ -1674,12 +1674,12 @@
     {
      "team_key": "470.l.8049.t.1",
      "points": 0.0,
-     "projected": 132.71
+     "projected": 132.13
     },
     {
      "team_key": "470.l.8049.t.9",
      "points": 0.0,
-     "projected": 125.0
+     "projected": 124.78
     }
    ]
   },
@@ -1694,12 +1694,12 @@
     {
      "team_key": "470.l.8049.t.2",
      "points": 0.0,
-     "projected": 99.55
+     "projected": 99.59
     },
     {
      "team_key": "470.l.8049.t.7",
      "points": 0.0,
-     "projected": 133.23
+     "projected": 133.46
     }
    ]
   },
@@ -1714,12 +1714,12 @@
     {
      "team_key": "470.l.8049.t.3",
      "points": 0.0,
-     "projected": 127.52
+     "projected": 130.31
     },
     {
      "team_key": "470.l.8049.t.4",
      "points": 0.0,
-     "projected": 134.7
+     "projected": 134.78
     }
    ]
   },
@@ -1734,12 +1734,12 @@
     {
      "team_key": "470.l.8049.t.5",
      "points": 0.0,
-     "projected": 132.76
+     "projected": 142.14
     },
     {
      "team_key": "470.l.8049.t.6",
      "points": 0.0,
-     "projected": 140.99
+     "projected": 141.66
     }
    ]
   },
@@ -1754,12 +1754,12 @@
     {
      "team_key": "470.l.8049.t.8",
      "points": 0.0,
-     "projected": 126.57
+     "projected": 126.44
     },
     {
      "team_key": "470.l.8049.t.10",
      "points": 0.0,
-     "projected": 113.26
+     "projected": 113.27
     }
    ]
   }
@@ -3267,6 +3267,68 @@
   }
  ],
  "transactions": [
+  {
+   "id": 345,
+   "type": "add/drop",
+   "status": "successful",
+   "timestamp": 1798043180,
+   "faab_bid": null,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "Tommy DeVito",
+     "position": "QB",
+     "nfl_team": "NE",
+     "action": "add",
+     "source_type": "freeagents",
+     "source_team_key": null,
+     "destination_type": "team",
+     "destination_team_key": "470.l.8049.t.6"
+    },
+    {
+     "name": "Bills",
+     "position": "DEF",
+     "nfl_team": "Buf",
+     "action": "drop",
+     "source_type": "team",
+     "source_team_key": "470.l.8049.t.6",
+     "destination_type": "waivers",
+     "destination_team_key": null
+    }
+   ]
+  },
+  {
+   "id": 344,
+   "type": "add/drop",
+   "status": "successful",
+   "timestamp": 1798034548,
+   "faab_bid": null,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "Samaje Perine",
+     "position": "RB",
+     "nfl_team": "Cin",
+     "action": "add",
+     "source_type": "freeagents",
+     "source_team_key": null,
+     "destination_type": "team",
+     "destination_team_key": "470.l.8049.t.5"
+    },
+    {
+     "name": "Raheim Sanders",
+     "position": "RB",
+     "nfl_team": "Cle",
+     "action": "drop",
+     "source_type": "team",
+     "source_team_key": "470.l.8049.t.5",
+     "destination_type": "waivers",
+     "destination_team_key": null
+    }
+   ]
+  },
   {
    "id": 342,
    "type": "add/drop",

@@ -50,7 +50,7 @@
    "nickname": "gtb",
    "account_id": null,
    "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/b38f46e3afc242d509f786f22e91adcc9b156947ebe544c2d99f849f1e010d70.jpg",
-   "moves": 32,
+   "moves": 33,
    "trades": 0,
    "rank": 2,
    "playoff_seed": 2,
@@ -1673,13 +1673,13 @@
    "teams": [
     {
      "team_key": "470.l.8049.t.1",
-     "points": 42.26,
-     "projected": 131.76
+     "points": 48.76,
+     "projected": 131.79
     },
     {
      "team_key": "470.l.8049.t.9",
      "points": 29.26,
-     "projected": 118.98
+     "projected": 118.78
     }
    ]
   },
@@ -1698,8 +1698,8 @@
     },
     {
      "team_key": "470.l.8049.t.7",
-     "points": 45.4,
-     "projected": 134.33
+     "points": 57.28,
+     "projected": 134.07
     }
    ]
   },
@@ -1713,13 +1713,13 @@
    "teams": [
     {
      "team_key": "470.l.8049.t.3",
-     "points": 111.78,
-     "projected": 129.72
+     "points": 123.88,
+     "projected": 129.7
     },
     {
      "team_key": "470.l.8049.t.4",
      "points": 6.2,
-     "projected": 136.82
+     "projected": 136.6
     }
    ]
   },
@@ -1734,12 +1734,12 @@
     {
      "team_key": "470.l.8049.t.5",
      "points": 14.5,
-     "projected": 145.24
+     "projected": 145.29
     },
     {
      "team_key": "470.l.8049.t.6",
-     "points": 41.9,
-     "projected": 143.59
+     "points": 52.4,
+     "projected": 143.28
     }
    ]
   },
@@ -1754,12 +1754,12 @@
     {
      "team_key": "470.l.8049.t.8",
      "points": 11.7,
-     "projected": 115.34
+     "projected": 115.38
     },
     {
      "team_key": "470.l.8049.t.10",
      "points": 14.6,
-     "projected": 108.76
+     "projected": 108.81
     }
    ]
   }
@@ -3267,6 +3267,27 @@
   }
  ],
  "transactions": [
+  {
+   "id": 346,
+   "type": "add",
+   "status": "successful",
+   "timestamp": 1798327664,
+   "faab_bid": null,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "Jaguars",
+     "position": "DEF",
+     "nfl_team": "Jax",
+     "action": "add",
+     "source_type": "freeagents",
+     "source_team_key": null,
+     "destination_type": "team",
+     "destination_team_key": "470.l.8049.t.6"
+    }
+   ]
+  },
   {
    "id": 345,
    "type": "add/drop",

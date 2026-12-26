@@ -1673,13 +1673,13 @@
    "teams": [
     {
      "team_key": "470.l.8049.t.1",
-     "points": 13.76,
-     "projected": 132.2
+     "points": 28.26,
+     "projected": 132.26
     },
     {
      "team_key": "470.l.8049.t.9",
-     "points": 22.58,
-     "projected": 119.99
+     "points": 29.26,
+     "projected": 111.6
     }
    ]
   },
@@ -1693,13 +1693,13 @@
    "teams": [
     {
      "team_key": "470.l.8049.t.2",
-     "points": 11.7,
-     "projected": 102.87
+     "points": 19.1,
+     "projected": 102.84
     },
     {
      "team_key": "470.l.8049.t.7",
-     "points": 0.0,
-     "projected": 133.8
+     "points": 45.4,
+     "projected": 133.87
     }
    ]
   },
@@ -1713,13 +1713,13 @@
    "teams": [
     {
      "team_key": "470.l.8049.t.3",
-     "points": 20.6,
-     "projected": 129.29
+     "points": 96.38,
+     "projected": 129.31
     },
     {
      "team_key": "470.l.8049.t.4",
      "points": 6.2,
-     "projected": 134.98
+     "projected": 135.39
     }
    ]
   },
@@ -1734,7 +1734,7 @@
     {
      "team_key": "470.l.8049.t.5",
      "points": 14.5,
-     "projected": 145.21
+     "projected": 145.15
     },
     {
      "team_key": "470.l.8049.t.6",
@@ -1753,13 +1753,13 @@
    "teams": [
     {
      "team_key": "470.l.8049.t.8",
-     "points": 7.56,
-     "projected": 126.48
+     "points": 11.7,
+     "projected": 114.82
     },
     {
      "team_key": "470.l.8049.t.10",
      "points": 4.6,
-     "projected": 108.15
+     "projected": 108.35
     }
    ]
   }

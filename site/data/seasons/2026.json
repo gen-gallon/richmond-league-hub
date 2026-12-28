@@ -90,7 +90,7 @@
    "nickname": "Stephen",
    "account_id": null,
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_1.png",
-   "moves": 18,
+   "moves": 19,
    "trades": 0,
    "rank": 4,
    "playoff_seed": 4,
@@ -1673,13 +1673,13 @@
    "teams": [
     {
      "team_key": "470.l.8049.t.1",
-     "points": 77.42,
-     "projected": 131.92
+     "points": 95.98,
+     "projected": 131.97
     },
     {
      "team_key": "470.l.8049.t.9",
-     "points": 81.46,
-     "projected": 121.41
+     "points": 97.16,
+     "projected": 121.64
     }
    ]
   },
@@ -1693,13 +1693,13 @@
    "teams": [
     {
      "team_key": "470.l.8049.t.2",
-     "points": 58.9,
-     "projected": 110.38
+     "points": 70.1,
+     "projected": 110.49
     },
     {
      "team_key": "470.l.8049.t.7",
-     "points": 109.88,
-     "projected": 134.42
+     "points": 171.16,
+     "projected": 134.6
     }
    ]
   },
@@ -1713,13 +1713,13 @@
    "teams": [
     {
      "team_key": "470.l.8049.t.3",
-     "points": 129.88,
-     "projected": 130.14
+     "points": 144.38,
+     "projected": 130.24
     },
     {
      "team_key": "470.l.8049.t.4",
-     "points": 99.52,
-     "projected": 136.31
+     "points": 115.52,
+     "projected": 136.34
     }
    ]
   },
@@ -1733,13 +1733,13 @@
    "teams": [
     {
      "team_key": "470.l.8049.t.5",
-     "points": 55.0,
-     "projected": 145.55
+     "points": 116.22,
+     "projected": 146.16
     },
     {
      "team_key": "470.l.8049.t.6",
-     "points": 61.76,
-     "projected": 144.35
+     "points": 89.06,
+     "projected": 144.51
     }
    ]
   },
@@ -1753,13 +1753,13 @@
    "teams": [
     {
      "team_key": "470.l.8049.t.8",
-     "points": 31.7,
-     "projected": 115.93
+     "points": 75.14,
+     "projected": 115.94
     },
     {
      "team_key": "470.l.8049.t.10",
-     "points": 28.0,
-     "projected": 109.41
+     "points": 85.12,
+     "projected": 109.47
     }
    ]
   }
@@ -3267,6 +3267,37 @@
   }
  ],
  "transactions": [
+  {
+   "id": 347,
+   "type": "add/drop",
+   "status": "successful",
+   "timestamp": 1798415807,
+   "faab_bid": null,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "Malachi Fields",
+     "position": "WR",
+     "nfl_team": "NYG",
+     "action": "add",
+     "source_type": "freeagents",
+     "source_team_key": null,
+     "destination_type": "team",
+     "destination_team_key": "470.l.8049.t.3"
+    },
+    {
+     "name": "Brenton Strange",
+     "position": "TE",
+     "nfl_team": "Jax",
+     "action": "drop",
+     "source_type": "team",
+     "source_team_key": "470.l.8049.t.3",
+     "destination_type": "waivers",
+     "destination_team_key": null
+    }
+   ]
+  },
   {
    "id": 346,
    "type": "add",

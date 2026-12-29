@@ -1774,12 +1774,12 @@
     {
      "team_key": "470.l.8049.t.2",
      "points": 0.0,
-     "projected": 88.15
+     "projected": 95.69
     },
     {
      "team_key": "470.l.8049.t.8",
      "points": 0.0,
-     "projected": 119.27
+     "projected": 125.74
     }
    ]
   },
@@ -1794,12 +1794,12 @@
     {
      "team_key": "470.l.8049.t.3",
      "points": 0.0,
-     "projected": 128.83
+     "projected": 131.34
     },
     {
      "team_key": "470.l.8049.t.5",
      "points": 0.0,
-     "projected": 129.63
+     "projected": 138.29
     }
    ]
   },
@@ -1814,12 +1814,12 @@
     {
      "team_key": "470.l.8049.t.4",
      "points": 0.0,
-     "projected": 125.65
+     "projected": 130.78
     },
     {
      "team_key": "470.l.8049.t.6",
      "points": 0.0,
-     "projected": 131.49
+     "projected": 137.83
     }
    ]
   },
@@ -1834,12 +1834,12 @@
     {
      "team_key": "470.l.8049.t.7",
      "points": 0.0,
-     "projected": 132.36
+     "projected": 134.32
     },
     {
      "team_key": "470.l.8049.t.10",
      "points": 0.0,
-     "projected": 108.76
+     "projected": 114.31
     }
    ]
   }
@@ -3347,6 +3347,48 @@
   }
  ],
  "transactions": [
+  {
+   "id": 349,
+   "type": "drop",
+   "status": "successful",
+   "timestamp": 1798548308,
+   "faab_bid": null,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "Panthers",
+     "position": "DEF",
+     "nfl_team": "Car",
+     "action": "drop",
+     "source_type": "team",
+     "source_team_key": "470.l.8049.t.5",
+     "destination_type": "waivers",
+     "destination_team_key": null
+    }
+   ]
+  },
+  {
+   "id": 348,
+   "type": "drop",
+   "status": "successful",
+   "timestamp": 1798547965,
+   "faab_bid": null,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "Texans",
+     "position": "DEF",
+     "nfl_team": "Hou",
+     "action": "drop",
+     "source_type": "team",
+     "source_team_key": "470.l.8049.t.6",
+     "destination_type": "waivers",
+     "destination_team_key": null
+    }
+   ]
+  },
   {
    "id": 347,
    "type": "add/drop",

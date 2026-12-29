@@ -6,7 +6,7 @@
  "num_teams": 10,
  "start_week": 1,
  "end_week": 17,
- "current_week": 16,
+ "current_week": 17,
  "is_finished": false,
  "draft_status": "postdraft",
  "scoring_type": "head",
@@ -1665,11 +1665,11 @@
   },
   {
    "week": 16,
-   "status": "midevent",
+   "status": "postevent",
    "is_playoffs": true,
    "is_consolation": false,
    "is_tied": false,
-   "winner_team_key": null,
+   "winner_team_key": "470.l.8049.t.9",
    "teams": [
     {
      "team_key": "470.l.8049.t.1",
@@ -1685,15 +1685,15 @@
   },
   {
    "week": 16,
-   "status": "midevent",
+   "status": "postevent",
    "is_playoffs": true,
    "is_consolation": true,
    "is_tied": false,
-   "winner_team_key": null,
+   "winner_team_key": "470.l.8049.t.7",
    "teams": [
     {
      "team_key": "470.l.8049.t.2",
-     "points": 72.6,
+     "points": 74.1,
      "projected": 110.64
     },
     {
@@ -1705,35 +1705,35 @@
   },
   {
    "week": 16,
-   "status": "midevent",
+   "status": "postevent",
    "is_playoffs": true,
    "is_consolation": false,
    "is_tied": false,
-   "winner_team_key": null,
+   "winner_team_key": "470.l.8049.t.3",
    "teams": [
     {
      "team_key": "470.l.8049.t.3",
-     "points": 152.88,
+     "points": 159.28,
      "projected": 130.19
     },
     {
      "team_key": "470.l.8049.t.4",
-     "points": 125.88,
+     "points": 128.52,
      "projected": 136.36
     }
    ]
   },
   {
    "week": 16,
-   "status": "midevent",
+   "status": "postevent",
    "is_playoffs": true,
    "is_consolation": false,
    "is_tied": false,
-   "winner_team_key": null,
+   "winner_team_key": "470.l.8049.t.5",
    "teams": [
     {
      "team_key": "470.l.8049.t.5",
-     "points": 144.32,
+     "points": 151.62,
      "projected": 147.97
     },
     {
@@ -1745,11 +1745,11 @@
   },
   {
    "week": 16,
-   "status": "midevent",
+   "status": "postevent",
    "is_playoffs": true,
    "is_consolation": true,
    "is_tied": false,
-   "winner_team_key": null,
+   "winner_team_key": "470.l.8049.t.10",
    "teams": [
     {
      "team_key": "470.l.8049.t.8",
@@ -1758,8 +1758,88 @@
     },
     {
      "team_key": "470.l.8049.t.10",
-     "points": 89.62,
+     "points": 90.22,
      "projected": 109.37
+    }
+   ]
+  },
+  {
+   "week": 17,
+   "status": "midevent",
+   "is_playoffs": true,
+   "is_consolation": true,
+   "is_tied": false,
+   "winner_team_key": null,
+   "teams": [
+    {
+     "team_key": "470.l.8049.t.2",
+     "points": 0.0,
+     "projected": 88.15
+    },
+    {
+     "team_key": "470.l.8049.t.8",
+     "points": 0.0,
+     "projected": 119.27
+    }
+   ]
+  },
+  {
+   "week": 17,
+   "status": "midevent",
+   "is_playoffs": true,
+   "is_consolation": false,
+   "is_tied": false,
+   "winner_team_key": null,
+   "teams": [
+    {
+     "team_key": "470.l.8049.t.3",
+     "points": 0.0,
+     "projected": 128.83
+    },
+    {
+     "team_key": "470.l.8049.t.5",
+     "points": 0.0,
+     "projected": 129.63
+    }
+   ]
+  },
+  {
+   "week": 17,
+   "status": "midevent",
+   "is_playoffs": true,
+   "is_consolation": false,
+   "is_tied": false,
+   "winner_team_key": null,
+   "teams": [
+    {
+     "team_key": "470.l.8049.t.4",
+     "points": 0.0,
+     "projected": 125.65
+    },
+    {
+     "team_key": "470.l.8049.t.6",
+     "points": 0.0,
+     "projected": 131.49
+    }
+   ]
+  },
+  {
+   "week": 17,
+   "status": "midevent",
+   "is_playoffs": true,
+   "is_consolation": true,
+   "is_tied": false,
+   "winner_team_key": null,
+   "teams": [
+    {
+     "team_key": "470.l.8049.t.7",
+     "points": 0.0,
+     "projected": 132.36
+    },
+    {
+     "team_key": "470.l.8049.t.10",
+     "points": 0.0,
+     "projected": 108.76
     }
    ]
   }

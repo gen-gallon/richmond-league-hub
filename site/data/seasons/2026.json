@@ -130,7 +130,7 @@
    "nickname": "Jason",
    "account_id": null,
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_9_j.png",
-   "moves": 45,
+   "moves": 46,
    "trades": 0,
    "rank": 6,
    "playoff_seed": 6,
@@ -1774,12 +1774,12 @@
     {
      "team_key": "470.l.8049.t.2",
      "points": 0.0,
-     "projected": 101.56
+     "projected": 101.93
     },
     {
      "team_key": "470.l.8049.t.8",
      "points": 0.0,
-     "projected": 126.16
+     "projected": 126.7
     }
    ]
   },
@@ -1794,12 +1794,12 @@
     {
      "team_key": "470.l.8049.t.3",
      "points": 0.0,
-     "projected": 132.01
+     "projected": 132.51
     },
     {
      "team_key": "470.l.8049.t.5",
      "points": 0.0,
-     "projected": 140.14
+     "projected": 140.36
     }
    ]
   },
@@ -1814,12 +1814,12 @@
     {
      "team_key": "470.l.8049.t.4",
      "points": 0.0,
-     "projected": 131.5
+     "projected": 132.3
     },
     {
      "team_key": "470.l.8049.t.6",
      "points": 0.0,
-     "projected": 141.37
+     "projected": 141.35
     }
    ]
   },
@@ -1834,12 +1834,12 @@
     {
      "team_key": "470.l.8049.t.7",
      "points": 0.0,
-     "projected": 134.01
+     "projected": 134.26
     },
     {
      "team_key": "470.l.8049.t.10",
      "points": 0.0,
-     "projected": 114.2
+     "projected": 114.1
     }
    ]
   }
@@ -3347,6 +3347,37 @@
   }
  ],
  "transactions": [
+  {
+   "id": 353,
+   "type": "add/drop",
+   "status": "successful",
+   "timestamp": 1798680379,
+   "faab_bid": null,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "Antonio Williams",
+     "position": "WR",
+     "nfl_team": "Was",
+     "action": "add",
+     "source_type": "freeagents",
+     "source_team_key": null,
+     "destination_type": "team",
+     "destination_team_key": "470.l.8049.t.5"
+    },
+    {
+     "name": "Caleb Douglas",
+     "position": "WR",
+     "nfl_team": "Mia",
+     "action": "drop",
+     "source_type": "team",
+     "source_team_key": "470.l.8049.t.5",
+     "destination_type": "waivers",
+     "destination_team_key": null
+    }
+   ]
+  },
   {
    "id": 352,
    "type": "add/drop",

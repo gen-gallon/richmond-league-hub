@@ -130,7 +130,7 @@
    "nickname": "Jason",
    "account_id": null,
    "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_9_j.png",
-   "moves": 46,
+   "moves": 47,
    "trades": 0,
    "rank": 6,
    "playoff_seed": 6,
@@ -1774,12 +1774,12 @@
     {
      "team_key": "470.l.8049.t.2",
      "points": 0.0,
-     "projected": 101.95
+     "projected": 102.56
     },
     {
      "team_key": "470.l.8049.t.8",
      "points": 0.0,
-     "projected": 126.32
+     "projected": 126.81
     }
    ]
   },
@@ -1794,12 +1794,12 @@
     {
      "team_key": "470.l.8049.t.3",
      "points": 0.0,
-     "projected": 132.47
+     "projected": 140.73
     },
     {
      "team_key": "470.l.8049.t.5",
      "points": 0.0,
-     "projected": 140.26
+     "projected": 140.02
     }
    ]
   },
@@ -1814,12 +1814,12 @@
     {
      "team_key": "470.l.8049.t.4",
      "points": 0.0,
-     "projected": 131.91
+     "projected": 119.77
     },
     {
      "team_key": "470.l.8049.t.6",
      "points": 0.0,
-     "projected": 141.33
+     "projected": 141.69
     }
    ]
   },
@@ -1834,12 +1834,12 @@
     {
      "team_key": "470.l.8049.t.7",
      "points": 0.0,
-     "projected": 134.26
+     "projected": 137.88
     },
     {
      "team_key": "470.l.8049.t.10",
-     "points": 0.0,
-     "projected": 113.97
+     "points": 1.4,
+     "projected": 114.18
     }
    ]
   }
@@ -3347,6 +3347,37 @@
   }
  ],
  "transactions": [
+  {
+   "id": 354,
+   "type": "add/drop",
+   "status": "successful",
+   "timestamp": 1798759324,
+   "faab_bid": null,
+   "trader_team_key": null,
+   "tradee_team_key": null,
+   "players": [
+    {
+     "name": "Justice Hill",
+     "position": "RB",
+     "nfl_team": "Bal",
+     "action": "add",
+     "source_type": "freeagents",
+     "source_team_key": null,
+     "destination_type": "team",
+     "destination_team_key": "470.l.8049.t.5"
+    },
+    {
+     "name": "Harrison Wallace III",
+     "position": "WR",
+     "nfl_team": "Ari",
+     "action": "drop",
+     "source_type": "team",
+     "source_team_key": "470.l.8049.t.5",
+     "destination_type": "waivers",
+     "destination_team_key": null
+    }
+   ]
+  },
   {
    "id": 353,
    "type": "add/drop",
